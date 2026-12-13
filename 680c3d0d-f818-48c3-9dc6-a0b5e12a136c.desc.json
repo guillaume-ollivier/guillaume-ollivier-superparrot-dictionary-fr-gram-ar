@@ -9,14 +9,14 @@
   "languages": ["ar", "ar-SA", "fr-FR"],
   "audience": "fr",
   "version": "1",
-  "updated": "2026-11-20",
+  "updated": "2026-12-13",
   "counts": {"meanings": 654, "words": {"ar": 1326, "fr-FR": 778}, "exercises": 1021, "chapters": 40, "lessons": 182},
   "package": {
     "uris": ["fr_gram_ar.parrot"],
     "file_name": "fr_gram_ar.parrot",
     "format": "parrot",
-    "size": 363372,
-    "sha256": "b508dca986bd68123ec1542ed179ec5f64b1cd7ee7b85a9a5a8d876956e30393"
+    "size": 363396,
+    "sha256": "a4117294f193eaf6f6c84f170776516a6640b1a1a845757fe8017e91e4081ea9"
   },
   "tags": [
     {
