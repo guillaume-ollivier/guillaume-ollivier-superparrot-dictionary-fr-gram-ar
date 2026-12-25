@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§لا تشرب القهوة}{type=affix§!}
 ;5;question;;;;{?1§N'oublie pas}{type=affix§!}{type=clue§à une femme}
 ;;answer;;;;{?1§لا تنسي}{type=affix§!}
+;6;question;;;;{?1§N'ouvre pas la fenêtre}{type=affix§!}{type=clue§à une femme}
+;;answer;;;;{?1§لا تفتحي النافذة}{type=affix§!}
+;7;question;;;;{?1§Ne jouez pas ici}{type=affix§!}{type=clue§à des hommes}
+;;answer;;;;{?1§لا تلعبوا هنا}{type=affix§!}
+;8;question;;;;{?1§N'écrivez pas}{type=affix§!}{type=clue§à deux personnes}
+;;answer;;;;{?1§لا تكتبا}{type=affix§!}
+;9;question;;;;{?1§Ne riez pas}{type=affix§!}{type=clue§à des femmes}
+;;answer;;;;{?1§لا تضحكن}{type=affix§!}
+;10;question;;;;{?1§N'aie pas peur}{type=affix§!}{type=clue§à un homme}
+;;answer;;;;{?1§لا تخف}{type=affix§!}
+;11;question;;;;{?1§N'aie pas peur}{type=affix§!}{type=clue§à une femme}
+;;answer;;;;{?1§لا تخافي}{type=affix§!}
+;12;question;;;;{?1§N'oubliez pas le livre}{type=affix§!}{type=clue§à des hommes}
+;;answer;;;;{?1§لا تنسوا الكتاب}{type=affix§!}

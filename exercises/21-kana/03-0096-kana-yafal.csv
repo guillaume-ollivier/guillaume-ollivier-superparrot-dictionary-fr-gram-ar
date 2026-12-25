@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{كانت تشرب الشاي|هي كانت تشرب الشاي|كانت تشرب شايا|هي كانت تشرب شايا}}{type=affix§.}
 ;5;question;;;;{?1§Il était sorti}{type=affix§.}
 ;;answer;;;;{?1§{كان قد خرج|هو كان قد خرج}}{type=affix§.}
+;6;question;;;;{?1§Tu riais}{type=affix§.}{type=clue§à une femme}
+;;answer;;;;{?1§{كنت تضحكين|أنت كنت تضحكين|انت كنت تضحكين}}{type=affix§.}
+;7;question;;;;{?1§Ils travaillaient à la banque}{type=affix§.}
+;;answer;;;;{?1§{كانوا يعملون في البنك|هم كانوا يعملون في البنك|كانوا يعملون في المصرف|هم كانوا يعملون في المصرف}}{type=affix§.}
+;8;question;;;;{?1§Elles étudiaient à l'université}{type=affix§.}
+;;answer;;;;{?1§{كن يدرسن في الجامعة|هن كن يدرسن في الجامعة}}{type=affix§.}
+;9;question;;;;{?1§Les étudiants jouaient}{type=affix§.}
+;;answer;;;;{?1§{كان الطلاب يلعبون|كان الطلبة يلعبون|الطلاب كانوا يلعبون|الطلبة كانوا يلعبون}}{type=affix§.}
+;10;question;;;;{?1§Il étudiait quand je suis entré}{type=affix§.}
+;;answer;;;;{?1§{كان يدرس عندما دخلت|كان يدرس لما دخلت|كان يدرس حين دخلت|كان يدرس حينما دخلت|هو كان يدرس عندما دخلت|هو كان يدرس لما دخلت|هو كان يدرس حين دخلت|هو كان يدرس حينما دخلت|عندما دخلت كان يدرس|لما دخلت كان يدرس|حين دخلت كان يدرس|حينما دخلت كان يدرس|عندما دخلت، كان يدرس|لما دخلت، كان يدرس|حين دخلت، كان يدرس|حينما دخلت، كان يدرس}}{type=affix§.}
+;11;question;;;;{?1§J'avais compris}{type=affix§.}
+;;answer;;;;{?1§{كنت قد فهمت|أنا كنت قد فهمت|انا كنت قد فهمت}}{type=affix§.}
+;12;question;;;;{?1§Le train était arrivé}{type=affix§.}
+;;answer;;;;{?1§{كان القطار قد وصل|القطار كان قد وصل|كان قد وصل القطار}}{type=affix§.}

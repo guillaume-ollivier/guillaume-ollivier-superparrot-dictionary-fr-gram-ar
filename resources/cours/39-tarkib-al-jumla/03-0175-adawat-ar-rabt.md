@@ -22,3 +22,5 @@ lang: ar
 > *اِسْتَيْقَظْتُ فَشَرِبْتُ القَهْوَةَ ثُمَّ خَرَجْتُ.*
 > _istayqaẓtu fa-šaribtu l-qahwata ṯumma ḫaraǧtu._
 > Je me suis réveillé, j'ai bu le café, puis je suis sorti.
+
+**4** *أَمْ* répond à *أَ* : *أَأَنْتَ طَالِبٌ أَمْ مُهَنْدِسٌ؟* (es-tu étudiant ou ingénieur ?). La tournure *هَلْ … أَمْ*, fréquente aujourd'hui, est rejetée par les grammairiens.

@@ -17,3 +17,5 @@ lang: ar
 > *لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا.*
 > _layta š-šabāba yaʿūdu yawman._
 > Si seulement la jeunesse revenait un jour. (vers célèbre)
+
+**3** *لَيْتَ* est souvent renforcé par *يَا* : *يَا لَيْتَ* _yā layta_, même sens et même construction.

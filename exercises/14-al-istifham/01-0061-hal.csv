@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{هل هناك مطعم هنا|أهناك مطعم هنا|اهناك مطعم هنا|هل يوجد مطعم هنا|أيوجد مطعم هنا|ايوجد مطعم هنا|هل يوجد هنا مطعم}}{type=affix§؟}
 ;5;question;;;;{?1§Est-elle égyptienne}{type=affix§?}
 ;;answer;;;;{?1§{هل هي مصرية|أهي مصرية|اهي مصرية}}{type=affix§؟}
+;6;question;;;;{?1§La gare est-elle proche}{type=affix§?}
+;;answer;;;;{?1§{هل المحطة قريبة|هل محطة القطار قريبة|أمحطة القطار قريبة|امحطة القطار قريبة}}{type=affix§؟}
+;7;question;;;;{?1§Es-tu médecin}{type=affix§?}{type=clue§à une femme}
+;;answer;;;;{?1§{هل أنت طبيبة|هل انت طبيبة|أأنت طبيبة|اانت طبيبة}}{type=affix§؟}
+;8;question;;;;{?1§Est-ce que c'est un restaurant}{type=affix§?}
+;;answer;;;;{?1§{هل هذا مطعم|أهذا مطعم|اهذا مطعم}}{type=affix§؟}
+;9;question;;;;{?1§Sont-ils étudiants}{type=affix§?}
+;;answer;;;;{?1§{هل هم طلاب|أهم طلاب|اهم طلاب|هل هم طلبة|أهم طلبة|اهم طلبة}}{type=affix§؟}
+;10;question;;;;{?1§Étudies-tu l'arabe}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§{هل تدرس العربية|أتدرس العربية|اتدرس العربية|هل تدرس اللغة العربية|أتدرس اللغة العربية|اتدرس اللغة العربية}}{type=affix§؟}
+;11;question;;;;{?1§N'est-ce pas}{type=affix§?}
+;;answer;;;;{?1§{أليس كذلك|اليس كذلك}}{type=affix§؟}
+;12;question;;;;{?1§si}{type=clue§réponse à une question négative}
+;;answer;;;;{?1§بلى}

@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{أحبك|احبك|أنا أحبك|انا احبك}}{type=affix§.}
 ;5;question;;;;{?1§Il nous connaît}{type=affix§.}
 ;;answer;;;;{?1§{يعرفنا|هو يعرفنا}}{type=affix§.}
+;6;question;;;;{?1§Il te connaît}{type=affix§.}
+;;answer;;;;{?1§{يعرفك|هو يعرفك}}{type=affix§.}
+;7;question;;;;{?1§Il m'aime}{type=affix§.}
+;;answer;;;;{?1§{يحبني|هو يحبني}}{type=affix§.}
+;8;question;;;;{?1§Je la connais}{type=affix§.}
+;;answer;;;;{?1§{أعرفها|اعرفها|أنا أعرفها|انا اعرفها}}{type=affix§.}
+;9;question;;;;{?1§Je l'aime}{type=affix§.}{type=clue§lui}
+;;answer;;;;{?1§{أحبه|احبه|أنا أحبه|انا احبه}}{type=affix§.}
+;10;question;;;;{?1§Elle me connaît}{type=affix§.}
+;;answer;;;;{?1§{تعرفني|هي تعرفني}}{type=affix§.}
+;11;question;;;;{?1§Il vous connaît}{type=affix§.}{type=clue§à des hommes}
+;;answer;;;;{?1§{يعرفكم|هو يعرفكم}}{type=affix§.}
+;12;question;;;;{?1§Nous les connaissons}{type=affix§.}{type=clue§elles}
+;;answer;;;;{?1§{نعرفهن|نحن نعرفهن}}{type=affix§.}

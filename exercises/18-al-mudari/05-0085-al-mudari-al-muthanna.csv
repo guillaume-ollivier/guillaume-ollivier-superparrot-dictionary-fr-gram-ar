@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§تشربان}
 ;4;question;;;;هما {?1§يدرس}{type=clue§lang=fr-FR§masculin}
 ;;answer;;;;{?1§يدرسان}
+;5;question;;;;هما {?1§يخرج}{type=clue§lang=fr-FR§masculin}
+;;answer;;;;{?1§يخرجان}
+;6;question;;;;هما {?1§يكتب}{type=clue§lang=fr-FR§féminin}
+;;answer;;;;{?1§تكتبان}
+;7;question;;;;أنتما {?1§يذهب}
+;;answer;;;;{?1§تذهبان}
+;8;question;;;;هما {?1§يجلس}{type=clue§lang=fr-FR§féminin}
+;;answer;;;;{?1§تجلسان}
+;9;question;;;;أنتما {?1§يدرس}
+;;answer;;;;{?1§تدرسان}
+;10;question;;;;الولدان {?1§يلعب}
+;;answer;;;;{?1§يلعبان}
+;11;question;;;;البنتان {?1§يشرب}
+;;answer;;;;{?1§تشربان}
+;12;question;;;;الطالبتان {?1§يدخل}
+;;answer;;;;{?1§تدخلان}

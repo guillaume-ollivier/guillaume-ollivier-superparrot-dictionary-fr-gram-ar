@@ -17,3 +17,17 @@
 ;;answer;;;;{?1§{أحباء|احباء}}
 ;5;question;;;;{?1§5alas}
 ;;answer;;;;{?1§خلاص}
+;6;question;;;;{?1§ana}
+;;answer;;;;{?1§{أنا|انا}}
+;7;question;;;;{?1§na3am}
+;;answer;;;;{?1§نعم}
+;8;question;;;;{?1§7alib}{type=clue§une boisson}
+;;answer;;;;{?1§حليب}
+;9;question;;;;{?1§5ubz}
+;;answer;;;;{?1§خبز}
+;10;question;;;;{?1§su2al}
+;;answer;;;;{?1§سؤال}
+;11;question;;;;{?1§3a2ila}
+;;answer;;;;{?1§عائلة}
+;12;question;;;;{?1§saba7 el 5air}
+;;answer;;;;{?1§صباح الخير}

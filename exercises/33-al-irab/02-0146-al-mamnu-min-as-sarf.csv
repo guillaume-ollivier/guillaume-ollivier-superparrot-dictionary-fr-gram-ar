@@ -7,10 +7,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§J'ai vu des écoles}{type=affix§.}
-;;answer;;;;{?1§{رأيت مدارس|رايت مدارس|أنا رأيت مدارس|انا رايت مدارس}}{type=affix§.}
+;;answer;;;;{?1§{رأيت مدارس|رايت مدارس|أنا رأيت مدارس|انا رايت مدارس|شاهدت مدارس|أنا شاهدت مدارس|انا شاهدت مدارس}}{type=affix§.}
 ;2;question;;;;{?1§J'ai visité des mosquées}{type=affix§.}
 ;;answer;;;;{?1§{زرت مساجد|أنا زرت مساجد|انا زرت مساجد}}{type=affix§.}
 ;3;question;;;;{?1§J'ai rencontré des amis}{type=affix§.}
-;;answer;;;;{?1§{قابلت أصدقاء|قابلت اصدقاء|أنا قابلت أصدقاء|انا قابلت اصدقاء}}{type=affix§.}
+;;answer;;;;{?1§{قابلت أصدقاء|قابلت اصدقاء|أنا قابلت أصدقاء|انا قابلت اصدقاء|التقيت أصدقاء|التقيت اصدقاء|أنا التقيت أصدقاء|انا التقيت اصدقاء|التقيت بأصدقاء|التقيت باصدقاء|أنا التقيت بأصدقاء|انا التقيت باصدقاء}}{type=affix§.}
 ;4;question;;;;{?1§J'ai vu Ahmed}{type=affix§.}
-;;answer;;;;{?1§{رأيت أحمد|رايت احمد|أنا رأيت أحمد|انا رايت احمد}}{type=affix§.}
+;;answer;;;;{?1§{رأيت أحمد|رايت احمد|أنا رأيت أحمد|انا رايت احمد|شاهدت أحمد|شاهدت احمد|أنا شاهدت أحمد|انا شاهدت احمد}}{type=affix§.}
+;5;question;;;;{?1§J'ai acheté des clés}{type=affix§.}
+;;answer;;;;{?1§{اشتريت مفاتيح|أنا اشتريت مفاتيح|انا اشتريت مفاتيح}}{type=affix§.}
+;6;question;;;;{?1§J'ai écrit des lettres}{type=affix§.}
+;;answer;;;;{?1§{كتبت رسائل|أنا كتبت رسائل|انا كتبت رسائل}}{type=affix§.}
+;7;question;;;;{?1§J'ai rencontré des ministres}{type=affix§.}
+;;answer;;;;{?1§{قابلت وزراء|أنا قابلت وزراء|انا قابلت وزراء|التقيت وزراء|أنا التقيت وزراء|انا التقيت وزراء|التقيت بوزراء|أنا التقيت بوزراء|انا التقيت بوزراء}}{type=affix§.}
+;8;question;;;;{?1§Ils ont construit des usines}{type=affix§.}
+;;answer;;;;{?1§{بنوا مصانع|هم بنوا مصانع}}{type=affix§.}
+;9;question;;;;{?1§Nous avons visité de beaux jardins}{type=affix§.}
+;;answer;;;;{?1§{زرنا حدائق جميلة|نحن زرنا حدائق جميلة}}{type=affix§.}
+;10;question;;;;{?1§Nous avons vu un grand désert}{type=affix§.}
+;;answer;;;;{?1§{رأينا صحراء كبيرة|راينا صحراء كبيرة|نحن رأينا صحراء كبيرة|نحن راينا صحراء كبيرة|شاهدنا صحراء كبيرة|نحن شاهدنا صحراء كبيرة}}{type=affix§.}
+;11;question;;;;{?1§J'ai acheté un stylo rouge}{type=affix§.}
+;;answer;;;;{?1§{اشتريت قلما أحمر|اشتريت قلما احمر|أنا اشتريت قلما أحمر|انا اشتريت قلما احمر}}{type=affix§.}
+;12;question;;;;{?1§J'ai acheté des livres et des dictionnaires}{type=affix§.}
+;;answer;;;;{?1§{اشتريت كتبا وقواميس|أنا اشتريت كتبا وقواميس|انا اشتريت كتبا وقواميس|اشتريت كتبا ومعاجم|أنا اشتريت كتبا ومعاجم|انا اشتريت كتبا ومعاجم}}{type=affix§.}

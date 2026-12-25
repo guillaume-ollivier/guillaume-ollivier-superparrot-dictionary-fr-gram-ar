@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§ان}
 ;5;question;;;;المعلم{?1§} في المدرسة{type=affix§.}{type=clue§lang=fr-FR§les instituteurs}
 ;;answer;;;;{?1§ون}
+;6;question;;;;في الفصل طالب{?1§}{type=affix§.}{type=clue§lang=fr-FR§deux étudiants}
+;;answer;;;;{?1§ان}
+;7;question;;;;اشتريت كتاب{?1§}{type=affix§.}{type=clue§lang=fr-FR§deux livres}
+;;answer;;;;{?1§ين}
+;8;question;;;;هذا مكتب المهندس{?1§}{type=affix§.}{type=clue§lang=fr-FR§le bureau des ingénieurs}
+;;answer;;;;{?1§ين}
+;9;question;;;;شكرت المعلم{?1§}{type=affix§.}{type=clue§lang=fr-FR§les institutrices}
+;;answer;;;;{?1§ات}
+;10;question;;;;كان اللاعب{?1§} متعبين{type=affix§.}{type=clue§lang=fr-FR§les joueurs}
+;;answer;;;;{?1§ون}
+;11;question;;;;إن الموظف{?1§} في المكتب{type=affix§.}{type=clue§lang=fr-FR§les employés}
+;;answer;;;;{?1§ين}
+;12;question;;;;ليسوا مهندس{?1§}{type=affix§.}{type=clue§lang=fr-FR§Ils ne sont pas ingénieurs.}
+;;answer;;;;{?1§ين}

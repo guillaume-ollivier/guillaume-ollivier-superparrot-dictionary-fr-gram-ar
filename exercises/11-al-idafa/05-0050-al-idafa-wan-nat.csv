@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§كتابا الطالب}
 ;5;question;;;;{?1§la grande maison du médecin}
 ;;answer;;;;{?1§{بيت الطبيب الكبير|منزل الطبيب الكبير}}
+;6;question;;;;{?1§la vieille voiture du médecin}
+;;answer;;;;{?1§سيارة الطبيب القديمة}
+;7;question;;;;{?1§l'école du petit garçon}
+;;answer;;;;{?1§مدرسة الولد الصغير}
+;8;question;;;;{?1§le nouveau directeur de l'école}
+;;answer;;;;{?1§مدير المدرسة الجديد}
+;9;question;;;;{?1§les employés de la banque}
+;;answer;;;;{?1§{موظفو البنك|موظفو المصرف}}
+;10;question;;;;{?1§les deux voitures du directeur}
+;;answer;;;;{?1§سيارتا المدير}
+;11;question;;;;{?1§avec les instituteurs de l'école}
+;;answer;;;;{?1§مع معلمي المدرسة}
+;12;question;;;;{?1§dans les deux livres de l'étudiant}
+;;answer;;;;{?1§في كتابي الطالب}

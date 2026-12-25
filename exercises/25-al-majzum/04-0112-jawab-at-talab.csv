@@ -10,5 +10,23 @@
 ;;answer;;;;{?1§{ادرس تنجح|ادرس، تنجح}}{type=affix§.}
 ;2;question;;;;{?1§Viens, tu verras}{type=affix§.}{type=clue§à un homme}
 ;;answer;;;;{?1§{تعال تر|تعال، تر}}{type=affix§.}
-;3;question;;;;{?1§Si tu étudies, tu réussiras}{type=affix§.}{type=clue§à un homme}
+;3;question;;;;{?1§Si tu étudies, tu réussiras}{type=affix§.}{type=clue§{à un homme, avec {lang=ar-SA§إن} et deux apocopés}}
 ;;answer;;;;{?1§{إن تدرس تنجح|ان تدرس تنجح|إن تدرس، تنجح|ان تدرس، تنجح}}{type=affix§.}
+;4;question;;;;{?1§Étudie, tu réussiras}{type=affix§.}{type=clue§à une femme}
+;;answer;;;;{?1§{ادرسي تنجحي|ادرسي، تنجحي}}{type=affix§.}
+;5;question;;;;{?1§Cherche, tu trouveras}{type=affix§.}{type=clue§à un homme}
+;;answer;;;;{?1§{ابحث تجد|ابحث، تجد}}{type=affix§.}
+;6;question;;;;{?1§Écoute, tu comprendras}{type=affix§.}{type=clue§à un homme}
+;;answer;;;;{?1§{اسمع تفهم|اسمع، تفهم|استمع تفهم|استمع، تفهم}}{type=affix§.}
+;7;question;;;;{?1§Étudiez, vous réussirez}{type=affix§.}{type=clue§à des hommes}
+;;answer;;;;{?1§{ادرسوا تنجحوا|ادرسوا، تنجحوا}}{type=affix§.}
+;8;question;;;;{?1§Demande, tu sauras}{type=affix§.}{type=clue§à une femme}
+;;answer;;;;{?1§{اسألي تعرفي|اسالي تعرفي|اسألي، تعرفي|اسالي، تعرفي|اسألي تعلمي|اسالي تعلمي|اسألي، تعلمي|اسالي، تعلمي}}{type=affix§.}
+;9;question;;;;{?1§Viens, nous irons ensemble}{type=affix§.}{type=clue§à un homme}
+;;answer;;;;{?1§{تعال نذهب معا|تعال، نذهب معا}}{type=affix§.}
+;10;question;;;;{?1§Si nous étudions, nous réussirons}{type=affix§.}{type=clue§{avec {lang=ar-SA§إن} et deux apocopés}}
+;;answer;;;;{?1§{إن ندرس ننجح|ان ندرس ننجح|إن ندرس، ننجح|ان ندرس، ننجح}}{type=affix§.}
+;11;question;;;;{?1§Ne sois pas paresseux, tu réussiras}{type=affix§.}{type=clue§à un homme}
+;;answer;;;;{?1§{لا تكسل تنجح|لا تكسل، تنجح|لا تكن كسولا تنجح|لا تكن كسولا، تنجح|لا تكن كسلان تنجح|لا تكن كسلان، تنجح}}{type=affix§.}
+;12;question;;;;{?1§Sortez, vous verrez la lune}{type=affix§.}{type=clue§à des hommes}
+;;answer;;;;{?1§{اخرجوا تروا القمر|اخرجوا، تروا القمر|اخرجوا تشاهدوا القمر|اخرجوا، تشاهدوا القمر}}{type=affix§.}

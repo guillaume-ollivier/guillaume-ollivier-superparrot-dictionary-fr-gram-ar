@@ -11,4 +11,4 @@ lang: ar
 
 **2** Les racines redoublées (deux syllabes identiques) expriment souvent un son ou un mouvement répété : *زَلْزَلَ* → *زِلْزَال* (séisme).
 
-**3** Les **emprunts** n'ont pas de vraie racine : *تِلِفُون* / *هَاتِف* (téléphone), *كُمْبِيُوتَر* / *حَاسُوب* (ordinateur). L'arabe standard propose souvent un mot formé sur une racine arabe (*هَاتِف*, *حَاسُوب*), à côté de l'emprunt de l'usage courant.
+**3** Les **emprunts** n'ont pas de vraie racine : *تِلِفُون* / *هَاتِف* (téléphone), *كُمْبِيُوتَر* / *حَاسُوب* (ordinateur), *بَنْك* / *مَصْرِف* (banque). L'arabe standard propose souvent un mot formé sur une racine arabe (*هَاتِف*, *حَاسُوب*), à côté de l'emprunt de l'usage courant.

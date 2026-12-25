@@ -6,13 +6,27 @@
 ;;categories;;;;niv-a1
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;هو {?1§يكتب}
-;;answer;;;;{?1§يكتب}
+;1;question;;;;أنت {?1§يعرف}{type=clue§lang=fr-FR§à un homme}
+;;answer;;;;{?1§تعرف}
 ;2;question;;;;هي {?1§يذهب}
 ;;answer;;;;{?1§تذهب}
 ;3;question;;;;أنا {?1§يشرب}
 ;;answer;;;;{?1§{أشرب|اشرب}}
 ;4;question;;;;نحن {?1§يجلس}
 ;;answer;;;;{?1§نجلس}
-;5;question;;;;هو {?1§يخرج}
-;;answer;;;;{?1§يخرج}
+;5;question;;;;أنت {?1§يخرج}{type=clue§lang=fr-FR§à un homme}
+;;answer;;;;{?1§تخرج}
+;6;question;;;;هي {?1§يكتب}
+;;answer;;;;{?1§تكتب}
+;7;question;;;;أنا {?1§يدرس}
+;;answer;;;;{?1§{أدرس|ادرس}}
+;8;question;;;;نحن {?1§يذهب}
+;;answer;;;;{?1§نذهب}
+;9;question;;;;أنت {?1§يشرب}{type=clue§lang=fr-FR§à un homme}
+;;answer;;;;{?1§تشرب}
+;10;question;;;;هي {?1§يجلس}
+;;answer;;;;{?1§تجلس}
+;11;question;;;;أنا {?1§يخرج}
+;;answer;;;;{?1§{أخرج|اخرج}}
+;12;question;;;;نحن {?1§يعرف}
+;;answer;;;;{?1§نعرف}

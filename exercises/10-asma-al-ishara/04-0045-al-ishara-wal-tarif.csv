@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§هذه المدرسة كبيرة}{type=affix§.}
 ;5;question;;;;{?1§C'est une grande école}{type=affix§.}
 ;;answer;;;;{?1§هذه مدرسة كبيرة}{type=affix§.}
+;6;question;;;;{?1§cette maison}
+;;answer;;;;{?1§{هذا البيت|هذا المنزل}}
+;7;question;;;;{?1§C'est une maison}{type=affix§.}
+;;answer;;;;{?1§{هذا بيت|هذا منزل}}{type=affix§.}
+;8;question;;;;{?1§Cet homme est médecin}{type=affix§.}
+;;answer;;;;{?1§هذا الرجل طبيب}{type=affix§.}
+;9;question;;;;{?1§C'est un nouveau médecin}{type=affix§.}
+;;answer;;;;{?1§هذا طبيب جديد}{type=affix§.}
+;10;question;;;;{?1§Ces livres sont vieux}{type=affix§.}
+;;answer;;;;{?1§هذه الكتب قديمة}{type=affix§.}
+;11;question;;;;{?1§C'est le directeur}{type=affix§.}
+;;answer;;;;{?1§هذا هو المدير}{type=affix§.}
+;12;question;;;;{?1§C'est l'école}{type=affix§.}
+;;answer;;;;{?1§هذه هي المدرسة}{type=affix§.}

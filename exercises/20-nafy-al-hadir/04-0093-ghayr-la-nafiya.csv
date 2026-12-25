@@ -6,11 +6,27 @@
 ;;categories;;;;niv-b1
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§impossible}
+;1;question;;;;{?1§impossible}{type=clue§littéralement « non possible »}
 ;;answer;;;;{?1§غير ممكن}
-;2;question;;;;{?1§inexact}
+;2;question;;;;{?1§inexact}{type=clue§littéralement « non correct »}
 ;;answer;;;;{?1§غير صحيح}
 ;3;question;;;;{?1§Pas de problème}{type=affix§.}
-;;answer;;;;{?1§لا مشكلة}{type=affix§.}
+;;answer;;;;{?1§{لا مشكلة|لا مشاكل|لا مشكلات}}{type=affix§.}
 ;4;question;;;;{?1§Il n'y a aucun doute}{type=affix§.}
 ;;answer;;;;{?1§لا شك}{type=affix§.}
+;5;question;;;;{?1§inutile}{type=clue§littéralement « non utile »}
+;;answer;;;;{?1§غير مفيد}
+;6;question;;;;{?1§non gratuit}
+;;answer;;;;{?1§غير مجاني}
+;7;question;;;;{?1§un pays non arabe}
+;;answer;;;;{?1§{بلد غير عربي|دولة غير عربية}}
+;8;question;;;;{?1§une ville inconnue}{type=clue§littéralement « non connue »}
+;;answer;;;;{?1§مدينة غير معروفة}
+;9;question;;;;{?1§les non-musulmans}
+;;answer;;;;{?1§غير المسلمين}
+;10;question;;;;{?1§Aucun doute là-dessus}{type=affix§.}
+;;answer;;;;{?1§{لا شك في ذلك|لا شك في هذا|لا شك فيه}}{type=affix§.}
+;11;question;;;;{?1§Pas de problème entre nous}{type=affix§.}
+;;answer;;;;{?1§{لا مشكلة بيننا|لا مشاكل بيننا|لا مشكلات بيننا}}{type=affix§.}
+;12;question;;;;{?1§Personne à la maison}{type=affix§.}
+;;answer;;;;{?1§{لا أحد في البيت|لا احد في البيت|لا أحد في المنزل|لا احد في المنزل}}{type=affix§.}

@@ -12,3 +12,21 @@
 ;;answer;;;;{?1§{سيتم بناء جسر جديد|سوف يتم بناء جسر جديد}}{type=affix§.}
 ;3;question;;;;{?1§Il a été reçu par le président}{type=affix§.}
 ;;answer;;;;{?1§تم استقباله من قبل الرئيس}{type=affix§.}
+;4;question;;;;{?1§La porte a été ouverte}{type=affix§.}
+;;answer;;;;{?1§تم فتح الباب}{type=affix§.}
+;5;question;;;;{?1§La lettre a été envoyée}{type=affix§.}
+;;answer;;;;{?1§{تم إرسال الرسالة|تم ارسال الرسالة}}{type=affix§.}
+;6;question;;;;{?1§Le problème a été résolu}{type=affix§.}
+;;answer;;;;{?1§تم حل المشكلة}{type=affix§.}
+;7;question;;;;{?1§Les billets ont été vendus}{type=affix§.}
+;;answer;;;;{?1§تم بيع التذاكر}{type=affix§.}
+;8;question;;;;{?1§La réunion a été reportée}{type=affix§.}
+;;answer;;;;{?1§{تم تأجيل الاجتماع|تم تاجيل الاجتماع}}{type=affix§.}
+;9;question;;;;{?1§L'accord a été signé}{type=affix§.}
+;;answer;;;;{?1§{تم توقيع الاتفاق|تم توقيع الاتفاقية|تم التوقيع على الاتفاق|تم التوقيع على الاتفاقية}}{type=affix§.}
+;10;question;;;;{?1§Elle a été reçue par le ministre}{type=affix§.}
+;;answer;;;;{?1§تم استقبالها من قبل الوزير}{type=affix§.}
+;11;question;;;;{?1§Le musée sera inauguré demain}{type=affix§.}
+;;answer;;;;{?1§{سيتم افتتاح المتحف غدا|سوف يتم افتتاح المتحف غدا|غدا سيتم افتتاح المتحف|غدا سوف يتم افتتاح المتحف|سيتم غدا افتتاح المتحف|سوف يتم غدا افتتاح المتحف}}{type=affix§.}
+;12;question;;;;{?1§L'hôpital n'a pas été construit}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}
+;;answer;;;;{?1§لم يتم بناء المستشفى}{type=affix§.}

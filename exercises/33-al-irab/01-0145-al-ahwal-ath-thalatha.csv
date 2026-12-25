@@ -12,7 +12,21 @@
 ;;answer;;;;{?1§{شربت قهوة|أنا شربت قهوة|انا شربت قهوة}}{type=affix§.}
 ;3;question;;;;{?1§J'ai écrit une lettre}{type=affix§.}
 ;;answer;;;;{?1§{كتبت رسالة|أنا كتبت رسالة|انا كتبت رسالة}}{type=affix§.}
-;4;question;;;;{?1§Il a mangé du pain}{type=affix§.}
+;4;question;;;;{?1§Il a mangé du pain}{type=affix§.}{type=clue§à l'indéfini}
 ;;answer;;;;{?1§{أكل خبزا|اكل خبزا|هو أكل خبزا|هو اكل خبزا}}{type=affix§.}
 ;5;question;;;;{?1§J'ai vu un homme}{type=affix§.}
-;;answer;;;;{?1§{رأيت رجلا|رايت رجلا|أنا رأيت رجلا|انا رايت رجلا}}{type=affix§.}
+;;answer;;;;{?1§{رأيت رجلا|رايت رجلا|أنا رأيت رجلا|انا رايت رجلا|شاهدت رجلا|أنا شاهدت رجلا|انا شاهدت رجلا}}{type=affix§.}
+;6;question;;;;{?1§J'ai acheté une voiture}{type=affix§.}
+;;answer;;;;{?1§{اشتريت سيارة|أنا اشتريت سيارة|انا اشتريت سيارة}}{type=affix§.}
+;7;question;;;;{?1§Elle a acheté un stylo}{type=affix§.}
+;;answer;;;;{?1§{اشترت قلما|هي اشترت قلما}}{type=affix§.}
+;8;question;;;;{?1§J'ai bu de l'eau}{type=affix§.}{type=clue§à l'indéfini}
+;;answer;;;;{?1§{شربت ماء|أنا شربت ماء|انا شربت ماء}}{type=affix§.}
+;9;question;;;;{?1§Il était médecin}{type=affix§.}
+;;answer;;;;{?1§{كان طبيبا|هو كان طبيبا}}{type=affix§.}
+;10;question;;;;{?1§Il n'est pas ingénieur}{type=affix§.}{type=clue§sans préposition}
+;;answer;;;;{?1§{ليس مهندسا|هو ليس مهندسا}}{type=affix§.}
+;11;question;;;;{?1§Il travaille beaucoup}{type=affix§.}
+;;answer;;;;{?1§{يعمل كثيرا|هو يعمل كثيرا}}{type=affix§.}
+;12;question;;;;{?1§J'ai vu un grand chien}{type=affix§.}
+;;answer;;;;{?1§{رأيت كلبا كبيرا|رايت كلبا كبيرا|أنا رأيت كلبا كبيرا|انا رايت كلبا كبيرا|شاهدت كلبا كبيرا|أنا شاهدت كلبا كبيرا|انا شاهدت كلبا كبيرا}}{type=affix§.}

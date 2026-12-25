@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§{قد ذهبنا إلى السوق|قد ذهبنا الى السوق|لقد ذهبنا إلى السوق|لقد ذهبنا الى السوق|نحن قد ذهبنا إلى السوق|نحن قد ذهبنا الى السوق}}{type=affix§.}
 ;4;question;;;;{?1§J'ai déjà bu le café}{type=affix§.}
 ;;answer;;;;{?1§{قد شربت القهوة|لقد شربت القهوة|أنا قد شربت القهوة|انا قد شربت القهوة}}{type=affix§.}
+;5;question;;;;{?1§Elle est déjà arrivée}{type=affix§.}
+;;answer;;;;{?1§{قد وصلت|لقد وصلت|هي قد وصلت}}{type=affix§.}
+;6;question;;;;{?1§L'étudiant est déjà sorti}{type=affix§.}
+;;answer;;;;{?1§{قد خرج الطالب|لقد خرج الطالب|الطالب قد خرج}}{type=affix§.}
+;7;question;;;;{?1§J'ai déjà écrit la lettre}{type=affix§.}
+;;answer;;;;{?1§{قد كتبت الرسالة|لقد كتبت الرسالة|أنا قد كتبت الرسالة|انا قد كتبت الرسالة}}{type=affix§.}
+;8;question;;;;{?1§Ils sont déjà sortis}{type=affix§.}
+;;answer;;;;{?1§{قد خرجوا|لقد خرجوا|هم قد خرجوا}}{type=affix§.}
+;9;question;;;;{?1§Nous avons déjà étudié cette leçon}{type=affix§.}
+;;answer;;;;{?1§{قد درسنا هذا الدرس|لقد درسنا هذا الدرس|نحن قد درسنا هذا الدرس}}{type=affix§.}
+;10;question;;;;{?1§Les étudiants sont déjà arrivés}{type=affix§.}
+;;answer;;;;{?1§{قد وصل الطلاب|لقد وصل الطلاب|الطلاب قد وصلوا|قد وصل الطلبة|لقد وصل الطلبة|الطلبة قد وصلوا}}{type=affix§.}
+;11;question;;;;{?1§Mon frère est déjà allé à l'école}{type=affix§.}
+;;answer;;;;{?1§{قد ذهب أخي إلى المدرسة|قد ذهب اخي الى المدرسة|لقد ذهب أخي إلى المدرسة|لقد ذهب اخي الى المدرسة|أخي قد ذهب إلى المدرسة|اخي قد ذهب الى المدرسة}}{type=affix§.}
+;12;question;;;;{?1§Je suis vraiment très fatigué}{type=affix§.}{type=clue§avec un verbe à l'accompli}
+;;answer;;;;{?1§{لقد تعبت كثيرا|قد تعبت كثيرا|لقد تعبت جدا|قد تعبت جدا|أنا قد تعبت كثيرا|انا قد تعبت كثيرا|أنا قد تعبت جدا|انا قد تعبت جدا}}{type=affix§.}

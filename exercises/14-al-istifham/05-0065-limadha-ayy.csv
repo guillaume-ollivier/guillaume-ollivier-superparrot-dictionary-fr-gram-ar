@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§{أي سيارة|اي سيارة|أية سيارة|اية سيارة}}{type=affix§؟}
 ;4;question;;;;{?1§Dans quelle ville}{type=affix§?}
 ;;answer;;;;{?1§{في أي مدينة|في اي مدينة|في أية مدينة|في اية مدينة}}{type=affix§؟}
+;5;question;;;;{?1§Pourquoi est-il ici}{type=affix§?}
+;;answer;;;;{?1§لماذا هو هنا}{type=affix§؟}
+;6;question;;;;{?1§Quel jour}{type=affix§?}
+;;answer;;;;{?1§{أي يوم|اي يوم}}{type=affix§؟}
+;7;question;;;;{?1§Dans quel restaurant}{type=affix§?}
+;;answer;;;;{?1§{في أي مطعم|في اي مطعم}}{type=affix§؟}
+;8;question;;;;{?1§Quelle langue étudies-tu}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§{أي لغة تدرس|اي لغة تدرس|أية لغة تدرس|اية لغة تدرس}}{type=affix§؟}
+;9;question;;;;{?1§De quel pays es-tu}{type=affix§?}
+;;answer;;;;{?1§{من أي بلد أنت|من اي بلد انت|من أي دولة أنت|من اي دولة انت|من أية دولة أنت|من اية دولة انت}}{type=affix§؟}
+;10;question;;;;{?1§Pourquoi vas-tu au marché}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§{لماذا تذهب إلى السوق|لماذا تذهب الى السوق}}{type=affix§؟}
+;11;question;;;;{?1§Parce que je suis fatigué}{type=affix§.}
+;;answer;;;;{?1§{لأنني متعب|لانني متعب|لأني متعب|لاني متعب}}{type=affix§.}
+;12;question;;;;{?1§Parce que j'ai un cours}{type=affix§.}
+;;answer;;;;{?1§{لأن عندي درسا|لان عندي درسا|لأن لدي درسا|لان لدي درسا|لأن عندي حصة|لان عندي حصة|لأن لدي حصة|لان لدي حصة}}{type=affix§.}

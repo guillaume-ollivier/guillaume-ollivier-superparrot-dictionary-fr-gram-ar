@@ -33,3 +33,19 @@
 ;;answer;;;;{?1§{الكتاب الأخضر|الكتاب الاخضر}}
 ;4;question;;;;{?1§des maisons blanches}
 ;;answer;;;;{?1§{بيوت بيضاء|منازل بيضاء}}
+;5;question;;;;{?1§un stylo bleu}
+;;answer;;;;{?1§{قلم أزرق|قلم ازرق}}
+;6;question;;;;{?1§une table noire}
+;;answer;;;;{?1§طاولة سوداء}
+;7;question;;;;{?1§un chien marron}
+;;answer;;;;{?1§كلب بني}
+;8;question;;;;{?1§la porte blanche}
+;;answer;;;;{?1§{الباب الأبيض|الباب الابيض}}
+;9;question;;;;{?1§la rose rouge}
+;;answer;;;;{?1§الوردة الحمراء}
+;10;question;;;;{?1§Le soleil est jaune}{type=affix§.}
+;;answer;;;;{?1§الشمس صفراء}{type=affix§.}
+;11;question;;;;{?1§Les arbres sont verts}{type=affix§.}
+;;answer;;;;{?1§{الأشجار خضراء|الاشجار خضراء}}{type=affix§.}
+;12;question;;;;{?1§les voitures noires}
+;;answer;;;;{?1§السيارات السوداء}

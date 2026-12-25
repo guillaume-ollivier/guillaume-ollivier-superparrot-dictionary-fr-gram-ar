@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{مائتان|مئتان}}
 ;5;question;;;;{?1§trois mille}
 ;;answer;;;;{?1§{ثلاثة آلاف|ثلاثة الاف}}
+;6;question;;;;{?1§cent livres}{type=clue§à lire}
+;;answer;;;;{?1§{مائة كتاب|مئة كتاب}}
+;7;question;;;;{?1§un million de dollars}
+;;answer;;;;{?1§مليون دولار}
+;8;question;;;;{?1§trois cents}
+;;answer;;;;{?1§{ثلاثمائة|ثلاثمئة|ثلاث مائة|ثلاث مئة}}
+;9;question;;;;{?1§cinq cents voitures}
+;;answer;;;;{?1§{خمسمائة سيارة|خمسمئة سيارة|خمس مائة سيارة|خمس مئة سيارة}}
+;10;question;;;;{?1§quatre mille dollars}
+;;answer;;;;{?1§{أربعة آلاف دولار|اربعة الاف دولار}}
+;11;question;;;;{?1§cent cinquante étudiants}
+;;answer;;;;{?1§{مائة وخمسون طالبا|مئة وخمسون طالبا}}
+;12;question;;;;{?1§deux cents dollars}
+;;answer;;;;{?1§{مائتا دولار|مئتا دولار}}

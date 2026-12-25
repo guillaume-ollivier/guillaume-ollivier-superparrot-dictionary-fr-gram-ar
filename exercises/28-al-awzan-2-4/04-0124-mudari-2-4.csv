@@ -28,8 +28,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Mon père enseigne à l'université}{type=affix§.}
-;;answer;;;;{?1§{يدرس أبي في الجامعة|يدرس ابي في الجامعة|أبي يدرس في الجامعة|ابي يدرس في الجامعة}}{type=affix§.}
+;;answer;;;;{?1§{يدرس أبي في الجامعة|يدرس ابي في الجامعة|أبي يدرس في الجامعة|ابي يدرس في الجامعة|يدرس والدي في الجامعة|والدي يدرس في الجامعة|يعلم أبي في الجامعة|يعلم ابي في الجامعة|أبي يعلم في الجامعة|ابي يعلم في الجامعة|يعلم والدي في الجامعة|والدي يعلم في الجامعة}}{type=affix§.}
 ;2;question;;;;{?1§J'envoie une lettre}{type=affix§.}
 ;;answer;;;;{?1§{أرسل رسالة|ارسل رسالة|أنا أرسل رسالة|انا ارسل رسالة}}{type=affix§.}
 ;3;question;;;;{?1§Nous voyageons demain}{type=affix§.}
 ;;answer;;;;{?1§{نسافر غدا|سنسافر غدا|سوف نسافر غدا|نحن نسافر غدا|نحن سنسافر غدا|نحن سوف نسافر غدا|غدا نسافر|غدا سنسافر|غدا سوف نسافر}}{type=affix§.}
+;4;question;;;;{?1§J'aide ma mère}{type=affix§.}
+;;answer;;;;{?1§{أساعد أمي|اساعد امي|أنا أساعد أمي|انا اساعد امي|أساعد والدتي|اساعد والدتي|أنا أساعد والدتي|انا اساعد والدتي}}{type=affix§.}
+;5;question;;;;{?1§Elle regarde le film}{type=affix§.}
+;;answer;;;;{?1§{تشاهد الفيلم|تشاهد الفلم|هي تشاهد الفيلم|هي تشاهد الفلم}}{type=affix§.}
+;6;question;;;;{?1§J'aime ma ville}{type=affix§.}
+;;answer;;;;{?1§{أحب مدينتي|احب مدينتي|أنا أحب مدينتي|انا احب مدينتي}}{type=affix§.}
+;7;question;;;;{?1§Que regardes-tu}{type=affix§?}{type=clue§à une femme, devant la télévision}
+;;answer;;;;{?1§ماذا تشاهدين}{type=affix§؟}
+;8;question;;;;{?1§Ils envoient des lettres}{type=affix§.}
+;;answer;;;;{?1§{يرسلون رسائل|هم يرسلون رسائل}}{type=affix§.}
+;9;question;;;;{?1§Ma sœur voyage beaucoup}{type=affix§.}
+;;answer;;;;{?1§{تسافر أختي كثيرا|تسافر اختي كثيرا|أختي تسافر كثيرا|اختي تسافر كثيرا}}{type=affix§.}
+;10;question;;;;{?1§L'instituteur ne ferme pas la porte}{type=affix§.}
+;;answer;;;;{?1§{لا يغلق المعلم الباب|المعلم لا يغلق الباب}}{type=affix§.}
+;11;question;;;;{?1§Elles enseignent à l'école}{type=affix§.}
+;;answer;;;;{?1§{يدرسن في المدرسة|هن يدرسن في المدرسة|يعلمن في المدرسة|هن يعلمن في المدرسة}}{type=affix§.}
+;12;question;;;;{?1§Les deux garçons nous aident}{type=affix§.}
+;;answer;;;;{?1§{يساعدنا الولدان|الولدان يساعداننا}}{type=affix§.}

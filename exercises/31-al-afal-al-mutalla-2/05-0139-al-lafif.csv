@@ -1,8 +1,8 @@
 ﻿topic;item;attribute;section;index;locale;value
 0139-1;_;title;;;fr-FR;Voir et venir
 ;;;;;ar-SA;رأى وجاء
-;;wording;;;fr-FR;Traduisez
-;;;;;ar-SA;ترجم
+;;wording;;;fr-FR;Traduisez avec {lang=ar-SA§رأى}, {lang=ar-SA§جاء} ou {lang=ar-SA§أتى}
+;;;;;ar-SA;ترجم مستعملًا «رأى» أو «جاء» أو «أتى»
 ;;categories;;;;niv-b2
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{لم يأت بعد|لم يات بعد|لم يجئ بعد|لما يأت|لما يات|لما يجئ|هو لم يأت بعد|هو لم يات بعد|هو لم يجئ بعد|هو لما يأت|هو لما يات|هو لما يجئ}}{type=affix§.}
 ;5;question;;;;{?1§Il viendra demain}{type=affix§.}
 ;;answer;;;;{?1§{سيأتي غدا|سياتي غدا|سيجيء غدا|سوف يأتي غدا|سوف ياتي غدا|سوف يجيء غدا|هو سيأتي غدا|هو سياتي غدا|هو سيجيء غدا|هو سوف يأتي غدا|هو سوف ياتي غدا|هو سوف يجيء غدا|غدا سيأتي|غدا سياتي|غدا سيجيء|غدا سوف يأتي|غدا سوف ياتي|غدا سوف يجيء}}{type=affix§.}
+;6;question;;;;{?1§Il voit le problème}{type=affix§.}
+;;answer;;;;{?1§{يرى المشكلة|هو يرى المشكلة}}{type=affix§.}
+;7;question;;;;{?1§Le directeur est venu}{type=affix§.}
+;;answer;;;;{?1§{جاء المدير|المدير جاء|أتى المدير|اتى المدير|المدير أتى|المدير اتى}}{type=affix§.}
+;8;question;;;;{?1§Nous sommes venus}{type=affix§.}
+;;answer;;;;{?1§{جئنا|أتينا|اتينا|نحن جئنا|نحن أتينا|نحن اتينا}}{type=affix§.}
+;9;question;;;;{?1§Elle a vu la lune}{type=affix§.}
+;;answer;;;;{?1§{رأت القمر|رات القمر|هي رأت القمر|هي رات القمر}}{type=affix§.}
+;10;question;;;;{?1§Vois-tu la voiture}{type=affix§?}{type=clue§à une femme}
+;;answer;;;;{?1§{هل ترين السيارة|أترين السيارة|اترين السيارة}}{type=affix§؟}
+;11;question;;;;{?1§Ils ont vu Ahmed}{type=affix§.}
+;;answer;;;;{?1§{رأوا أحمد|راوا احمد|هم رأوا أحمد|هم راوا احمد}}{type=affix§.}
+;12;question;;;;{?1§Je ne l'ai pas vue}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}
+;;answer;;;;{?1§{لم أرها|لم ارها|أنا لم أرها|انا لم ارها}}{type=affix§.}

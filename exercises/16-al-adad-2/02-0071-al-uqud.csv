@@ -28,8 +28,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§J'ai trente ans}{type=affix§.}
-;;answer;;;;{?1§عمري ثلاثون سنة}{type=affix§.}
+;;answer;;;;{?1§{عمري ثلاثون سنة|عمري ثلاثون عاما}}{type=affix§.}
 ;2;question;;;;{?1§J'ai vingt ans}{type=affix§.}
-;;answer;;;;{?1§عمري عشرون سنة}{type=affix§.}
+;;answer;;;;{?1§{عمري عشرون سنة|عمري عشرون عاما}}{type=affix§.}
 ;3;question;;;;{?1§cinquante étudiants}
 ;;answer;;;;{?1§خمسون طالبا}
+;4;question;;;;{?1§J'ai quarante ans}{type=affix§.}
+;;answer;;;;{?1§{عمري أربعون سنة|عمري اربعون سنة|عمري أربعون عاما|عمري اربعون عاما}}{type=affix§.}
+;5;question;;;;{?1§Il a cinquante ans}{type=affix§.}
+;;answer;;;;{?1§{عمره خمسون سنة|عمره خمسون عاما}}{type=affix§.}
+;6;question;;;;{?1§Elle a soixante ans}{type=affix§.}
+;;answer;;;;{?1§{عمرها ستون سنة|عمرها ستون عاما}}{type=affix§.}
+;7;question;;;;{?1§soixante-dix dollars}
+;;answer;;;;{?1§سبعون دولارا}
+;8;question;;;;{?1§quatre-vingt-dix jours}
+;;answer;;;;{?1§تسعون يوما}
+;9;question;;;;{?1§Mon frère a vingt ans}{type=affix§.}
+;;answer;;;;{?1§{عمر أخي عشرون سنة|عمر اخي عشرون سنة|أخي عمره عشرون سنة|اخي عمره عشرون سنة|عمر أخي عشرون عاما|عمر اخي عشرون عاما|أخي عمره عشرون عاما|اخي عمره عشرون عاما}}{type=affix§.}
+;10;question;;;;{?1§Il a trente-cinq ans}{type=affix§.}
+;;answer;;;;{?1§{عمره خمس وثلاثون سنة|عمره خمسة وثلاثون عاما}}{type=affix§.}
+;11;question;;;;{?1§J'ai vingt et un ans}{type=affix§.}
+;;answer;;;;{?1§{عمري إحدى وعشرون سنة|عمري احدى وعشرون سنة|عمري واحدة وعشرون سنة|عمري واحد وعشرون عاما|عمري أحد وعشرون عاما|عمري احد وعشرون عاما}}{type=affix§.}
+;12;question;;;;{?1§Elle a vingt-deux ans}{type=affix§.}
+;;answer;;;;{?1§{عمرها اثنتان وعشرون سنة|عمرها اثنان وعشرون عاما}}{type=affix§.}

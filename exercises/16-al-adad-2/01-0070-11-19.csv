@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§ثلاث عشرة سيارة}
 ;5;question;;;;{?1§dix-neuf jours}
 ;;answer;;;;{?1§تسعة عشر يوما}
+;6;question;;;;{?1§seize garçons}
+;;answer;;;;{?1§ستة عشر ولدا}
+;7;question;;;;{?1§dix-sept dollars}
+;;answer;;;;{?1§سبعة عشر دولارا}
+;8;question;;;;{?1§douze livres}
+;;answer;;;;{?1§اثنا عشر كتابا}
+;9;question;;;;{?1§onze voitures}
+;;answer;;;;{?1§{إحدى عشرة سيارة|احدى عشرة سيارة}}
+;10;question;;;;{?1§douze étudiantes}
+;;answer;;;;{?1§اثنتا عشرة طالبة}
+;11;question;;;;{?1§quatorze ans}
+;;answer;;;;{?1§{أربع عشرة سنة|اربع عشرة سنة|أربعة عشر عاما|اربعة عشر عاما}}
+;12;question;;;;{?1§dix-huit voitures}
+;;answer;;;;{?1§ثماني عشرة سيارة}

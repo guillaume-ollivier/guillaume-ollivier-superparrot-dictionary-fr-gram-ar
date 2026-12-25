@@ -1,0 +1,141 @@
+# lot E — complément 2026-12-25
+0145-1	{?1§J'ai acheté une voiture}{type=affix§.}	اشتريت سيارة || أنا اشتريت سيارة
+0145-1	{?1§Elle a acheté un stylo}{type=affix§.}	اشترت قلما || هي اشترت قلما
+0145-1	{?1§J'ai bu de l'eau}{type=affix§.}{type=clue§à l'indéfini}	شربت ماء || أنا شربت ماء
+0145-1	{?1§Il était médecin}{type=affix§.}	كان طبيبا || هو كان طبيبا
+0145-1	{?1§Il n'est pas ingénieur}{type=affix§.}	ليس مهندسا || هو ليس مهندسا || ليس بمهندس || هو ليس بمهندس
+0145-1	{?1§Il travaille beaucoup}{type=affix§.}	يعمل كثيرا || هو يعمل كثيرا
+0145-1	{?1§J'ai vu un grand chien}{type=affix§.}	رأيت كلبا كبيرا || أنا رأيت كلبا كبيرا
+0146-1	{?1§J'ai acheté des clés}{type=affix§.}	اشتريت مفاتيح || أنا اشتريت مفاتيح
+0146-1	{?1§J'ai écrit des lettres}{type=affix§.}	كتبت رسائل || أنا كتبت رسائل
+0146-1	{?1§J'ai rencontré des ministres}{type=affix§.}	قابلت وزراء || أنا قابلت وزراء
+0146-1	{?1§Ils ont construit des usines}{type=affix§.}	بنوا مصانع || هم بنوا مصانع
+0146-1	{?1§Nous avons visité de beaux jardins}{type=affix§.}	زرنا حدائق جميلة || نحن زرنا حدائق جميلة
+0146-1	{?1§Nous avons vu un grand désert}{type=affix§.}	رأينا صحراء كبيرة || نحن رأينا صحراء كبيرة || شاهدنا صحراء كبيرة || نحن شاهدنا صحراء كبيرة
+0146-1	{?1§J'ai acheté un stylo rouge}{type=affix§.}	اشتريت قلما أحمر || أنا اشتريت قلما أحمر
+0146-1	{?1§J'ai acheté des livres et des dictionnaires}{type=affix§.}	اشتريت كتبا وقواميس || أنا اشتريت كتبا وقواميس || اشتريت كتبا ومعاجم || أنا اشتريت كتبا ومعاجم
+0147-1	{?1§J'ai vu ton frère}{type=affix§.}	رأيت أخاك || أنا رأيت أخاك || شاهدت أخاك || أنا شاهدت أخاك
+0147-1	{?1§J'ai vu mon frère}{type=affix§.}	رأيت أخي || أنا رأيت أخي || شاهدت أخي || أنا شاهدت أخي
+0147-1	{?1§Le frère de Mariam est ingénieur}{type=affix§.}	أخو مريم مهندس
+0147-1	{?1§la maison de son père}{type=clue§avec l'un des cinq noms}	بيت أبيه || بيت أبيها || منزل أبيه || منزل أبيها
+0147-1	{?1§J'ai parlé avec ton père}{type=affix§.}{type=clue§avec l'un des cinq noms}	تكلمت مع أبيك || أنا تكلمت مع أبيك || تحدثت مع أبيك || أنا تحدثت مع أبيك
+0147-1	{?1§un homme savant}{type=clue§littéralement « doté de science »}	رجل ذو علم
+0147-1	{?1§J'ai vu un homme barbu}{type=affix§.}{type=clue§littéralement « doté d'une barbe »}	رأيت رجلا ذا لحية || أنا رأيت رجلا ذا لحية || شاهدت رجلا ذا لحية || أنا شاهدت رجلا ذا لحية
+0148-1	في الفصل طالب{?1§}{type=affix§.}{type=clue§lang=fr-FR§deux étudiants}	ان
+0148-1	اشتريت كتاب{?1§}{type=affix§.}{type=clue§lang=fr-FR§deux livres}	ين
+0148-1	هذا مكتب المهندس{?1§}{type=affix§.}{type=clue§lang=fr-FR§le bureau des ingénieurs}	ين
+0148-1	شكرت المعلم{?1§}{type=affix§.}{type=clue§lang=fr-FR§les institutrices}	ات
+0148-1	كان اللاعب{?1§} متعبين{type=affix§.}{type=clue§lang=fr-FR§les joueurs}	ون
+0148-1	إن الموظف{?1§} في المكتب{type=affix§.}{type=clue§lang=fr-FR§les employés}	ين
+0148-1	ليسوا مهندس{?1§}{type=affix§.}{type=clue§lang=fr-FR§Ils ne sont pas ingénieurs.}	ين
+0149-1	{?1§un avocat}	محام
+0149-1	{?1§l'avocat}	المحامي
+0149-1	{?1§un club sportif}	ناد رياضي
+0149-1	{?1§un café}{type=clue§le lieu}	مقهى
+0149-1	{?1§J'ai visité un hôpital}{type=affix§.}	زرت مستشفى || أنا زرت مستشفى
+0149-1	{?1§J'ai rencontré un avocat}{type=affix§.}	قابلت محاميا || أنا قابلت محاميا
+0149-1	{?1§J'ai parlé avec un juge}{type=affix§.}	تكلمت مع قاض || أنا تكلمت مع قاض || تحدثت مع قاض || أنا تحدثت مع قاض
+0150-1	البنت {?1§} تلعب في الحديقة أختي{type=affix§.}	التي
+0150-1	الفلم {?1§} شاهدناه أمس طويل{type=affix§.}	الذي
+0150-1	هذا هو البيت {?1§} أسكن فيه{type=affix§.}	الذي
+0150-1	أين المفتاح {?1§} كان هنا{type=affix§؟}	الذي
+0150-1	الأقلام {?1§} على الطاولة جديدة{type=affix§.}	التي
+0150-1	الرسائل {?1§} كتبتها طويلة{type=affix§.}	التي
+0150-1	الحرب {?1§} انتهت كانت طويلة{type=affix§.}	التي
+0151-1	{?1§les enfants qui jouent ici}	الأطفال الذين يلعبون هنا || الأولاد الذين يلعبون هنا
+0151-1	{?1§les gens qui habitent ici}	الناس الذين يسكنون هنا || الناس الذين يعيشون هنا
+0151-1	{?1§les étudiantes qui ont réussi}	الطالبات اللواتي نجحن || الطالبات اللاتي نجحن
+0151-1	{?1§les ingénieurs qui ont travaillé avec nous}	المهندسون الذين عملوا معنا
+0151-1	{?1§les livres que j'ai achetés}	الكتب التي اشتريتها
+0151-1	{?1§les deux étudiants qui ont réussi}	الطالبان اللذان نجحا
+0151-1	{?1§les deux filles qui jouent}	البنتان اللتان تلعبان || الفتاتان اللتان تلعبان
+0151-1	{?1§J'ai vu les deux hommes qui travaillent ici}{type=affix§.}	رأيت الرجلين اللذين يعملان هنا || أنا رأيت الرجلين اللذين يعملان هنا || شاهدت الرجلين اللذين يعملان هنا || أنا شاهدت الرجلين اللذين يعملان هنا
+0152-1	{?1§la lettre que tu as écrite}	الرسالة التي كتبتها
+0152-1	{?1§l'école où j'ai étudié}	المدرسة التي درست فيها
+0152-1	{?1§le stylo avec lequel j'écris}	القلم الذي أكتب به
+0152-1	{?1§l'homme à qui j'ai parlé}	الرجل الذي تكلمت معه || الرجل الذي تحدثت معه || الرجل الذي تكلمت إليه || الرجل الذي تحدثت إليه || الرجل الذي كلمته
+0152-1	{?1§les étudiants que j'ai rencontrés}	الطلاب الذين قابلتهم || الطلبة الذين قابلتهم || الطلاب الذين التقيت بهم || الطلبة الذين التقيت بهم
+0152-1	{?1§l'ami dont j'ai oublié le nom}	الصديق الذي نسيت اسمه
+0152-1	{?1§le film dont j'ai parlé}	الفلم الذي تكلمت عنه || الفيلم الذي تكلمت عنه || الفلم الذي تحدثت عنه || الفيلم الذي تحدثت عنه
+0153-1	{?1§une ville que j'ai visitée}	مدينة زرتها
+0153-1	{?1§une femme qui parle arabe}	امرأة تتكلم العربية || امرأة تتكلم اللغة العربية || امرأة تتحدث العربية || امرأة تتحدث اللغة العربية
+0153-1	{?1§une maison où j'ai habité}	بيت سكنت فيه || منزل سكنت فيه
+0153-1	{?1§un ami avec qui je travaille}	صديق أعمل معه
+0153-1	{?1§J'ai des amis qui habitent à Paris}{type=affix§.}	عندي أصدقاء يسكنون في باريس || لي أصدقاء يسكنون في باريس || لدي أصدقاء يسكنون في باريس
+0153-1	{?1§J'ai lu une lettre que mon père a écrite}{type=affix§.}	قرأت رسالة كتبها أبي || أنا قرأت رسالة كتبها أبي || قرأت رسالة كتبها والدي || أنا قرأت رسالة كتبها والدي
+0153-1	{?1§Celui qui a étudié a réussi}{type=affix§.}	نجح من درس || من درس نجح || نجح الذي درس || الذي درس نجح
+0153-1	{?1§Je sais ce que tu veux}{type=affix§.}{type=clue§à un homme}	أعرف ما تريد || أنا أعرف ما تريد || أعرف ما تريده || أنا أعرف ما تريده || أعرف الذي تريده || أنا أعرف الذي تريده
+0154-2	{?1§L'avion est plus rapide que le train}{type=affix§.}	الطائرة أسرع من القطار
+0154-2	{?1§La nuit est plus longue que le jour}{type=affix§.}	الليل أطول من النهار
+0154-2	{?1§Ma maison est plus petite que la tienne}{type=affix§.}	بيتي أصغر من بيتك || منزلي أصغر من منزلك
+0154-2	{?1§Elle est plus jeune que lui}{type=affix§.}	هي أصغر منه || هي أصغر منه سنا || هي أصغر سنا منه
+0154-2	{?1§Mes frères sont plus grands que moi}{type=affix§.}{type=clue§par la taille}	إخوتي أطول مني || إخواني أطول مني
+0154-2	{?1§Elle est plus intelligente que son frère}{type=affix§.}	هي أذكى من أخيها || هي أكثر ذكاء من أخيها
+0154-2	{?1§Le thé est moins cher que le café}{type=affix§.}	الشاي أرخص من القهوة || الشاي أقل ثمنا من القهوة || الشاي أقل سعرا من القهوة
+0154-2	{?1§Ma voiture est plus récente que la tienne}{type=affix§.}	سيارتي أحدث من سيارتك || سيارتي أجد من سيارتك
+0154-2	{?1§La santé vaut mieux que l'argent}{type=affix§.}	الصحة خير من المال || الصحة أفضل من المال || الصحة أحسن من المال
+0155-1	{?1§la plus longue rue}	أطول شارع
+0155-1	{?1§la langue la plus facile}	أسهل لغة
+0155-1	{?1§le meilleur restaurant}	أفضل مطعم || أحسن مطعم || خير مطعم
+0155-1	{?1§la plus belle des filles}	أجمل البنات || أجمل الفتيات
+0155-1	{?1§la plus jeune d'entre nous}	أصغرنا || أصغرنا سنا
+0155-1	{?1§Le Caire est la plus grande ville arabe}{type=affix§.}	القاهرة أكبر مدينة عربية || القاهرة هي أكبر مدينة عربية
+0155-1	{?1§Le Nil est le plus long fleuve d'Afrique}{type=affix§.}	النيل أطول نهر في إفريقيا || النيل هو أطول نهر في إفريقيا || النيل أطول نهر في أفريقيا || النيل هو أطول نهر في أفريقيا
+0156-1	{?1§Je travaille davantage}{type=affix§.}	أعمل أكثر || أنا أعمل أكثر
+0156-1	{?1§Cette rue est moins encombrée}{type=affix§.}	هذا الشارع أقل ازدحاما || هذا الشارع أقل زحاما
+0156-1	{?1§Il est moins actif que son frère}{type=affix§.}	هو أقل نشاطا من أخيه || هو أقل من أخيه نشاطا
+0156-1	{?1§Elle est plus studieuse que lui}{type=affix§.}	هي أكثر اجتهادا منه || هي أكثر منه اجتهادا || هي أشد اجتهادا منه || هي أشد منه اجتهادا
+0156-1	{?1§Elle est plus patiente que moi}{type=affix§.}	هي أكثر صبرا مني || هي أكثر مني صبرا || هي أصبر مني || هي أشد صبرا مني || هي أشد مني صبرا
+0156-1	{?1§Ce mot est plus utilisé}{type=affix§.}	هذه الكلمة أكثر استعمالا || هذه الكلمة أكثر استخداما
+0156-1	{?1§Ce problème est plus compliqué}{type=affix§.}	هذه المشكلة أكثر تعقيدا || هذه المشكلة أشد تعقيدا || هذه المشكلة أعقد
+0156-1	{?1§plus rouge}	أشد حمرة || أكثر حمرة || أشد احمرارا || أكثر احمرارا
+0157-1	{?1§ma sœur aînée}	أختي الكبرى || أختي الكبيرة
+0157-1	{?1§mon petit frère}	أخي الأصغر || أخي الصغير
+0157-1	{?1§la première leçon}	الدرس الأول || أول درس
+0157-1	{?1§la première année}	السنة الأولى || العام الأول || أول سنة || أول عام
+0157-1	{?1§les études supérieures}{type=clue§littéralement « les plus hautes »}	الدراسات العليا
+0157-1	{?1§le Moyen Âge}{type=clue§littéralement « les siècles du milieu »}	القرون الوسطى || العصور الوسطى
+0157-1	{?1§l'Asie centrale}{type=clue§littéralement « l'Asie du milieu »}	آسيا الوسطى
+0157-1	{?1§la Grande-Bretagne}{type=clue§{au superlatif de {lang=ar-SA§عظيم}}}	بريطانيا العظمى
+0158-1	{?1§Que cette ville est belle}{type=affix§!}	ما أجمل هذه المدينة
+0158-1	{?1§Comme cette leçon est facile}{type=affix§!}	ما أسهل هذا الدرس
+0158-1	{?1§Comme la route est longue}{type=affix§!}	ما أطول الطريق
+0158-1	{?1§Comme il est grand}{type=affix§!}{type=clue§par la taille}	ما أطوله
+0158-1	{?1§Qu'ils sont généreux}{type=affix§!}	ما أكرمهم
+0158-1	{?1§Comme tes yeux sont beaux}{type=affix§!}	ما أجمل عينيك || ما أجمل عيونك
+0158-1	{?1§Quelle journée}{type=affix§!}	يا له من يوم
+0158-1	{?1§Quelle nuit}{type=affix§!}	يا لها من ليلة
+0159-1	{?1§La voiture a été volée}{type=affix§.}	سرقت السيارة || السيارة سرقت
+0159-1	{?1§Le pain a été mangé}{type=affix§.}	أكل الخبز || الخبز أكل
+0159-1	{?1§L'homme a été tué}{type=affix§.}	قتل الرجل || الرجل قتل
+0159-1	{?1§Nous sommes nés en Égypte}{type=affix§.}	ولدنا في مصر || نحن ولدنا في مصر
+0159-1	{?1§Les fenêtres ont été ouvertes}{type=affix§.}	فتحت النوافذ || النوافذ فتحت || فتحت الشبابيك || الشبابيك فتحت
+0159-1	{?1§La lettre a été écrite hier}{type=affix§.}	كتبت الرسالة أمس || الرسالة كتبت أمس || كتبت أمس الرسالة || أمس كتبت الرسالة
+0159-1	{?1§La clé a été trouvée dans la voiture}{type=affix§.}	وجد المفتاح في السيارة || المفتاح وجد في السيارة || عثر على المفتاح في السيارة
+0159-1	{?1§La maison a été construite}{type=affix§.}	بني البيت || البيت بني || بني المنزل || المنزل بني
+0160-1	{?1§Comment s'écrit ton nom}{type=affix§?}	كيف يكتب اسمك
+0160-1	{?1§L'arabe s'écrit de droite à gauche}{type=affix§.}	تكتب العربية من اليمين إلى اليسار || العربية تكتب من اليمين إلى اليسار || تكتب اللغة العربية من اليمين إلى اليسار || اللغة العربية تكتب من اليمين إلى اليسار
+0160-1	{?1§Ce mot s'écrit avec une hamza}{type=affix§.}	تكتب هذه الكلمة بالهمزة || هذه الكلمة تكتب بالهمزة || تكتب هذه الكلمة بهمزة || هذه الكلمة تكتب بهمزة
+0160-1	{?1§Les portes ouvrent à huit heures}{type=affix§.}	تفتح الأبواب في الثامنة || الأبواب تفتح في الثامنة || تفتح الأبواب في الساعة الثامنة || الأبواب تفتح في الساعة الثامنة
+0160-1	{?1§Il y a un bon restaurant ici}{type=affix§.}	يوجد مطعم جيد هنا || يوجد هنا مطعم جيد || هناك مطعم جيد هنا || هنا يوجد مطعم جيد || هنا مطعم جيد
+0160-1	{?1§Le thé se boit avec du sucre}{type=affix§.}	يشرب الشاي بالسكر || الشاي يشرب بالسكر || يشرب الشاي مع السكر || الشاي يشرب مع السكر || يشرب الشاي بسكر || الشاي يشرب بسكر || يشرب الشاي مع سكر || الشاي يشرب مع سكر
+0160-1	{?1§Cette porte ne s'ouvre pas}{type=affix§.}	لا يفتح هذا الباب || هذا الباب لا يفتح || لا ينفتح هذا الباب || هذا الباب لا ينفتح
+0160-1	{?1§Le pain se vend ici}{type=affix§.}	يباع الخبز هنا || يباع هنا الخبز || الخبز يباع هنا || هنا يباع الخبز
+0161-1	{?1§La porte a été fermée}{type=affix§.}	أغلق الباب || الباب أغلق || أقفل الباب || الباب أقفل
+0161-1	{?1§Un nouveau président a été élu}{type=affix§.}	انتخب رئيس جديد
+0161-1	{?1§Elle a été vue à la gare}{type=affix§.}	شوهدت في المحطة || هي شوهدت في المحطة || شوهدت في محطة القطار || هي شوهدت في محطة القطار
+0161-1	{?1§Les invités ont été accueillis}{type=affix§.}	استقبل الضيوف || الضيوف استقبلوا
+0161-1	{?1§La voiture a été réparée}{type=affix§.}	أصلحت السيارة || السيارة أصلحت || صلحت السيارة || السيارة صلحت
+0161-1	{?1§Cet homme est respecté}{type=affix§.}{type=clue§avec un verbe}	يحترم هذا الرجل || هذا الرجل يحترم
+0161-1	{?1§L'arabe est enseigné à l'université}{type=affix§.}	تدرس العربية في الجامعة || العربية تدرس في الجامعة || تدرس اللغة العربية في الجامعة || اللغة العربية تدرس في الجامعة || تعلم العربية في الجامعة || العربية تعلم في الجامعة || تعلم اللغة العربية في الجامعة || اللغة العربية تعلم في الجامعة
+0161-1	{?1§La lettre n'a pas été envoyée}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}	لم ترسل الرسالة || الرسالة لم ترسل
+0161-1	{?1§On s'est mis d'accord sur la date}{type=affix§.}{type=clue§au passif impersonnel}	اتفق على الموعد || اتفق على التاريخ
+0162-1	{?1§La porte a été ouverte}{type=affix§.}	تم فتح الباب
+0162-1	{?1§La lettre a été envoyée}{type=affix§.}	تم إرسال الرسالة
+0162-1	{?1§Le problème a été résolu}{type=affix§.}	تم حل المشكلة
+0162-1	{?1§Les billets ont été vendus}{type=affix§.}	تم بيع التذاكر
+0162-1	{?1§La réunion a été reportée}{type=affix§.}	تم تأجيل الاجتماع
+0162-1	{?1§L'accord a été signé}{type=affix§.}	تم توقيع الاتفاق || تم توقيع الاتفاقية || تم التوقيع على الاتفاق || تم التوقيع على الاتفاقية
+0162-1	{?1§Elle a été reçue par le ministre}{type=affix§.}	تم استقبالها من قبل الوزير
+0162-1	{?1§Le musée sera inauguré demain}{type=affix§.}	سيتم افتتاح المتحف غدا || سوف يتم افتتاح المتحف غدا || غدا سيتم افتتاح المتحف || غدا سوف يتم افتتاح المتحف || سيتم غدا افتتاح المتحف || سوف يتم غدا افتتاح المتحف
+0162-1	{?1§L'hôpital n'a pas été construit}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}	لم يتم بناء المستشفى

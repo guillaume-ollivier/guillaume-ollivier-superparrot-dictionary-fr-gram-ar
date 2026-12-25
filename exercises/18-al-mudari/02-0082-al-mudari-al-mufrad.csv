@@ -33,3 +33,19 @@
 ;;answer;;;;{?1§{تذهب إلى المدرسة|تذهب الى المدرسة|هي تذهب إلى المدرسة|هي تذهب الى المدرسة}}{type=affix§.}
 ;4;question;;;;{?1§Il sort}{type=affix§.}
 ;;answer;;;;{?1§{يخرج|هو يخرج}}{type=affix§.}
+;5;question;;;;{?1§Elle écrit la leçon}{type=affix§.}
+;;answer;;;;{?1§{تكتب الدرس|هي تكتب الدرس}}{type=affix§.}
+;6;question;;;;{?1§Il boit du thé}{type=affix§.}
+;;answer;;;;{?1§{يشرب الشاي|يشرب شايا|هو يشرب الشاي|هو يشرب شايا}}{type=affix§.}
+;7;question;;;;{?1§J'étudie l'arabe}{type=affix§.}
+;;answer;;;;{?1§{أدرس العربية|ادرس العربية|أدرس اللغة العربية|ادرس اللغة العربية|أنا أدرس العربية|انا ادرس العربية|أنا أدرس اللغة العربية|انا ادرس اللغة العربية}}{type=affix§.}
+;8;question;;;;{?1§Je vais à la gare}{type=affix§.}
+;;answer;;;;{?1§{أذهب إلى المحطة|اذهب الى المحطة|أنا أذهب إلى المحطة|انا اذهب الى المحطة|أذهب إلى محطة القطار|اذهب الى محطة القطار|أنا أذهب إلى محطة القطار|انا اذهب الى محطة القطار}}{type=affix§.}
+;9;question;;;;{?1§Elle sort de la maison}{type=affix§.}
+;;answer;;;;{?1§{تخرج من البيت|تخرج من المنزل|هي تخرج من البيت|هي تخرج من المنزل}}{type=affix§.}
+;10;question;;;;{?1§Vas-tu à l'université}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§{هل تذهب إلى الجامعة|هل تذهب الى الجامعة|أتذهب إلى الجامعة|اتذهب الى الجامعة}}{type=affix§؟}
+;11;question;;;;{?1§Tu écris une lettre}{type=affix§.}{type=clue§à une femme}
+;;answer;;;;{?1§{تكتبين رسالة|أنت تكتبين رسالة|انت تكتبين رسالة}}{type=affix§.}
+;12;question;;;;{?1§Où étudies-tu}{type=affix§?}{type=clue§à une femme}
+;;answer;;;;{?1§{أين تدرسين|اين تدرسين}}{type=affix§؟}

@@ -31,3 +31,21 @@
 ;;answer;;;;{?1§{نشرب الشاي|نحن نشرب الشاي|نشرب شايا|نحن نشرب شايا}}{type=affix§.}
 ;3;question;;;;{?1§Vous sortez}{type=affix§?}{type=clue§à des hommes}
 ;;answer;;;;{?1§{هل تخرجون|تخرجون|أتخرجون|اتخرجون|أنتم تخرجون|انتم تخرجون}}{type=affix§؟}
+;4;question;;;;{?1§Nous allons à l'école}{type=affix§.}
+;;answer;;;;{?1§{نذهب إلى المدرسة|نذهب الى المدرسة|نحن نذهب إلى المدرسة|نحن نذهب الى المدرسة}}{type=affix§.}
+;5;question;;;;{?1§Nous étudions l'arabe}{type=affix§.}
+;;answer;;;;{?1§{ندرس العربية|ندرس اللغة العربية|نحن ندرس العربية|نحن ندرس اللغة العربية}}{type=affix§.}
+;6;question;;;;{?1§Ils vont au marché}{type=affix§.}
+;;answer;;;;{?1§{يذهبون إلى السوق|يذهبون الى السوق|هم يذهبون إلى السوق|هم يذهبون الى السوق}}{type=affix§.}
+;7;question;;;;{?1§Qu'étudiez-vous}{type=affix§?}{type=clue§à des hommes}
+;;answer;;;;{?1§ماذا تدرسون}{type=affix§؟}
+;8;question;;;;{?1§Allez-vous à l'université}{type=affix§?}{type=clue§à des hommes}
+;;answer;;;;{?1§{هل تذهبون إلى الجامعة|هل تذهبون الى الجامعة|أتذهبون إلى الجامعة|اتذهبون الى الجامعة}}{type=affix§؟}
+;9;question;;;;{?1§Elles écrivent la leçon}{type=affix§.}
+;;answer;;;;{?1§{يكتبن الدرس|هن يكتبن الدرس}}{type=affix§.}
+;10;question;;;;{?1§Elles jouent dans le jardin}{type=affix§.}
+;;answer;;;;{?1§{يلعبن في الحديقة|هن يلعبن في الحديقة}}{type=affix§.}
+;11;question;;;;{?1§Vous buvez du café}{type=affix§.}{type=clue§à des femmes}
+;;answer;;;;{?1§{تشربن القهوة|تشربن قهوة|أنتن تشربن القهوة|انتن تشربن القهوة|أنتن تشربن قهوة|انتن تشربن قهوة}}{type=affix§.}
+;12;question;;;;{?1§Où allez-vous}{type=affix§?}{type=clue§à des femmes}
+;;answer;;;;{?1§{إلى أين تذهبن|الى اين تذهبن|أين تذهبن|اين تذهبن}}{type=affix§؟}

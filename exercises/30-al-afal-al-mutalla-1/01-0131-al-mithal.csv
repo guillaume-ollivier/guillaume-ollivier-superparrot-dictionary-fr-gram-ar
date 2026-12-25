@@ -16,6 +16,20 @@
 ;;answer;;;;{?1§يضع}
 ;5;question;;;;{?1§ولد}
 ;;answer;;;;{?1§يلد}
+;6;question;;;;{?1§وصف}{type=clue§lang=fr-FR§décrire}
+;;answer;;;;{?1§يصف}
+;7;question;;;;{?1§وعد}{type=clue§lang=fr-FR§promettre}
+;;answer;;;;{?1§يعد}
+;8;question;;;;{?1§وزن}{type=clue§lang=fr-FR§peser}
+;;answer;;;;{?1§يزن}
+;9;question;;;;{?1§وجب}{type=clue§lang=fr-FR§falloir, être obligatoire}
+;;answer;;;;{?1§يجب}
+;10;question;;;;{?1§وقع}{type=clue§lang=fr-FR§tomber}
+;;answer;;;;{?1§يقع}
+;11;question;;;;{?1§ورث}{type=clue§lang=fr-FR§hériter}
+;;answer;;;;{?1§يرث}
+;12;question;;;;{?1§وثق}{type=clue§lang=fr-FR§avoir confiance}
+;;answer;;;;{?1§يثق}
 0131-2;_;title;;;fr-FR;Phrases
 ;;;;;ar-SA;جمل
 ;;wording;;;fr-FR;Traduisez
@@ -29,3 +43,21 @@
 ;;answer;;;;{?1§ضع الكتاب على الطاولة}{type=affix§!}
 ;3;question;;;;{?1§Je ne trouve pas la clé}{type=affix§.}
 ;;answer;;;;{?1§{لا أجد المفتاح|لا اجد المفتاح|أنا لا أجد المفتاح|انا لا اجد المفتاح}}{type=affix§.}
+;4;question;;;;{?1§Nous sommes arrivés}{type=affix§.}
+;;answer;;;;{?1§{وصلنا|نحن وصلنا}}{type=affix§.}
+;5;question;;;;{?1§Elle pose la tasse sur la table}{type=affix§.}
+;;answer;;;;{?1§{تضع الفنجان على الطاولة|هي تضع الفنجان على الطاولة}}{type=affix§.}
+;6;question;;;;{?1§Le train s'arrête ici}{type=affix§.}
+;;answer;;;;{?1§{يقف القطار هنا|القطار يقف هنا|يتوقف القطار هنا|القطار يتوقف هنا}}{type=affix§.}
+;7;question;;;;{?1§Quand arrivez-vous}{type=affix§?}{type=clue§à des hommes}
+;;answer;;;;{?1§متى تصلون}{type=affix§؟}
+;8;question;;;;{?1§Nous ne trouvons pas la route}{type=affix§.}
+;;answer;;;;{?1§{لا نجد الطريق|نحن لا نجد الطريق}}{type=affix§.}
+;9;question;;;;{?1§Arrêtez-vous}{type=affix§!}{type=clue§à des hommes}
+;;answer;;;;{?1§{قفوا|توقفوا}}{type=affix§!}
+;10;question;;;;{?1§Je n'ai pas trouvé mon stylo}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}
+;;answer;;;;{?1§{لم أجد قلمي|لم اجد قلمي|أنا لم أجد قلمي|انا لم اجد قلمي}}{type=affix§.}
+;11;question;;;;{?1§Ne pose pas le sac ici}{type=affix§!}{type=clue§à une femme}
+;;answer;;;;{?1§لا تضعي الحقيبة هنا}{type=affix§!}
+;12;question;;;;{?1§Elles posent les livres sur la table}{type=affix§.}
+;;answer;;;;{?1§{يضعن الكتب على الطاولة|هن يضعن الكتب على الطاولة}}{type=affix§.}

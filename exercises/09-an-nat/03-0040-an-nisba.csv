@@ -16,6 +16,20 @@
 ;;answer;;;;{?1§تاريخي}
 ;5;question;;;;{?1§سوريا}
 ;;answer;;;;{?1§سوري}
+;6;question;;;;{?1§تونس}
+;;answer;;;;{?1§تونسي}
+;7;question;;;;{?1§فرنسا}
+;;answer;;;;{?1§فرنسي}
+;8;question;;;;{?1§الصين}{type=clue§la Chine}
+;;answer;;;;{?1§صيني}
+;9;question;;;;{?1§السودان}{type=clue§le Soudan}
+;;answer;;;;{?1§سوداني}
+;10;question;;;;{?1§الأردن}{type=clue§la Jordanie}
+;;answer;;;;{?1§{أردني|اردني}}
+;11;question;;;;{?1§رياضة}{type=clue§le sport}
+;;answer;;;;{?1§رياضي}
+;12;question;;;;{?1§مدرسة}
+;;answer;;;;{?1§مدرسي}
 0040-2;_;title;;;fr-FR;Nationalités
 ;;;;;ar-SA;الجنسيات
 ;;wording;;;fr-FR;Traduisez
@@ -31,3 +45,19 @@
 ;;answer;;;;{?1§هو لبناني}{type=affix§.}
 ;4;question;;;;{?1§Elles sont égyptiennes}{type=affix§.}
 ;;answer;;;;{?1§هن مصريات}{type=affix§.}
+;5;question;;;;{?1§Elle est tunisienne}{type=affix§.}
+;;answer;;;;{?1§هي تونسية}{type=affix§.}
+;6;question;;;;{?1§un restaurant libanais}
+;;answer;;;;{?1§مطعم لبناني}
+;7;question;;;;{?1§une voiture française}
+;;answer;;;;{?1§سيارة فرنسية}
+;8;question;;;;{?1§un livre historique}
+;;answer;;;;{?1§كتاب تاريخي}
+;9;question;;;;{?1§Ils sont égyptiens}{type=affix§.}
+;;answer;;;;{?1§هم مصريون}{type=affix§.}
+;10;question;;;;{?1§Nous sommes françaises}{type=affix§.}{type=clue§plusieurs femmes}
+;;answer;;;;{?1§نحن فرنسيات}{type=affix§.}
+;11;question;;;;{?1§Ils sont arabes}{type=affix§.}
+;;answer;;;;{?1§هم عرب}{type=affix§.}
+;12;question;;;;{?1§les villes arabes}
+;;answer;;;;{?1§المدن العربية}

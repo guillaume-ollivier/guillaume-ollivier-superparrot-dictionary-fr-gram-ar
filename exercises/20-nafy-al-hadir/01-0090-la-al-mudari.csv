@@ -7,7 +7,7 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Je ne sais pas}{type=affix§.}
-;;answer;;;;{?1§{لا أعرف|لا اعرف|أنا لا أعرف|انا لا اعرف}}{type=affix§.}
+;;answer;;;;{?1§{لا أعرف|لا اعرف|أنا لا أعرف|انا لا اعرف|لا أعلم|لا اعلم|أنا لا أعلم|انا لا اعلم|لا أدري|لا ادري|أنا لا أدري|انا لا ادري}}{type=affix§.}
 ;2;question;;;;{?1§Il ne boit pas de café}{type=affix§.}
 ;;answer;;;;{?1§{لا يشرب القهوة|هو لا يشرب القهوة|لا يشرب قهوة|هو لا يشرب قهوة}}{type=affix§.}
 ;3;question;;;;{?1§Nous ne comprenons pas}{type=affix§.}
@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{لا يخرجن|هن لا يخرجن}}{type=affix§.}
 ;5;question;;;;{?1§Tu ne joues pas}{type=affix§?}{type=clue§à un homme}
 ;;answer;;;;{?1§{ألا تلعب|الا تلعب|لا تلعب|أنت لا تلعب|انت لا تلعب}}{type=affix§؟}
+;6;question;;;;{?1§Ils n'étudient pas}{type=affix§.}
+;;answer;;;;{?1§{لا يدرسون|هم لا يدرسون}}{type=affix§.}
+;7;question;;;;{?1§Tu ne comprends pas}{type=affix§.}{type=clue§à une femme}
+;;answer;;;;{?1§{لا تفهمين|أنت لا تفهمين|انت لا تفهمين}}{type=affix§.}
+;8;question;;;;{?1§Elle ne mange pas de pain}{type=affix§.}
+;;answer;;;;{?1§{لا تأكل الخبز|لا تاكل الخبز|لا تأكل خبزا|لا تاكل خبزا|هي لا تأكل الخبز|هي لا تاكل الخبز|هي لا تأكل خبزا|هي لا تاكل خبزا}}{type=affix§.}
+;9;question;;;;{?1§Vous ne connaissez pas la ville}{type=affix§.}{type=clue§à des hommes}
+;;answer;;;;{?1§{لا تعرفون المدينة|أنتم لا تعرفون المدينة|انتم لا تعرفون المدينة}}{type=affix§.}
+;10;question;;;;{?1§Ils ne travaillent pas}{type=affix§.}{type=clue§eux deux}
+;;answer;;;;{?1§{لا يعملان|هما لا يعملان}}{type=affix§.}
+;11;question;;;;{?1§Les étudiants ne comprennent pas la question}{type=affix§.}
+;;answer;;;;{?1§{لا يفهم الطلاب السؤال|لا يفهم الطلبة السؤال|الطلاب لا يفهمون السؤال|الطلبة لا يفهمون السؤال}}{type=affix§.}
+;12;question;;;;{?1§Non, nous n'habitons pas ici}{type=affix§.}
+;;answer;;;;{?1§{لا، لا نسكن هنا|لا لا نسكن هنا|لا، نحن لا نسكن هنا|لا نحن لا نسكن هنا|لا، لا نعيش هنا|لا لا نعيش هنا|لا، نحن لا نعيش هنا|لا نحن لا نعيش هنا}}{type=affix§.}

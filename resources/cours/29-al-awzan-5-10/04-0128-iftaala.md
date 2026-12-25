@@ -21,3 +21,5 @@ lang: ar
 > *اِجْتَمَعَ الوُزَرَاءُ أَمْسِ.*
 > _iǧtamaʿa l-wuzarāʾu ʾamsi._
 > Les ministres se sont réunis hier.
+
+**4** « Rencontrer » se dit *قَابَلَ* (§29.2) ou, à la forme VIII, *اِلْتَقَى*, avec ou sans *بِـ* : *اِلْتَقَيْتُ بِصَدِيقِي* _iltaqaytu bi-ṣadīqī_ (j'ai rencontré mon ami).

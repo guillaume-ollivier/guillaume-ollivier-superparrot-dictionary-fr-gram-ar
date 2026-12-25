@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{نعم، أنا طالبة|نعم، انا طالبة|نعم أنا طالبة|نعم انا طالبة}}{type=affix§.}
 ;5;question;;;;{?1§Elle est ingénieure}{type=affix§.}
 ;;answer;;;;{?1§هي مهندسة}{type=affix§.}
+;6;question;;;;{?1§Il est fatigué}{type=affix§.}
+;;answer;;;;{?1§هو متعب}{type=affix§.}
+;7;question;;;;{?1§Elle est fatiguée}{type=affix§.}
+;;answer;;;;{?1§هي متعبة}{type=affix§.}
+;8;question;;;;{?1§Je suis ingénieure}{type=affix§.}
+;;answer;;;;{?1§{أنا مهندسة|انا مهندسة}}{type=affix§.}
+;9;question;;;;{?1§Tu es intelligente}{type=affix§.}
+;;answer;;;;{?1§{أنت ذكية|انت ذكية}}{type=affix§.}
+;10;question;;;;{?1§Tu es étudiant}{type=affix§?}
+;;answer;;;;{?1§{أنت طالب|انت طالب|هل أنت طالب|هل انت طالب|أأنت طالب|اانت طالب}}{type=affix§؟}
+;11;question;;;;{?1§Es-tu fatigué}{type=affix§?}
+;;answer;;;;{?1§{هل أنت متعب|هل انت متعب|أأنت متعب|اانت متعب}}{type=affix§؟}
+;12;question;;;;{?1§Non, je suis médecin}{type=affix§.}{type=clue§une femme parle}
+;;answer;;;;{?1§{لا، أنا طبيبة|لا، انا طبيبة|لا أنا طبيبة|لا انا طبيبة}}{type=affix§.}

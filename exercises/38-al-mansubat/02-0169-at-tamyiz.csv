@@ -8,9 +8,25 @@
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§un kilo de viande}
 ;;answer;;;;{?1§{كيلوغرام لحما|كيلو لحما|كيلو لحم|كيلوغرام لحم|كيلو من اللحم|كيلوغرام من اللحم}}
-;2;question;;;;{?1§Le verre s'est rempli d'eau}{type=affix§.}
-;;answer;;;;{?1§{امتلأت الكأس ماء|امتلات الكاس ماء}}{type=affix§.}
+;2;question;;;;{?1§Le verre s'est rempli d'eau}{type=affix§.}{type=clue§sans préposition}
+;;answer;;;;{?1§{امتلأت الكأس ماء|امتلات الكاس ماء|الكأس امتلأت ماء|الكاس امتلات ماء|امتلأ الكوب ماء|امتلا الكوب ماء|الكوب امتلأ ماء|الكوب امتلا ماء}}{type=affix§.}
 ;3;question;;;;{?1§vingt étudiants}
 ;;answer;;;;{?1§عشرون طالبا}
 ;4;question;;;;{?1§plus actif}
-;;answer;;;;{?1§{أكثر نشاطا|اكثر نشاطا|أنشط|انشط}}
+;;answer;;;;{?1§{أكثر نشاطا|اكثر نشاطا|أنشط|انشط|أشد نشاطا|اشد نشاطا}}
+;5;question;;;;{?1§quinze livres}
+;;answer;;;;{?1§خمسة عشر كتابا}
+;6;question;;;;{?1§onze voitures}
+;;answer;;;;{?1§{إحدى عشرة سيارة|احدى عشرة سيارة}}
+;7;question;;;;{?1§trente-cinq étudiantes}
+;;answer;;;;{?1§خمس وثلاثون طالبة}
+;8;question;;;;{?1§Combien de livres as-tu}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§{كم كتابا عندك|كم كتابا لديك|كم كتابا لك}}{type=affix§؟}
+;9;question;;;;{?1§un litre de lait}
+;;answer;;;;{?1§{لتر حليبا|لتر حليب|لتر من الحليب|لتر لبنا|لتر لبن|لتر من اللبن|ليتر حليبا|ليتر حليب|ليتر من الحليب|ليتر لبنا|ليتر لبن|ليتر من اللبن}}
+;10;question;;;;{?1§plus appliqué}{type=clue§un élève}
+;;answer;;;;{?1§{أكثر اجتهادا|اكثر اجتهادا|أشد اجتهادا|اشد اجتهادا}}
+;11;question;;;;{?1§La classe s'est remplie d'étudiants}{type=affix§.}{type=clue§sans préposition}
+;;answer;;;;{?1§{امتلأ الصف طلابا|امتلا الصف طلابا|امتلأ الصف طلبة|امتلا الصف طلبة|الصف امتلأ طلابا|الصف امتلا طلابا|الصف امتلأ طلبة|الصف امتلا طلبة|امتلأ الفصل طلابا|امتلا الفصل طلابا|امتلأ الفصل طلبة|امتلا الفصل طلبة|الفصل امتلأ طلابا|الفصل امتلا طلابا|الفصل امتلأ طلبة|الفصل امتلا طلبة}}{type=affix§.}
+;12;question;;;;{?1§Le nombre d'habitants a augmenté d'un million}{type=affix§.}{type=clue§sans préposition}
+;;answer;;;;{?1§{ازداد عدد السكان مليونا|زاد عدد السكان مليونا|عدد السكان ازداد مليونا|عدد السكان زاد مليونا}}{type=affix§.}

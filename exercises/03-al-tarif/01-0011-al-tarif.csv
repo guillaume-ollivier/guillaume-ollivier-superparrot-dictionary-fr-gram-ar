@@ -35,3 +35,17 @@
 ;;answer;;;;{?1§قلم}
 ;5;question;;;;{?1§la mère}
 ;;answer;;;;{?1§{الأم|الام}}
+;6;question;;;;{?1§une porte}
+;;answer;;;;{?1§باب}
+;7;question;;;;{?1§le garçon}
+;;answer;;;;{?1§الولد}
+;8;question;;;;{?1§un livre}
+;;answer;;;;{?1§كتاب}
+;9;question;;;;{?1§la maison}
+;;answer;;;;{?1§{البيت|المنزل}}
+;10;question;;;;{?1§une école}
+;;answer;;;;{?1§مدرسة}
+;11;question;;;;{?1§le stylo}
+;;answer;;;;{?1§القلم}
+;12;question;;;;{?1§une fille}{type=clue§et non un garçon}
+;;answer;;;;{?1§{بنت|فتاة}}

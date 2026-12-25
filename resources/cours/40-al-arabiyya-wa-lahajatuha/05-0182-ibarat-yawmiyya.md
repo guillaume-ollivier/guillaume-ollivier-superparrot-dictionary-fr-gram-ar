@@ -12,10 +12,10 @@ lang: ar
 | *الحَمْدُ لِلّٰهِ* | louange à Dieu | « Dieu merci », « ça va » |
 | *بِسْمِ اللّٰهِ* | au nom de Dieu | avant de commencer, de manger |
 | *اللّٰهُ أَعْلَمُ* | Dieu sait mieux | « je ne sais pas trop » |
-| *مَبْرُوك* | béni | « félicitations » ; réponse *اللّٰهُ يُبَارِكُ فِيكَ* |
+| *مَبْرُوك* (plus soigné : *مُبَارَك*) | béni | « félicitations » ; réponse *اللّٰهُ يُبَارِكُ فِيكَ* |
 
 > *أَرَاكَ غَدًا، إِنْ شَاءَ اللّٰهُ.*
 > _ʾarāka ġadan, ʾin šāʾa llāhu._
 > À demain, j'espère. (litt. je te verrai demain, si Dieu le veut)
 
-**2** Pour souhaiter bon appétit : *بِالهَنَاءِ وَالشِّفَاءِ* ; bon rétablissement : *سَلَامَتُكَ*.
+**2** Pour souhaiter bon appétit : *بِالهَنَاءِ وَالشِّفَاءِ* ou *شَهِيَّةً طَيِّبَةً* ; bon rétablissement : *سَلَامَتُكَ* ou *أَلْفُ سَلَامَةٍ*.

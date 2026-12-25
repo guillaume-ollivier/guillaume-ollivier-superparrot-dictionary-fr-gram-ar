@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§ذلك الكتاب}
 ;5;question;;;;{?1§cette voiture-là}
 ;;answer;;;;{?1§تلك السيارة}
+;6;question;;;;{?1§cette école-là}
+;;answer;;;;{?1§تلك المدرسة}
+;7;question;;;;{?1§cette rue-là}
+;;answer;;;;{?1§ذلك الشارع}
+;8;question;;;;{?1§cette maison-là}
+;;answer;;;;{?1§{ذلك البيت|ذلك المنزل}}
+;9;question;;;;{?1§Cet homme-là est fatigué}{type=affix§.}
+;;answer;;;;{?1§ذلك الرجل متعب}{type=affix§.}
+;10;question;;;;{?1§Cette fille-là est intelligente}{type=affix§.}
+;;answer;;;;{?1§{تلك البنت ذكية|تلك الفتاة ذكية}}{type=affix§.}
+;11;question;;;;{?1§Cette table-là est vieille}{type=affix§.}
+;;answer;;;;{?1§تلك الطاولة قديمة}{type=affix§.}
+;12;question;;;;{?1§ces livres-là}
+;;answer;;;;{?1§تلك الكتب}

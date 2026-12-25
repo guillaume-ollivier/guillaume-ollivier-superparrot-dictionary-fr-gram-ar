@@ -12,3 +12,21 @@
 ;;answer;;;;{?1§{استقبل الضيوف|هو استقبل الضيوف}}{type=affix§.}
 ;3;question;;;;{?1§J'utilise un stylo}{type=affix§.}
 ;;answer;;;;{?1§{أستعمل قلما|استعمل قلما|أستخدم قلما|استخدم قلما|أنا أستعمل قلما|انا استعمل قلما|أنا أستخدم قلما|انا استخدم قلما}}{type=affix§.}
+;4;question;;;;{?1§Je me suis réveillé}{type=affix§.}
+;;answer;;;;{?1§{استيقظت|أنا استيقظت|انا استيقظت}}{type=affix§.}
+;5;question;;;;{?1§Elle a utilisé la voiture}{type=affix§.}
+;;answer;;;;{?1§{استعملت السيارة|استخدمت السيارة|هي استعملت السيارة|هي استخدمت السيارة}}{type=affix§.}
+;6;question;;;;{?1§J'ai accueilli mon ami à l'aéroport}{type=affix§.}
+;;answer;;;;{?1§{استقبلت صديقي في المطار|أنا استقبلت صديقي في المطار|انا استقبلت صديقي في المطار}}{type=affix§.}
+;7;question;;;;{?1§Il a demandé pardon à Dieu}{type=affix§.}
+;;answer;;;;{?1§{استغفر الله|هو استغفر الله}}{type=affix§.}
+;8;question;;;;{?1§l'accueil des invités}
+;;answer;;;;{?1§استقبال الضيوف}
+;9;question;;;;{?1§Elle se réveille à six heures}{type=affix§.}
+;;answer;;;;{?1§{تستيقظ في السادسة|تستيقظ في الساعة السادسة|هي تستيقظ في السادسة|هي تستيقظ في الساعة السادسة|تستيقظ الساعة السادسة|هي تستيقظ الساعة السادسة}}{type=affix§.}
+;10;question;;;;{?1§Ils utilisent le dictionnaire}{type=affix§.}
+;;answer;;;;{?1§{يستعملون القاموس|يستخدمون القاموس|هم يستعملون القاموس|هم يستخدمون القاموس|يستعملون المعجم|يستخدمون المعجم|هم يستعملون المعجم|هم يستخدمون المعجم}}{type=affix§.}
+;11;question;;;;{?1§Utilise ce stylo}{type=affix§!}{type=clue§à une femme}
+;;answer;;;;{?1§{استعملي هذا القلم|استخدمي هذا القلم}}{type=affix§!}
+;12;question;;;;{?1§Le ministre a accueilli les étudiants}{type=affix§.}
+;;answer;;;;{?1§{استقبل الوزير الطلاب|الوزير استقبل الطلاب|استقبل الوزير الطلبة|الوزير استقبل الطلبة}}{type=affix§.}

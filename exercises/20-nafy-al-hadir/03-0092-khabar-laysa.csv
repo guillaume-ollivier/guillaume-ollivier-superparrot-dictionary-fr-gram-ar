@@ -13,6 +13,20 @@
 ;3;question;;;;{?1§Elle n'est pas fatiguée}{type=affix§.}
 ;;answer;;;;{?1§{ليست متعبة|هي ليست متعبة|ليست بمتعبة|هي ليست بمتعبة}}{type=affix§.}
 ;4;question;;;;{?1§Je n'ai pas le temps}{type=affix§.}
-;;answer;;;;{?1§{ليس عندي وقت|ليس لدي وقت}}{type=affix§.}
+;;answer;;;;{?1§{ليس عندي وقت|ليس لدي وقت|ليس عندي الوقت|ليس لدي الوقت}}{type=affix§.}
 ;5;question;;;;{?1§Ils ne sont pas étudiants}{type=affix§.}
 ;;answer;;;;{?1§{ليسوا طلابا|هم ليسوا طلابا|ليسوا بطلاب|هم ليسوا بطلاب|ليسوا طلبة|هم ليسوا طلبة|ليسوا بطلبة|هم ليسوا بطلبة}}{type=affix§.}
+;6;question;;;;{?1§Tu n'es pas malade}{type=affix§.}{type=clue§à une femme}
+;;answer;;;;{?1§{لست مريضة|لست بمريضة|أنت لست مريضة|انت لست مريضة|أنت لست بمريضة|انت لست بمريضة}}{type=affix§.}
+;7;question;;;;{?1§La question n'est pas difficile}{type=affix§.}
+;;answer;;;;{?1§{ليس السؤال صعبا|ليس السؤال بصعب|السؤال ليس صعبا|السؤال ليس بصعب}}{type=affix§.}
+;8;question;;;;{?1§Cette voiture n'est pas neuve}{type=affix§.}
+;;answer;;;;{?1§{ليست هذه السيارة جديدة|ليست هذه السيارة بجديدة|هذه السيارة ليست جديدة|هذه السيارة ليست بجديدة}}{type=affix§.}
+;9;question;;;;{?1§Nous ne sommes pas français}{type=affix§.}
+;;answer;;;;{?1§{لسنا فرنسيين|لسنا بفرنسيين|نحن لسنا فرنسيين|نحن لسنا بفرنسيين}}{type=affix§.}
+;10;question;;;;{?1§Les étudiants ne sont pas à l'université}{type=affix§.}
+;;answer;;;;{?1§{ليس الطلاب في الجامعة|ليس الطلبة في الجامعة|الطلاب ليسوا في الجامعة|الطلبة ليسوا في الجامعة}}{type=affix§.}
+;11;question;;;;{?1§Il n'a pas de frère}{type=affix§.}
+;;answer;;;;{?1§{ليس له أخ|ليس له اخ|ليس عنده أخ|ليس عنده اخ|ليس لديه أخ|ليس لديه اخ|ليس له إخوة|ليس له اخوة|ليس عنده إخوة|ليس عنده اخوة|ليس لديه إخوة|ليس لديه اخوة}}{type=affix§.}
+;12;question;;;;{?1§Il n'y a pas de livre sur la table}{type=affix§.}{type=clue§{avec {lang=ar-SA§ليس}}}
+;;answer;;;;{?1§{ليس على الطاولة كتاب|ليس هناك كتاب على الطاولة}}{type=affix§.}

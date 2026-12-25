@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§{أغلقت الباب|اغلقت الباب|هي أغلقت الباب|هي اغلقت الباب}}{type=affix§.}
 ;4;question;;;;{?1§Nous avons terminé le travail}{type=affix§.}
 ;;answer;;;;{?1§{أكملنا العمل|اكملنا العمل|أنهينا العمل|انهينا العمل|نحن أكملنا العمل|نحن اكملنا العمل|نحن أنهينا العمل|نحن انهينا العمل}}{type=affix§.}
+;5;question;;;;{?1§Elle a envoyé un cadeau}{type=affix§.}
+;;answer;;;;{?1§{أرسلت هدية|ارسلت هدية|هي أرسلت هدية|هي ارسلت هدية}}{type=affix§.}
+;6;question;;;;{?1§Ils ont fermé la fenêtre}{type=affix§.}
+;;answer;;;;{?1§{أغلقوا النافذة|اغلقوا النافذة|هم أغلقوا النافذة|هم اغلقوا النافذة}}{type=affix§.}
+;7;question;;;;{?1§Il est devenu directeur}{type=affix§.}
+;;answer;;;;{?1§{أصبح مديرا|اصبح مديرا|صار مديرا|هو أصبح مديرا|هو اصبح مديرا|هو صار مديرا}}{type=affix§.}
+;8;question;;;;{?1§J'ai aimé la ville}{type=affix§.}
+;;answer;;;;{?1§{أحببت المدينة|احببت المدينة|أنا أحببت المدينة|انا احببت المدينة|أعجبتني المدينة|اعجبتني المدينة}}{type=affix§.}
+;9;question;;;;{?1§J'ai fait sortir le chien}{type=affix§.}
+;;answer;;;;{?1§{أخرجت الكلب|اخرجت الكلب|أنا أخرجت الكلب|انا اخرجت الكلب}}{type=affix§.}
+;10;question;;;;{?1§L'instituteur a fait asseoir l'enfant}{type=affix§.}
+;;answer;;;;{?1§{أجلس المعلم الطفل|اجلس المعلم الطفل|المعلم أجلس الطفل|المعلم اجلس الطفل}}{type=affix§.}
+;11;question;;;;{?1§Il m'a informé}{type=affix§.}{type=clue§{racine {lang=ar-SA§ع ل م}}}
+;;answer;;;;{?1§{أعلمني|اعلمني|هو أعلمني|هو اعلمني}}{type=affix§.}
+;12;question;;;;{?1§Ils ont terminé la leçon}{type=affix§.}
+;;answer;;;;{?1§{أنهوا الدرس|انهوا الدرس|أكملوا الدرس|اكملوا الدرس|هم أنهوا الدرس|هم انهوا الدرس|هم أكملوا الدرس|هم اكملوا الدرس}}{type=affix§.}

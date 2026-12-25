@@ -1,0 +1,38 @@
+# Corrections de la relecture à l'aveugle, lot B (raisons : relecture-B.md)
+# 0059-1 : lieu en tête + يوجد
+0059-1#8	=	+ على الطاولة يوجد كتاب
+0059-1#9	=	+ هنا يوجد مطعمان
+0059-1#10	=	+ في الشارع يوجد مطعم جديد
+0059-1#11	=	+ في السيارة توجد امرأة
+0059-1#12	=	+ في المدينة توجد مدرسة كبيرة
+0059-1#2	=	+ في الغرفة يوجد سرير
+0059-1#5	=	+ في المدينة توجد سوق كبيرة || في المدينة يوجد سوق كبير
+# 0062-1, 0063-1 : pronom intercalé devant un nom défini (fiches 14.2, 14.3)
+0062-1#8	=	+ ما هو اسمها
+0062-1#3	=	+ ما هو اسمك
+0063-1#7	=	+ أين هو كتابي
+0063-1#1	=	+ أين هي المحطة
+# 0063-1#12 : accompli à suffixe, enseigné en 17.2 seulement
+0063-1#12	{?1§Quand est le cours}{type=affix§?}	متى الدرس || متى الحصة
+# 0064-1 : accord avec كم, prix
+0064-1#11	=	+ كم غرفة يوجد في البيت || كم غرفة يوجد في المنزل
+0064-1#12	=	+ كم يكلف هذا الكتاب
+0064-1#3	=	+ كم ثمن هذا || كم سعر هذا || كم يكلف هذا
+# 0071-2 : عاما, أحد وعشرون
+0071-2#1	=	+ عمري ثلاثون عاما
+0071-2#2	=	+ عمري عشرون عاما
+0071-2#11	=	+ عمري أحد وعشرون عاما
+# 0073-1 : ordinal annexé, invariable, devant les deux genres
+0073-1#6	=	+ ثاني سيارة
+0073-1#10	=	+ سابع ليلة
+0073-1#12	=	+ عاشر طالبة
+0073-1#1	=	+ أول درس
+0073-1#2	=	+ ثاني درس
+0073-1#3	=	+ ثالث سنة
+# 0080-1 : pronom + قد, comme les autres items
+0080-1#12	=	+ أنا قد تعبت كثيرا || أنا قد تعبت جدا
+# 0086-1 : tournures qui contournaient la leçon écartées par un indice
+0086-1#8	{?1§Je pars en voyage demain}{type=affix§.}{type=clue§à l'inaccompli, sans particule}	أسافر غدا || أنا أسافر غدا || غدا أسافر
+0086-1#9	{?1§Nous partons en voyage lundi}{type=affix§.}{type=clue§à l'inaccompli, sans particule}	نسافر يوم الاثنين || نحن نسافر يوم الاثنين || يوم الاثنين نسافر || نسافر الاثنين || نحن نسافر الاثنين || الاثنين نسافر
+0086-1#11	{?1§Il se peut que le train soit en retard}{type=affix§.}{type=clue§avec la particule de « déjà »}	قد يتأخر القطار || القطار قد يتأخر || قد يكون القطار متأخرا || القطار قد يكون متأخرا
+0086-1#12	{?1§Il se peut qu'il sorte}{type=affix§.}{type=clue§avec la particule de « déjà »}	قد يخرج || هو قد يخرج

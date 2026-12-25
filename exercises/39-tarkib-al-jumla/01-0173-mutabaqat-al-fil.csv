@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§المسافرون وصلوا}{type=affix§.}
 ;5;question;;;;{?1§Les étudiantes ont écrit}{type=affix§.}
 ;;answer;;;;{?1§{كتبت الطالبات|الطالبات كتبن}}{type=affix§.}
+;6;question;;;;{?1§Les livres sont tombés}{type=affix§.}
+;;answer;;;;{?1§{سقطت الكتب|وقعت الكتب|الكتب سقطت|الكتب وقعت}}{type=affix§.}
+;7;question;;;;{?1§Les ingénieurs travaillent}{type=affix§.}{type=clue§des hommes}
+;;answer;;;;{?1§{يعمل المهندسون|المهندسون يعملون}}{type=affix§.}
+;8;question;;;;{?1§Les chiens dorment}{type=affix§.}
+;;answer;;;;{?1§{تنام الكلاب|الكلاب تنام}}{type=affix§.}
+;9;question;;;;{?1§Les infirmières dorment}{type=affix§.}
+;;answer;;;;{?1§{تنام الممرضات|الممرضات ينمن}}{type=affix§.}
+;10;question;;;;{?1§Les deux étudiants ont réussi}{type=affix§.}{type=clue§deux hommes}
+;;answer;;;;{?1§{نجح الطالبان|الطالبان نجحا}}{type=affix§.}
+;11;question;;;;{?1§Karim et Layla sont arrivés}{type=affix§.}
+;;answer;;;;{?1§{وصل كريم وليلى|كريم وليلى وصلا}}{type=affix§.}
+;12;question;;;;{?1§Les employés ne sont pas sortis}{type=affix§.}{type=clue§des hommes}
+;;answer;;;;{?1§{لم يخرج الموظفون|الموظفون لم يخرجوا|ما خرج الموظفون|الموظفون ما خرجوا}}{type=affix§.}

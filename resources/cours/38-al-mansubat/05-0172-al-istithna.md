@@ -15,4 +15,4 @@ lang: ar
 > _lā ʾašrabu ʾillā l-māʾa._
 > Je ne bois que de l'eau.
 
-**3** *غَيْرَ* et *سِوَى* « sauf, excepté » sont suivis d'un **génitif** : *حَضَرَ الطُّلَّابُ غَيْرَ أَحْمَدَ* / *سِوَى أَحْمَدَ*.
+**3** *غَيْرَ* et *سِوَى* « sauf, excepté » sont suivis d'un **génitif** : *حَضَرَ الطُّلَّابُ غَيْرَ أَحْمَدَ* / *سِوَى أَحْمَدَ*. « Sauf » se dit aussi *عَدَا* ou *مَا عَدَا*, ce dernier suivi de l'accusatif : *حَضَرَ الطُّلَّابُ مَا عَدَا أَحْمَدَ*.

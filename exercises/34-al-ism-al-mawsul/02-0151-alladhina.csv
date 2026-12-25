@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§{النساء اللواتي يعملن هنا|النساء اللاتي يعملن هنا}}
 ;4;question;;;;{?1§les deux garçons qui jouent}
 ;;answer;;;;{?1§الولدان اللذان يلعبان}
+;5;question;;;;{?1§les enfants qui jouent ici}
+;;answer;;;;{?1§{الأطفال الذين يلعبون هنا|الاطفال الذين يلعبون هنا|الأولاد الذين يلعبون هنا|الاولاد الذين يلعبون هنا}}
+;6;question;;;;{?1§les gens qui habitent ici}
+;;answer;;;;{?1§{الناس الذين يسكنون هنا|الناس الذين يعيشون هنا}}
+;7;question;;;;{?1§les étudiantes qui ont réussi}
+;;answer;;;;{?1§{الطالبات اللواتي نجحن|الطالبات اللاتي نجحن}}
+;8;question;;;;{?1§les ingénieurs qui ont travaillé avec nous}
+;;answer;;;;{?1§المهندسون الذين عملوا معنا}
+;9;question;;;;{?1§les livres que j'ai achetés}
+;;answer;;;;{?1§الكتب التي اشتريتها}
+;10;question;;;;{?1§les deux étudiants qui ont réussi}
+;;answer;;;;{?1§الطالبان اللذان نجحا}
+;11;question;;;;{?1§les deux filles qui jouent}
+;;answer;;;;{?1§{البنتان اللتان تلعبان|الفتاتان اللتان تلعبان}}
+;12;question;;;;{?1§J'ai vu les deux hommes qui travaillent ici}{type=affix§.}
+;;answer;;;;{?1§{رأيت الرجلين اللذين يعملان هنا|رايت الرجلين اللذين يعملان هنا|أنا رأيت الرجلين اللذين يعملان هنا|انا رايت الرجلين اللذين يعملان هنا|شاهدت الرجلين اللذين يعملان هنا|أنا شاهدت الرجلين اللذين يعملان هنا|انا شاهدت الرجلين اللذين يعملان هنا}}{type=affix§.}

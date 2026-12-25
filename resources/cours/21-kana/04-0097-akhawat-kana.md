@@ -15,7 +15,7 @@ lang: ar
 
 *صَارَ* et *أَصْبَحَ* s'emploient indifféremment au sens de « devenir ».
 
-**2** *مَا زَالَ* et *لَا يَزَالُ*, équivalents, « toujours, encore », se construisent aussi avec un inaccompli :
+**2** *مَا زَالَ*, *لَا يَزَالُ* et *مَا يَزَالُ*, équivalents, « toujours, encore », se construisent aussi avec un inaccompli :
 
 > *مَا زَالَ يَعْمَلُ فِي البَنْكِ.*
 > _mā zāla yaʿmalu fī l-banki._

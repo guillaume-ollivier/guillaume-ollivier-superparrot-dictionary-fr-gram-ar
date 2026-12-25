@@ -18,3 +18,5 @@ lang: ar
 L'interrogatif se place **en tête** de la phrase, avec sa préposition s'il en a une (*مِنْ أَيْنَ*, *إِلَى أَيْنَ*) ; le reste garde son ordre, sans l'inversion du sujet que fait le français.
 
 Pour la direction, *أَيْنَ* seul se dit aussi : *أَيْنَ تَذْهَبُ؟* Devant un nom défini, on intercale volontiers le pronom (§14.2) : *كَيْفَ هِيَ المَدِينَةُ؟* (comment est la ville ?), à côté de *كَيْفَ المَدِينَةُ؟*.
+
+*المَحَطَّةُ* désigne la gare ou la station ; on précise au besoin *مَحَطَّةُ القِطَارِ* _maḥaṭṭatu l-qiṭāri_ (la gare, litt. « la station du train »).

@@ -16,6 +16,20 @@
 ;;answer;;;;{?1§متعبون}
 ;5;question;;;;{?1§موظف}
 ;;answer;;;;{?1§موظفون}
+;6;question;;;;{?1§مدرس}
+;;answer;;;;{?1§مدرسون}
+;7;question;;;;{?1§لاعب}
+;;answer;;;;{?1§لاعبون}
+;8;question;;;;{?1§مدير}
+;;answer;;;;{?1§مديرون}
+;9;question;;;;{?1§مسافر}
+;;answer;;;;{?1§مسافرون}
+;10;question;;;;{?1§مجتهد}
+;;answer;;;;{?1§مجتهدون}
+;11;question;;;;{?1§فرنسي}
+;;answer;;;;{?1§فرنسيون}
+;12;question;;;;{?1§محام}
+;;answer;;;;{?1§محامون}
 0030-2;_;title;;;fr-FR;Phrases au pluriel
 ;;;;;ar-SA;جمل
 ;;wording;;;fr-FR;Traduisez
@@ -27,3 +41,23 @@
 ;;answer;;;;{?1§المهندسون متعبون}{type=affix§.}
 ;2;question;;;;{?1§Les instituteurs sont à l'école}{type=affix§.}
 ;;answer;;;;{?1§المعلمون في المدرسة}{type=affix§.}
+;3;question;;;;{?1§Ils sont instituteurs}{type=affix§.}
+;;answer;;;;{?1§هم معلمون}{type=affix§.}
+;4;question;;;;{?1§Ils sont musulmans}{type=affix§.}
+;;answer;;;;{?1§هم مسلمون}{type=affix§.}
+;5;question;;;;{?1§Nous sommes fatigués}{type=affix§.}{type=clue§plusieurs hommes}
+;;answer;;;;{?1§نحن متعبون}{type=affix§.}
+;6;question;;;;{?1§Vous êtes ingénieurs}{type=affix§.}{type=clue§à plusieurs hommes}
+;;answer;;;;{?1§{أنتم مهندسون|انتم مهندسون}}{type=affix§.}
+;7;question;;;;{?1§Les employés sont occupés}{type=affix§.}
+;;answer;;;;{?1§الموظفون مشغولون}{type=affix§.}
+;8;question;;;;{?1§Les employés sont à l'aéroport}{type=affix§.}
+;;answer;;;;{?1§الموظفون في المطار}{type=affix§.}
+;9;question;;;;{?1§Les joueurs sont au stade}{type=affix§.}
+;;answer;;;;{?1§اللاعبون في الملعب}{type=affix§.}
+;10;question;;;;{?1§Les voyageurs sont dans le train}{type=affix§.}
+;;answer;;;;{?1§المسافرون في القطار}{type=affix§.}
+;11;question;;;;{?1§avec les ingénieurs}
+;;answer;;;;{?1§مع المهندسين}
+;12;question;;;;{?1§devant les joueurs}
+;;answer;;;;{?1§{أمام اللاعبين|امام اللاعبين}}

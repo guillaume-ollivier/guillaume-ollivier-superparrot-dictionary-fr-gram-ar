@@ -16,6 +16,20 @@
 ;;answer;;;;{?1§مشغول}
 ;5;question;;;;{?1§كسر}
 ;;answer;;;;{?1§مكسور}
+;6;question;;;;{?1§فهم}
+;;answer;;;;{?1§مفهوم}
+;7;question;;;;{?1§منع}{type=clue§lang=fr-FR§interdire}
+;;answer;;;;{?1§ممنوع}
+;8;question;;;;{?1§شرب}
+;;answer;;;;{?1§مشروب}
+;9;question;;;;{?1§قرأ}
+;;answer;;;;{?1§مقروء}
+;10;question;;;;{?1§أرسل}
+;;answer;;;;{?1§مرسل}
+;11;question;;;;{?1§أغلق}
+;;answer;;;;{?1§مغلق}
+;12;question;;;;{?1§استعمل}
+;;answer;;;;{?1§مستعمل}
 0143-2;_;title;;;fr-FR;Participe passif en phrase
 ;;;;;ar-SA;اسم المفعول في جملة
 ;;wording;;;fr-FR;Traduisez
@@ -28,4 +42,22 @@
 ;2;question;;;;{?1§une voiture d'occasion}
 ;;answer;;;;{?1§سيارة مستعملة}
 ;3;question;;;;{?1§Le verre est cassé}{type=affix§.}
-;;answer;;;;{?1§{الكأس مكسورة|الكاس مكسورة}}{type=affix§.}
+;;answer;;;;{?1§{الكأس مكسورة|الكاس مكسورة|الكوب مكسور}}{type=affix§.}
+;4;question;;;;{?1§La bibliothèque est ouverte}{type=affix§.}
+;;answer;;;;{?1§المكتبة مفتوحة}{type=affix§.}
+;5;question;;;;{?1§La chaise est cassée}{type=affix§.}
+;;answer;;;;{?1§الكرسي مكسور}{type=affix§.}
+;6;question;;;;{?1§Je suis occupé}{type=affix§.}{type=clue§un homme parle}
+;;answer;;;;{?1§{أنا مشغول|انا مشغول}}{type=affix§.}
+;7;question;;;;{?1§un écrivain connu}
+;;answer;;;;{?1§{كاتب معروف|كاتب مشهور}}
+;8;question;;;;{?1§Le restaurant est fermé}{type=affix§.}
+;;answer;;;;{?1§المطعم مغلق}{type=affix§.}
+;9;question;;;;{?1§des livres d'occasion}
+;;answer;;;;{?1§كتب مستعملة}
+;10;question;;;;{?1§Les portes sont ouvertes}{type=affix§.}
+;;answer;;;;{?1§{الأبواب مفتوحة|الابواب مفتوحة}}{type=affix§.}
+;11;question;;;;{?1§La lettre est écrite en arabe}{type=affix§.}
+;;answer;;;;{?1§{الرسالة مكتوبة بالعربية|الرسالة مكتوبة باللغة العربية}}{type=affix§.}
+;12;question;;;;{?1§Les ingénieurs sont occupés}{type=affix§.}
+;;answer;;;;{?1§المهندسون مشغولون}{type=affix§.}

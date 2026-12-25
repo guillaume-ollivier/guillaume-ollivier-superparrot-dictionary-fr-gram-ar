@@ -31,3 +31,21 @@
 ;;answer;;;;{?1§{أنا ذاهبة إلى السوق|انا ذاهبة الى السوق}}{type=affix§.}
 ;3;question;;;;{?1§Tu as compris}{type=affix§?}{type=clue§à un homme}
 ;;answer;;;;{?1§{هل أنت فاهم|هل انت فاهم|أنت فاهم|انت فاهم|أأنت فاهم|اانت فاهم}}{type=affix§؟}
+;4;question;;;;{?1§Elle va à l'école}{type=affix§.}
+;;answer;;;;{?1§{هي ذاهبة إلى المدرسة|هي ذاهبة الى المدرسة}}{type=affix§.}
+;5;question;;;;{?1§La fille est en retard}{type=affix§.}
+;;answer;;;;{?1§{البنت متأخرة|البنت متاخرة|الفتاة متأخرة|الفتاة متاخرة}}{type=affix§.}
+;6;question;;;;{?1§L'homme est debout}{type=affix§.}{type=clue§{verbe {lang=ar-SA§وقف}}}
+;;answer;;;;{?1§الرجل واقف}{type=affix§.}
+;7;question;;;;{?1§J'habite à Paris}{type=affix§.}{type=clue§un homme parle}
+;;answer;;;;{?1§{أنا ساكن في باريس|انا ساكن في باريس|أنا مقيم في باريس|انا مقيم في باريس}}{type=affix§.}
+;8;question;;;;{?1§Tu as compris}{type=affix§?}{type=clue§à une femme}
+;;answer;;;;{?1§{هل أنت فاهمة|هل انت فاهمة|أنت فاهمة|انت فاهمة|أأنت فاهمة|اانت فاهمة}}{type=affix§؟}
+;9;question;;;;{?1§Ils sont assis dans le jardin}{type=affix§.}{type=clue§des hommes}
+;;answer;;;;{?1§هم جالسون في الحديقة}{type=affix§.}
+;10;question;;;;{?1§Nous allons à l'université}{type=affix§.}{type=clue§des hommes parlent}
+;;answer;;;;{?1§{نحن ذاهبون إلى الجامعة|نحن ذاهبون الى الجامعة}}{type=affix§.}
+;11;question;;;;{?1§Je voyage demain}{type=affix§.}{type=clue§un homme parle}
+;;answer;;;;{?1§{أنا مسافر غدا|انا مسافر غدا|غدا أنا مسافر|غدا انا مسافر}}{type=affix§.}
+;12;question;;;;{?1§Les deux filles vont au marché}{type=affix§.}
+;;answer;;;;{?1§{البنتان ذاهبتان إلى السوق|البنتان ذاهبتان الى السوق|الفتاتان ذاهبتان إلى السوق|الفتاتان ذاهبتان الى السوق}}{type=affix§.}

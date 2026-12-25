@@ -9,7 +9,7 @@ lang: ar
 - futur avec *سَـ* / *سَوْفَ* : *إِنْ جِئْتَ فَسَأَنْتَظِرُكَ* (si tu viens, je t'attendrai) ;
 - négation par *لَنْ* ou *مَا*, verbe figé comme *لَيْسَ*, particule *قَدْ*.
 
-Une négation par *لَا* ou *لَمْ* n'exige pas *فَـ*.
+Une négation par *لَا* ou *لَمْ* n'exige pas *فَـ* ; le *لَا* de défense (§25.2) l'exige : *إِذَا تَعِبْتَ فَلَا تَخْرُجْ* (si tu es fatigué, ne sors pas).
 
 > *إِذَا كُنْتَ مُتْعَبًا فَنَمْ.*
 > _ʾiḏā kunta mutʿaban fa-nam._

@@ -9,6 +9,8 @@ lang: ar
 > _ʿindī ṣadīqun yaskunu fī dimašqa._
 > J'ai un ami qui habite à Damas.
 
+« Habiter » se dit aussi *عَاشَ*, *يَعِيشُ* (vivre).
+
 > *قَرَأْتُ كِتَابًا اشْتَرَيْتُهُ أَمْسِ.*
 > _qaraʾtu kitābani štaraytuhu ʾamsi._
 > J'ai lu un livre que j'ai acheté hier.

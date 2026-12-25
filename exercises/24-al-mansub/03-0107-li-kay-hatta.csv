@@ -13,4 +13,20 @@
 ;3;question;;;;{?1§jusqu'au soir}
 ;;answer;;;;{?1§{حتى المساء|إلى المساء|الى المساء}}
 ;4;question;;;;{?1§Attends que le train arrive}{type=affix§.}{type=clue§à un homme}
-;;answer;;;;{?1§انتظر حتى يصل القطار}{type=affix§.}
+;;answer;;;;{?1§{انتظر حتى يصل القطار|انتظر إلى أن يصل القطار|انتظر الى ان يصل القطار}}{type=affix§.}
+;5;question;;;;{?1§pour écrire une lettre}{type=clue§sujet : il}
+;;answer;;;;{?1§{ليكتب رسالة|كي يكتب رسالة|لكي يكتب رسالة|حتى يكتب رسالة}}
+;6;question;;;;{?1§jusqu'à la gare}
+;;answer;;;;{?1§{إلى المحطة|الى المحطة|حتى المحطة|إلى محطة القطار|الى محطة القطار|حتى محطة القطار}}
+;7;question;;;;{?1§pour voyager}{type=clue§sujet : ils}
+;;answer;;;;{?1§{ليسافروا|كي يسافروا|لكي يسافروا|حتى يسافروا}}
+;8;question;;;;{?1§pour que tu comprennes}{type=clue§à une femme}
+;;answer;;;;{?1§{لتفهمي|كي تفهمي|لكي تفهمي|حتى تفهمي}}
+;9;question;;;;{?1§jusqu'à ce qu'il arrive}
+;;answer;;;;{?1§{حتى يصل|إلى أن يصل|الى ان يصل}}
+;10;question;;;;{?1§pour ne pas oublier}{type=clue§sujet : je}
+;;answer;;;;{?1§{لكي لا أنسى|لكي لا انسى|كي لا أنسى|كي لا انسى|حتى لا أنسى|حتى لا انسى|لئلا أنسى|لئلا انسى|لكيلا أنسى|لكيلا انسى|كيلا أنسى|كيلا انسى}}
+;11;question;;;;{?1§Attends que je revienne}{type=affix§.}{type=clue§à un homme}
+;;answer;;;;{?1§{انتظر حتى أعود|انتظر حتى اعود|انتظر حتى أرجع|انتظر حتى ارجع|انتظر إلى أن أعود|انتظر الى ان اعود|انتظر إلى أن أرجع|انتظر الى ان ارجع}}{type=affix§.}
+;12;question;;;;{?1§pour ne pas être en retard}{type=clue§sujet : ils}
+;;answer;;;;{?1§{لكي لا يتأخروا|لكي لا يتاخروا|كي لا يتأخروا|كي لا يتاخروا|حتى لا يتأخروا|حتى لا يتاخروا|لئلا يتأخروا|لئلا يتاخروا|لكيلا يتأخروا|لكيلا يتاخروا|كيلا يتأخروا|كيلا يتاخروا}}

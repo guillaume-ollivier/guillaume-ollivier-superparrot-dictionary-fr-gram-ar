@@ -13,6 +13,20 @@
 ;3;question;;;;{?1§les nouveaux étudiants}
 ;;answer;;;;{?1§{الطلاب الجدد|الطلبة الجدد}}
 ;4;question;;;;{?1§Les filles sont petites}{type=affix§.}
-;;answer;;;;{?1§{البنات صغيرات|البنات صغار}}{type=affix§.}
+;;answer;;;;{?1§{البنات صغيرات|البنات صغار|الفتيات صغيرات|الفتيات صغار}}{type=affix§.}
 ;5;question;;;;{?1§Les rues sont longues}{type=affix§.}
 ;;answer;;;;{?1§الشوارع طويلة}{type=affix§.}
+;6;question;;;;{?1§de nouveaux livres}
+;;answer;;;;{?1§كتب جديدة}
+;7;question;;;;{?1§Les clés sont vieilles}{type=affix§.}
+;;answer;;;;{?1§المفاتيح قديمة}{type=affix§.}
+;8;question;;;;{?1§Les montagnes sont hautes}{type=affix§.}
+;;answer;;;;{?1§{الجبال عالية|الجبال مرتفعة}}{type=affix§.}
+;9;question;;;;{?1§Les enfants sont petits}{type=affix§.}
+;;answer;;;;{?1§{الأطفال صغار|الاطفال صغار|الأولاد صغار|الاولاد صغار}}{type=affix§.}
+;10;question;;;;{?1§les nouveaux médecins}
+;;answer;;;;{?1§{الأطباء الجدد|الاطباء الجدد}}
+;11;question;;;;{?1§Les étudiants sont fatigués}{type=affix§.}
+;;answer;;;;{?1§{الطلاب متعبون|الطلبة متعبون}}{type=affix§.}
+;12;question;;;;{?1§de grands hommes}{type=clue§par la taille}
+;;answer;;;;{?1§{رجال طوال|رجال طويلون}}

@@ -25,3 +25,5 @@ lang: ar
 > Ma sœur est médecin.
 
 **3** *اِمْرَأَة* devient *المَرْأَة* _al-marʾa_ avec l'article.
+
+**4** « Fille » (jeune fille) se dit aussi *فَتَاةٌ* _fatātun_, pluriel *فَتَيَاتٌ* _fatayātun_ ; « la fille de quelqu'un » reste *بِنْتٌ* ou *اِبْنَةٌ* _ibnatun_.

@@ -1,0 +1,20 @@
+﻿topic;item;attribute;section;index;locale;value
+0135-1;_;title;;;fr-FR;Défectueux à l'accompli
+;;;;;ar-SA;الناقص في الماضي
+;;wording;;;fr-FR;Conjuguez à l'accompli
+;;;;;ar-SA;صرّف في الماضي
+;;categories;;;;niv-b1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;أنا {?1§دعا}
+;;answer;;;;{?1§دعوت}
+;2;question;;;;أنا {?1§مشى}
+;;answer;;;;{?1§مشيت}
+;3;question;;;;أنا {?1§نسي}
+;;answer;;;;{?1§نسيت}
+;4;question;;;;هي {?1§مشى}
+;;answer;;;;{?1§مشت}
+;5;question;;;;هم {?1§دعا}
+;;answer;;;;{?1§دعوا}
+;6;question;;;;أنا {?1§اشترى}
+;;answer;;;;{?1§اشتريت}

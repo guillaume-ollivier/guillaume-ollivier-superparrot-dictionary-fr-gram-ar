@@ -13,6 +13,20 @@
 ;3;question;;;;{?1§ces deux livres}
 ;;answer;;;;{?1§هذان الكتابان}
 ;4;question;;;;{?1§ces deux filles}
-;;answer;;;;{?1§هاتان البنتان}
+;;answer;;;;{?1§{هاتان البنتان|هاتان الفتاتان}}
 ;5;question;;;;{?1§ces voitures}
 ;;answer;;;;{?1§هذه السيارات}
+;6;question;;;;{?1§Ce sont des étudiantes}{type=affix§.}
+;;answer;;;;{?1§هؤلاء طالبات}{type=affix§.}
+;7;question;;;;{?1§ces ingénieurs-là}
+;;answer;;;;{?1§{أولئك المهندسون|اولئك المهندسون}}
+;8;question;;;;{?1§ces clés-là}
+;;answer;;;;{?1§تلك المفاتيح}
+;9;question;;;;{?1§ces deux voitures}
+;;answer;;;;{?1§هاتان السيارتان}
+;10;question;;;;{?1§Ce sont de nouveaux médecins}{type=affix§.}
+;;answer;;;;{?1§{هؤلاء أطباء جدد|هؤلاء اطباء جدد}}{type=affix§.}
+;11;question;;;;{?1§avec ces deux garçons}
+;;answer;;;;{?1§مع هذين الولدين}
+;12;question;;;;{?1§dans ces deux villes}
+;;answer;;;;{?1§في هاتين المدينتين}

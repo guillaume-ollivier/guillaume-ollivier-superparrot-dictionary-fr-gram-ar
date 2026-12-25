@@ -7,10 +7,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Je sais que tu es occupé}{type=affix§.}
-;;answer;;;;{?1§{أعرف أنك مشغول|اعرف انك مشغول|أنا أعرف أنك مشغول|انا اعرف انك مشغول}}{type=affix§.}
+;;answer;;;;{?1§{أعرف أنك مشغول|اعرف انك مشغول|أنا أعرف أنك مشغول|انا اعرف انك مشغول|أعلم أنك مشغول|اعلم انك مشغول|أنا أعلم أنك مشغول|انا اعلم انك مشغول}}{type=affix§.}
 ;2;question;;;;{?1§parce qu'il est malade}
 ;;answer;;;;{?1§{لأنه مريض|لانه مريض}}
 ;3;question;;;;{?1§Elle est belle mais elle est fatiguée}{type=affix§.}
 ;;answer;;;;{?1§{هي جميلة لكنها متعبة|هي جميلة ولكنها متعبة|هي جميلة، لكنها متعبة|هي جميلة، ولكنها متعبة}}{type=affix§.}
 ;4;question;;;;{?1§Il a dit qu'il était fatigué}{type=affix§.}
 ;;answer;;;;{?1§{قال إنه متعب|قال انه متعب|قال إنه كان متعبا|قال انه كان متعبا|هو قال إنه متعب|هو قال انه متعب|هو قال إنه كان متعبا|هو قال انه كان متعبا}}{type=affix§.}
+;5;question;;;;{?1§parce qu'elle travaille}
+;;answer;;;;{?1§{لأنها تعمل|لانها تعمل}}
+;6;question;;;;{?1§parce que je suis fatigué}{type=clue§un homme parle}
+;;answer;;;;{?1§{لأنني متعب|لانني متعب|لأني متعب|لاني متعب}}
+;7;question;;;;{?1§mais je suis occupé}{type=clue§un homme parle}
+;;answer;;;;{?1§{لكنني مشغول|لكني مشغول|ولكنني مشغول|ولكني مشغول}}
+;8;question;;;;{?1§Je sais qu'ils sont à l'école}{type=affix§.}
+;;answer;;;;{?1§{أعرف أنهم في المدرسة|اعرف انهم في المدرسة|أنا أعرف أنهم في المدرسة|انا اعرف انهم في المدرسة|أعلم أنهم في المدرسة|اعلم انهم في المدرسة|أنا أعلم أنهم في المدرسة|انا اعلم انهم في المدرسة}}{type=affix§.}
+;9;question;;;;{?1§Je suis heureux parce que tu es ici}{type=affix§.}{type=clue§un homme parle}
+;;answer;;;;{?1§{أنا سعيد لأنك هنا|انا سعيد لانك هنا}}{type=affix§.}
+;10;question;;;;{?1§Elle a dit qu'elle était malade}{type=affix§.}
+;;answer;;;;{?1§{قالت إنها مريضة|قالت انها مريضة|قالت إنها كانت مريضة|قالت انها كانت مريضة|هي قالت إنها مريضة|هي قالت انها مريضة|هي قالت إنها كانت مريضة|هي قالت انها كانت مريضة}}{type=affix§.}
+;11;question;;;;{?1§Nous savons que vous êtes occupés}{type=affix§.}{type=clue§à des hommes}
+;;answer;;;;{?1§{نعرف أنكم مشغولون|نعرف انكم مشغولون|نحن نعرف أنكم مشغولون|نحن نعرف انكم مشغولون|نعلم أنكم مشغولون|نعلم انكم مشغولون|نحن نعلم أنكم مشغولون|نحن نعلم انكم مشغولون}}{type=affix§.}
+;12;question;;;;{?1§parce que personne n'est sorti}
+;;answer;;;;{?1§{لأنه لم يخرج أحد|لانه لم يخرج احد|لأن أحدا لم يخرج|لان احدا لم يخرج|لأنه ما خرج أحد|لانه ما خرج احد}}

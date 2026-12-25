@@ -31,3 +31,21 @@
 ;;answer;;;;{?1§{كنا في السوق|نحن كنا في السوق}}{type=affix§.}
 ;3;question;;;;{?1§Où étais-tu}{type=affix§?}
 ;;answer;;;;{?1§{أين كنت|اين كنت}}{type=affix§؟}
+;4;question;;;;{?1§Elle était à l'université}{type=affix§.}
+;;answer;;;;{?1§{كانت في الجامعة|هي كانت في الجامعة}}{type=affix§.}
+;5;question;;;;{?1§Ils étaient à l'hôpital}{type=affix§.}
+;;answer;;;;{?1§{كانوا في المستشفى|هم كانوا في المستشفى}}{type=affix§.}
+;6;question;;;;{?1§Tu étais avec moi}{type=affix§.}{type=clue§à un homme}
+;;answer;;;;{?1§{كنت معي|أنت كنت معي|انت كنت معي}}{type=affix§.}
+;7;question;;;;{?1§Vous étiez au restaurant}{type=affix§.}{type=clue§à des hommes}
+;;answer;;;;{?1§{كنتم في المطعم|أنتم كنتم في المطعم|انتم كنتم في المطعم}}{type=affix§.}
+;8;question;;;;{?1§Elles étaient au musée}{type=affix§.}
+;;answer;;;;{?1§{كن في المتحف|هن كن في المتحف}}{type=affix§.}
+;9;question;;;;{?1§Le livre était sur la table}{type=affix§.}
+;;answer;;;;{?1§{كان الكتاب على الطاولة|الكتاب كان على الطاولة}}{type=affix§.}
+;10;question;;;;{?1§La voiture était devant la maison}{type=affix§.}
+;;answer;;;;{?1§{كانت السيارة أمام البيت|كانت السيارة امام البيت|كانت السيارة أمام المنزل|كانت السيارة امام المنزل|السيارة كانت أمام البيت|السيارة كانت امام البيت|السيارة كانت أمام المنزل|السيارة كانت امام المنزل}}{type=affix§.}
+;11;question;;;;{?1§Les étudiants étaient dans la rue}{type=affix§.}
+;;answer;;;;{?1§{كان الطلاب في الشارع|كان الطلبة في الشارع|الطلاب كانوا في الشارع|الطلبة كانوا في الشارع}}{type=affix§.}
+;12;question;;;;{?1§Où étaient les enfants}{type=affix§?}
+;;answer;;;;{?1§{أين كان الأطفال|اين كان الاطفال|أين كان الأولاد|اين كان الاولاد}}{type=affix§؟}

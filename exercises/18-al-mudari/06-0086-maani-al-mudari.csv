@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§{دخل يضحك|دخل وهو يضحك|دخل ضاحكا|هو دخل يضحك|هو دخل ضاحكا}}{type=affix§.}
 ;4;question;;;;{?1§Nous jouons tous les vendredis}{type=affix§.}
 ;;answer;;;;{?1§{نلعب كل جمعة|نلعب كل يوم جمعة|نحن نلعب كل جمعة|نحن نلعب كل يوم جمعة|كل جمعة نلعب|كل يوم جمعة نلعب}}{type=affix§.}
+;5;question;;;;{?1§Nous étudions tous les soirs}{type=affix§.}
+;;answer;;;;{?1§{ندرس كل مساء|نحن ندرس كل مساء|كل مساء ندرس}}{type=affix§.}
+;6;question;;;;{?1§Elle joue maintenant}{type=affix§.}
+;;answer;;;;{?1§{تلعب الآن|تلعب الان|هي تلعب الآن|هي تلعب الان|الآن تلعب|الان تلعب|هي الآن تلعب|هي الان تلعب}}{type=affix§.}
+;7;question;;;;{?1§Les Égyptiens boivent du thé}{type=affix§.}
+;;answer;;;;{?1§{يشرب المصريون الشاي|المصريون يشربون الشاي|يشرب المصريون شايا|المصريون يشربون شايا}}{type=affix§.}
+;8;question;;;;{?1§Je pars en voyage demain}{type=affix§.}{type=clue§à l'inaccompli, sans particule}
+;;answer;;;;{?1§{أسافر غدا|اسافر غدا|أنا أسافر غدا|انا اسافر غدا|غدا أسافر|غدا اسافر}}{type=affix§.}
+;9;question;;;;{?1§Nous partons en voyage lundi}{type=affix§.}{type=clue§à l'inaccompli, sans particule}
+;;answer;;;;{?1§{نسافر يوم الاثنين|نحن نسافر يوم الاثنين|يوم الاثنين نسافر|نسافر الاثنين|نحن نسافر الاثنين|الاثنين نسافر|نسافر في يوم الاثنين|نحن نسافر في يوم الاثنين}}{type=affix§.}
+;10;question;;;;{?1§Elle est sortie en riant}{type=affix§.}
+;;answer;;;;{?1§{خرجت تضحك|خرجت وهي تضحك|خرجت ضاحكة|هي خرجت تضحك|هي خرجت ضاحكة}}{type=affix§.}
+;11;question;;;;{?1§Il se peut que le train soit en retard}{type=affix§.}{type=clue§avec la particule de « déjà »}
+;;answer;;;;{?1§{قد يتأخر القطار|قد يتاخر القطار|القطار قد يتأخر|القطار قد يتاخر|قد يكون القطار متأخرا|قد يكون القطار متاخرا|القطار قد يكون متأخرا|القطار قد يكون متاخرا}}{type=affix§.}
+;12;question;;;;{?1§Il se peut qu'il sorte}{type=affix§.}{type=clue§avec la particule de « déjà »}
+;;answer;;;;{?1§{قد يخرج|هو قد يخرج}}{type=affix§.}

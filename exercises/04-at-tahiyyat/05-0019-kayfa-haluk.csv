@@ -11,8 +11,22 @@
 ;2;question;;;;{?1§Comment allez-vous}{type=affix§?}{type=clue§à plusieurs}
 ;;answer;;;;{?1§{كيف حالكم|كيف حالكن}}{type=affix§؟}
 ;3;question;;;;{?1§Bien, Dieu merci}{type=affix§.}
-;;answer;;;;{?1§{بخير، الحمد لله|بخير الحمد لله}}{type=affix§.}
+;;answer;;;;{?1§{بخير، الحمد لله|بخير الحمد لله|بخير والحمد لله|الحمد لله، بخير|الحمد لله بخير}}{type=affix§.}
 ;4;question;;;;{?1§Je vais bien}{type=affix§.}
-;;answer;;;;{?1§{أنا بخير|انا بخير}}{type=affix§.}
+;;answer;;;;{?1§{أنا بخير|انا بخير|بخير}}{type=affix§.}
 ;5;question;;;;{?1§Et toi}{type=affix§?}
 ;;answer;;;;{?1§{وأنت|وانت}}{type=affix§؟}
+;6;question;;;;{?1§Dieu merci}{type=affix§.}
+;;answer;;;;{?1§الحمد لله}{type=affix§.}
+;7;question;;;;{?1§Comment ça va}{type=affix§?}
+;;answer;;;;{?1§{كيف الحال|كيف حالك|كيف حالكم|كيف حالكن}}{type=affix§؟}
+;8;question;;;;{?1§Parfait}{type=affix§.}{type=clue§litt. « complet », courant à l'oral}
+;;answer;;;;{?1§تمام}{type=affix§.}
+;9;question;;;;{?1§Je vais bien, Dieu merci}{type=affix§.}
+;;answer;;;;{?1§{أنا بخير، الحمد لله|انا بخير، الحمد لله|أنا بخير الحمد لله|انا بخير الحمد لله|أنا بخير والحمد لله|انا بخير والحمد لله|بخير، الحمد لله|بخير الحمد لله|بخير والحمد لله|الحمد لله، أنا بخير|الحمد لله، انا بخير|الحمد لله أنا بخير|الحمد لله انا بخير|الحمد لله، بخير|الحمد لله بخير}}{type=affix§.}
+;10;question;;;;{?1§Bien, et toi}{type=affix§?}
+;;answer;;;;{?1§{بخير، وأنت|بخير، وانت|بخير وأنت|بخير وانت}}{type=affix§؟}
+;11;question;;;;{?1§Salut, comment vas-tu}{type=affix§?}
+;;answer;;;;{?1§{مرحبا، كيف حالك|مرحبا كيف حالك|أهلا، كيف حالك|اهلا، كيف حالك|أهلا كيف حالك|اهلا كيف حالك}}{type=affix§؟}
+;12;question;;;;{?1§Je ne vais pas bien}{type=affix§.}
+;;answer;;;;{?1§{لست بخير|أنا لست بخير|انا لست بخير}}{type=affix§.}

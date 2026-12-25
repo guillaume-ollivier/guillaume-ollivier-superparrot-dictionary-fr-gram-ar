@@ -7,12 +7,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Où est la gare}{type=affix§?}
-;;answer;;;;{?1§{أين المحطة|اين المحطة}}{type=affix§؟}
+;;answer;;;;{?1§{أين المحطة|اين المحطة|أين هي المحطة|اين هي المحطة|أين محطة القطار|اين محطة القطار|أين هي محطة القطار|اين هي محطة القطار}}{type=affix§؟}
 ;2;question;;;;{?1§D'où es-tu}{type=affix§?}
 ;;answer;;;;{?1§{من أين أنت|من اين انت}}{type=affix§؟}
 ;3;question;;;;{?1§Quand est l'examen}{type=affix§?}
-;;answer;;;;{?1§متى الامتحان}{type=affix§؟}
+;;answer;;;;{?1§{متى الامتحان|متى هو الامتحان}}{type=affix§؟}
 ;4;question;;;;{?1§Comment est la ville}{type=affix§?}
 ;;answer;;;;{?1§{كيف المدينة|كيف هي المدينة}}{type=affix§؟}
 ;5;question;;;;{?1§Où vas-tu}{type=affix§?}{type=clue§à un homme}
 ;;answer;;;;{?1§{إلى أين تذهب|الى اين تذهب|أين تذهب|اين تذهب}}{type=affix§؟}
+;6;question;;;;{?1§Où es-tu}{type=affix§?}
+;;answer;;;;{?1§{أين أنت|اين انت}}{type=affix§؟}
+;7;question;;;;{?1§Où est mon livre}{type=affix§?}
+;;answer;;;;{?1§{أين كتابي|اين كتابي|أين هو كتابي|اين هو كتابي}}{type=affix§؟}
+;8;question;;;;{?1§D'où est-il}{type=affix§?}
+;;answer;;;;{?1§{من أين هو|من اين هو}}{type=affix§؟}
+;9;question;;;;{?1§Comment est le restaurant}{type=affix§?}
+;;answer;;;;{?1§{كيف المطعم|كيف هو المطعم}}{type=affix§؟}
+;10;question;;;;{?1§Quand sors-tu}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§متى تخرج}{type=affix§؟}
+;11;question;;;;{?1§Où va-t-il}{type=affix§?}
+;;answer;;;;{?1§{إلى أين يذهب|الى اين يذهب|أين يذهب|اين يذهب}}{type=affix§؟}
+;12;question;;;;{?1§Quand est le cours}{type=affix§?}
+;;answer;;;;{?1§{متى الدرس|متى الحصة|متى هو الدرس|متى هي الحصة}}{type=affix§؟}

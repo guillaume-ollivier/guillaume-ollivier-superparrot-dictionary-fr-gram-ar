@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§خرجا}
 ;5;question;;;;هما {?1§جلس}{type=clue§lang=fr-FR§féminin}
 ;;answer;;;;{?1§جلستا}
+;6;question;;;;أنتما {?1§كتب}
+;;answer;;;;{?1§كتبتما}
+;7;question;;;;هما {?1§شرب}{type=clue§lang=fr-FR§masculin}
+;;answer;;;;{?1§شربا}
+;8;question;;;;هما {?1§ذهب}{type=clue§lang=fr-FR§féminin}
+;;answer;;;;{?1§ذهبتا}
+;9;question;;;;أنتما {?1§درس}
+;;answer;;;;{?1§درستما}
+;10;question;;;;هما {?1§دخل}{type=clue§lang=fr-FR§féminin}
+;;answer;;;;{?1§دخلتا}
+;11;question;;;;الولدان {?1§لعب}
+;;answer;;;;{?1§لعبا}
+;12;question;;;;البنتان {?1§وصل}
+;;answer;;;;{?1§وصلتا}

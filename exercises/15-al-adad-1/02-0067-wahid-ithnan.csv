@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{سيارتان|سيارتان اثنتان}}
 ;5;question;;;;{?1§deux jours}
 ;;answer;;;;{?1§{يومان|يومان اثنان}}
+;6;question;;;;{?1§un seul livre}
+;;answer;;;;{?1§كتاب واحد}
+;7;question;;;;{?1§une seule fois}
+;;answer;;;;{?1§مرة واحدة}
+;8;question;;;;{?1§un seul jour}
+;;answer;;;;{?1§يوم واحد}
+;9;question;;;;{?1§deux questions}
+;;answer;;;;{?1§{سؤالان|سؤالان اثنان}}
+;10;question;;;;{?1§deux villes}
+;;answer;;;;{?1§{مدينتان|مدينتان اثنتان}}
+;11;question;;;;{?1§deux sœurs}
+;;answer;;;;{?1§{أختان|اختان|أختان اثنتان|اختان اثنتان}}
+;12;question;;;;{?1§J'ai une seule sœur}{type=affix§.}
+;;answer;;;;{?1§{لي أخت واحدة|لي اخت واحدة|عندي أخت واحدة|عندي اخت واحدة|لدي أخت واحدة|لدي اخت واحدة}}{type=affix§.}

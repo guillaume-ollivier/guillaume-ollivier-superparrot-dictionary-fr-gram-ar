@@ -3,7 +3,7 @@ lang: ar
 ---
 # _ʾAn_ + accompli, et le nom verbal
 
-**1** *أَنْ* peut aussi précéder un **accompli** pour un fait passé : *بَعْدَ أَنْ خَرَجَ* (après qu'il est sorti), *قَبْلَ أَنْ يَخْرُجَ* (avant qu'il sorte — subjonctif, car non réalisé).
+**1** *أَنْ* peut aussi précéder un **accompli** pour un fait passé : *بَعْدَ أَنْ خَرَجَ* ou *بَعْدَمَا خَرَجَ* (après qu'il est sorti), *قَبْلَ أَنْ يَخْرُجَ* (avant qu'il sorte — subjonctif, car non réalisé).
 
 **2** *أَنْ* + verbe équivaut souvent à un **nom verbal** (_maṣdar_) (§32.1), plus fréquent dans la presse :
 

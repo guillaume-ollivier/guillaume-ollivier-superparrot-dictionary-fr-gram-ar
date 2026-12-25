@@ -1,0 +1,20 @@
+﻿topic;item;attribute;section;index;locale;value
+0077-1;_;title;;;fr-FR;L'accompli au pluriel
+;;;;;ar-SA;الماضي الجمع
+;;wording;;;fr-FR;Conjuguez à l'accompli
+;;;;;ar-SA;صرّف في الماضي
+;;categories;;;;niv-a1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;نحن {?1§كتب}
+;;answer;;;;{?1§كتبنا}
+;2;question;;;;هم {?1§ذهب}
+;;answer;;;;{?1§ذهبوا}
+;3;question;;;;أنتم {?1§شرب}
+;;answer;;;;{?1§شربتم}
+;4;question;;;;هن {?1§درس}
+;;answer;;;;{?1§درسن}
+;5;question;;;;نحن {?1§خرج}
+;;answer;;;;{?1§خرجنا}
+;6;question;;;;هم {?1§جلس}
+;;answer;;;;{?1§جلسوا}

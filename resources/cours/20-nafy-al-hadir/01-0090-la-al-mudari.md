@@ -14,3 +14,5 @@ lang: ar
 > Il ne boit pas de café.
 
 **2** *لَا* sert aussi de « non » en réponse (§1.5) : *لَا، لَا أَفْهَمُ.* (Non, je ne comprends pas.)
+
+**3** « Je ne sais pas » se dit aussi *لَا أَعْلَمُ* _lā ʾaʿlamu_ et, plus soutenu, *لَا أَدْرِي* _lā ʾadrī_.

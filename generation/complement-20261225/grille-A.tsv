@@ -1,0 +1,194 @@
+# série#item<TAB>question<TAB>grille sans variantes de saisie
+0011-2#6	{?1§une porte}	باب
+0011-2#7	{?1§le garçon}	الولد
+0011-2#8	{?1§un livre}	كتاب
+0011-2#9	{?1§la maison}	البيت || المنزل
+0011-2#10	{?1§une école}	مدرسة
+0011-2#11	{?1§le stylo}	القلم
+0011-2#12	{?1§une fille}{type=clue§et non un garçon}	بنت
+0014-1#6	{?1§al-bayt al-kabīr}{type=clue§la grande maison}	البيت الكبير
+0014-1#7	{?1§al-walad aṣ-ṣaġīr}{type=clue§le petit garçon}	الولد الصغير
+0014-1#8	{?1§aṭ-ṭabīb al-ǧadīd}{type=clue§le nouveau médecin}	الطبيب الجديد
+0014-1#9	{?1§as-sayyāra al-ǧadīda}{type=clue§la voiture neuve}	السيارة الجديدة
+0014-1#10	{?1§aš-šāriʿ aṭ-ṭawīl}{type=clue§la longue rue}	الشارع الطويل
+0014-1#11	{?1§al-madrasa al-qadīma}{type=clue§la vieille école}	المدرسة القديمة
+0014-1#12	{?1§al-bint ʾamām al-bāb}{type=clue§La fille est devant la porte.}	البنت أمام الباب
+0015-1#6	{?1§Au revoir}{type=affix§.}{type=clue§litt. « avec la sécurité »}	مع السلامة
+0015-1#7	{?1§Au revoir}{type=affix§.}{type=clue§à la prochaine}	إلى اللقاء
+0015-1#8	{?1§Réponse à « que la paix soit sur vous »}{type=affix§.}	وعليكم السلام || وعليكم السلام ورحمة الله || وعليكم السلام ورحمة الله وبركاته
+0015-1#9	{?1§Bienvenue}{type=affix§!}{type=clue§formule complète, en deux mots}	أهلا وسهلا
+0015-1#10	{?1§Réponse à « salut »}{type=affix§!}	مرحبا || أهلا || أهلا وسهلا || مرحبا بك || أهلا بك
+0015-1#11	{?1§Bienvenue à toi}{type=affix§!}{type=clue§à une femme}	أهلا بك || أهلا وسهلا بك || مرحبا بك
+0015-1#12	{?1§Bienvenue à vous}{type=affix§!}{type=clue§à des hommes}	أهلا بكم || أهلا وسهلا بكم || مرحبا بكم
+0016-1#6	{?1§le matin}{type=clue§avec l'article}	الصباح
+0016-1#7	{?1§le soir}{type=clue§avec l'article}	المساء
+0016-1#8	{?1§Bonne nuit}{type=affix§.}{type=clue§à une femme}	تصبحين على خير
+0016-1#9	{?1§Réponse à « bonne nuit »}{type=affix§.}{type=clue§à un homme}	وأنت من أهله || وأنت من أهل الخير || وأنت بخير
+0016-1#10	{?1§Bonsoir, bienvenue}{type=affix§.}{type=clue§le soir}	مساء الخير، أهلا وسهلا || مساء الخير، أهلا
+0016-1#11	{?1§Bonjour, bienvenue à toi}{type=affix§.}{type=clue§le matin}	صباح الخير، أهلا بك || صباح الخير، أهلا وسهلا بك || صباح الخير، مرحبا بك
+0016-1#12	{?1§Au revoir, bonne nuit}{type=affix§.}{type=clue§à un homme}	مع السلامة، تصبح على خير || إلى اللقاء، تصبح على خير
+0019-1#6	{?1§Dieu merci}{type=affix§.}	الحمد لله
+0019-1#7	{?1§Comment ça va}{type=affix§?}	كيف الحال || كيف حالك || كيف حالكم
+0019-1#8	{?1§Parfait}{type=affix§.}{type=clue§litt. « complet », courant à l'oral}	تمام
+0019-1#9	{?1§Je vais bien, Dieu merci}{type=affix§.}	أنا بخير، الحمد لله || أنا بخير والحمد لله || بخير، الحمد لله || بخير والحمد لله
+0019-1#10	{?1§Bien, et toi}{type=affix§?}	بخير، وأنت
+0019-1#11	{?1§Salut, comment vas-tu}{type=affix§?}	مرحبا، كيف حالك || أهلا، كيف حالك
+0019-1#12	{?1§Je ne vais pas bien}{type=affix§.}	لست بخير || أنا لست بخير
+0022-1#5	{?1§vous}{type=clue§à deux femmes}	أنتما
+0022-1#6	{?1§nous deux}{type=clue§en un seul mot}	نحن
+0022-1#7	{?1§Elles sont deux sœurs}{type=affix§.}	هما أختان
+0022-1#8	{?1§Vous êtes deux frères}{type=affix§.}	أنتما أخوان
+0022-1#9	{?1§Ils sont du Liban}{type=affix§.}{type=clue§deux personnes}	هما من لبنان
+0022-1#10	{?1§Vous êtes de Tunisie}{type=affix§.}{type=clue§à deux personnes}	أنتما من تونس
+0022-1#11	{?1§Nous sommes de France}{type=affix§.}{type=clue§deux personnes}	نحن من فرنسا
+0022-1#12	{?1§D'où êtes-vous}{type=affix§?}{type=clue§à deux personnes}	من أين أنتما
+0024-1#6	{?1§Il est fatigué}{type=affix§.}	هو متعب
+0024-1#7	{?1§Elle est fatiguée}{type=affix§.}	هي متعبة
+0024-1#8	{?1§Je suis ingénieure}{type=affix§.}	أنا مهندسة
+0024-1#9	{?1§Tu es intelligente}{type=affix§.}	أنت ذكية
+0024-1#10	{?1§Tu es étudiant}{type=affix§?}	أنت طالب || هل أنت طالب || أأنت طالب
+0024-1#11	{?1§Es-tu fatigué}{type=affix§?}	هل أنت متعب || أأنت متعب
+0024-1#12	{?1§Non, je suis médecin}{type=affix§.}{type=clue§une femme parle}	لا، أنا طبيبة
+0025-2#5	{?1§L'école est neuve}{type=affix§.}	المدرسة جديدة
+0025-2#6	{?1§La table est grande}{type=affix§.}	الطاولة كبيرة
+0025-2#7	{?1§L'université est ancienne}{type=affix§.}	الجامعة قديمة
+0025-2#8	{?1§Le train est long}{type=affix§.}	القطار طويل
+0025-2#9	{?1§La porte est petite}{type=affix§.}	الباب صغير
+0025-2#10	{?1§La rue est longue}{type=affix§.}	الشارع طويل
+0025-2#11	{?1§L'avion est grand}{type=affix§.}	الطائرة كبيرة
+0025-2#12	{?1§La leçon est facile}{type=affix§.}	الدرس سهل
+0029-2#4	{?1§avec deux garçons}	مع ولدين
+0029-2#5	{?1§dans deux villes}	في مدينتين
+0029-2#6	{?1§entre deux maisons}	بين بيتين || بين منزلين
+0029-2#7	{?1§après deux jours}	بعد يومين
+0029-2#8	{?1§J'ai deux livres}{type=affix§.}	عندي كتابان || لي كتابان
+0029-2#9	{?1§J'ai deux voitures}{type=affix§.}	عندي سيارتان || لي سيارتان
+0029-2#10	{?1§Les deux livres sont sur la table}{type=affix§.}	الكتابان على الطاولة
+0029-2#11	{?1§Les deux filles sont à l'école}{type=affix§.}	البنتان في المدرسة
+0029-2#12	{?1§J'ai étudié dans deux universités}{type=affix§.}	درست في جامعتين || أنا درست في جامعتين
+0030-1#6	{?1§مدرس}	مدرسون
+0030-1#7	{?1§لاعب}	لاعبون
+0030-1#8	{?1§مدير}	مديرون
+0030-1#9	{?1§مسافر}	مسافرون
+0030-1#10	{?1§مجتهد}	مجتهدون
+0030-1#11	{?1§فرنسي}	فرنسيون
+0030-1#12	{?1§محام}	محامون
+0030-2#3	{?1§Ils sont instituteurs}{type=affix§.}	هم معلمون
+0030-2#4	{?1§Ils sont musulmans}{type=affix§.}	هم مسلمون
+0030-2#5	{?1§Nous sommes fatigués}{type=affix§.}{type=clue§plusieurs hommes}	نحن متعبون
+0030-2#6	{?1§Vous êtes ingénieurs}{type=affix§.}{type=clue§à plusieurs hommes}	أنتم مهندسون
+0030-2#7	{?1§Les employés sont occupés}{type=affix§.}	الموظفون مشغولون
+0030-2#8	{?1§Les employés sont à l'aéroport}{type=affix§.}	الموظفون في المطار
+0030-2#9	{?1§Les joueurs sont au stade}{type=affix§.}	اللاعبون في الملعب
+0030-2#10	{?1§Les voyageurs sont dans le train}{type=affix§.}	المسافرون في القطار
+0030-2#11	{?1§avec les ingénieurs}	مع المهندسين
+0030-2#12	{?1§devant les joueurs}	أمام اللاعبين
+0032-1#6	{?1§Les universités sont grandes}{type=affix§.}	الجامعات كبيرة
+0032-1#7	{?1§Les tables sont petites}{type=affix§.}	الطاولات صغيرة
+0032-1#8	{?1§Les leçons sont difficiles}{type=affix§.}	الدروس صعبة
+0032-1#9	{?1§Les chiens sont petits}{type=affix§.}	الكلاب صغيرة
+0032-1#10	{?1§de belles voitures}	سيارات جميلة
+0032-1#11	{?1§Les étudiantes sont fatiguées}{type=affix§.}	الطالبات متعبات
+0032-1#12	{?1§Les deux voitures sont neuves}{type=affix§.}	السيارتان جديدتان
+0033-1#5	{?1§deux belles chambres}	غرفتان جميلتان
+0033-1#6	{?1§les deux nouveaux étudiants}	الطالبان الجديدان
+0033-1#7	{?1§Les deux examens sont faciles}{type=affix§.}	الامتحانان سهلان
+0033-1#8	{?1§Les deux villes sont grandes}{type=affix§.}	المدينتان كبيرتان
+0033-1#9	{?1§Ils sont fatigués}{type=affix§.}{type=clue§deux hommes}	هما متعبان
+0033-1#10	{?1§Elles sont fatiguées}{type=affix§.}{type=clue§deux filles}	هما متعبتان
+0033-1#11	{?1§J'ai deux nouveaux livres}{type=affix§.}	عندي كتابان جديدان || لي كتابان جديدان
+0033-1#12	{?1§dans deux grandes villes}	في مدينتين كبيرتين
+0034-1#6	{?1§طفل}	أطفال
+0034-1#7	{?1§يوم}	أيام
+0034-1#8	{?1§سوق}	أسواق
+0034-1#9	{?1§فيلم}	أفلام
+0034-1#10	{?1§صف}	صفوف
+0034-1#11	{?1§غرفة}	غرف
+0034-1#12	{?1§سؤال}	أسئلة
+0037-1#6	{?1§de nouveaux livres}	كتب جديدة
+0037-1#7	{?1§Les clés sont vieilles}{type=affix§.}	المفاتيح قديمة
+0037-1#8	{?1§Les montagnes sont hautes}{type=affix§.}	الجبال عالية || الجبال مرتفعة
+0037-1#9	{?1§Les enfants sont petits}{type=affix§.}	الأطفال صغار || الأولاد صغار
+0037-1#10	{?1§les nouveaux médecins}	الأطباء الجدد
+0037-1#11	{?1§Les étudiants sont fatigués}{type=affix§.}	الطلاب متعبون || الطلبة متعبون
+0037-1#12	{?1§de grands hommes}{type=clue§par la taille}	رجال طوال || رجال طويلون
+0039-1#6	{?1§une petite voiture}	سيارة صغيرة
+0039-1#7	{?1§la petite voiture}	السيارة الصغيرة
+0039-1#8	{?1§La voiture est petite}{type=affix§.}	السيارة صغيرة
+0039-1#9	{?1§le nouveau directeur}	المدير الجديد
+0039-1#10	{?1§Le directeur est nouveau}{type=affix§.}	المدير جديد
+0039-1#11	{?1§Le petit garçon est fatigué}{type=affix§.}	الولد الصغير متعب
+0039-1#12	{?1§La nouvelle école est belle}{type=affix§.}	المدرسة الجديدة جميلة
+0040-1#6	{?1§تونس}	تونسي
+0040-1#7	{?1§فرنسا}	فرنسي
+0040-1#8	{?1§الصين}{type=clue§la Chine}	صيني
+0040-1#9	{?1§السودان}{type=clue§le Soudan}	سوداني
+0040-1#10	{?1§الأردن}{type=clue§la Jordanie}	أردني
+0040-1#11	{?1§رياضة}{type=clue§le sport}	رياضي
+0040-1#12	{?1§مدرسة}	مدرسي
+0040-2#5	{?1§Elle est tunisienne}{type=affix§.}	هي تونسية
+0040-2#6	{?1§un restaurant libanais}	مطعم لبناني
+0040-2#7	{?1§une voiture française}	سيارة فرنسية
+0040-2#8	{?1§un livre historique}	كتاب تاريخي
+0040-2#9	{?1§Ils sont égyptiens}{type=affix§.}	هم مصريون
+0040-2#10	{?1§Nous sommes françaises}{type=affix§.}{type=clue§plusieurs femmes}	نحن فرنسيات
+0040-2#11	{?1§Ils sont arabes}{type=affix§.}	هم عرب
+0040-2#12	{?1§les villes arabes}	المدن العربية
+0041-2#5	{?1§un stylo bleu}	قلم أزرق
+0041-2#6	{?1§une table noire}	طاولة سوداء
+0041-2#7	{?1§un chien marron}	كلب بني
+0041-2#8	{?1§la porte blanche}	الباب الأبيض
+0041-2#9	{?1§la rose rouge}	الوردة الحمراء
+0041-2#10	{?1§Le soleil est jaune}{type=affix§.}	الشمس صفراء
+0041-2#11	{?1§Les arbres sont verts}{type=affix§.}	الأشجار خضراء
+0041-2#12	{?1§les voitures noires}	السيارات السوداء
+0043-1#6	{?1§cette école-là}	تلك المدرسة
+0043-1#7	{?1§cette rue-là}	ذلك الشارع
+0043-1#8	{?1§cette maison-là}	ذلك البيت || ذلك المنزل
+0043-1#9	{?1§Cet homme-là est fatigué}{type=affix§.}	ذلك الرجل متعب
+0043-1#10	{?1§Cette fille-là est intelligente}{type=affix§.}	تلك البنت ذكية
+0043-1#11	{?1§Cette table-là est vieille}{type=affix§.}	تلك الطاولة قديمة
+0043-1#12	{?1§ces livres-là}	تلك الكتب
+0044-1#6	{?1§Ce sont des étudiantes}{type=affix§.}	هؤلاء طالبات
+0044-1#7	{?1§ces ingénieurs-là}	أولئك المهندسون
+0044-1#8	{?1§ces clés-là}	تلك المفاتيح
+0044-1#9	{?1§ces deux voitures}	هاتان السيارتان
+0044-1#10	{?1§Ce sont de nouveaux médecins}{type=affix§.}	هؤلاء أطباء جدد
+0044-1#11	{?1§avec ces deux garçons}	مع هذين الولدين
+0044-1#12	{?1§dans ces deux villes}	في هاتين المدينتين
+0045-1#6	{?1§cette maison}	هذا البيت || هذا المنزل
+0045-1#7	{?1§C'est une maison}{type=affix§.}	هذا بيت || هذا منزل
+0045-1#8	{?1§Cet homme est médecin}{type=affix§.}	هذا الرجل طبيب
+0045-1#9	{?1§C'est un nouveau médecin}{type=affix§.}	هذا طبيب جديد
+0045-1#10	{?1§Ces livres sont vieux}{type=affix§.}	هذه الكتب قديمة
+0045-1#11	{?1§C'est le directeur}{type=affix§.}	هذا هو المدير
+0045-1#12	{?1§C'est l'école}{type=affix§.}	هذه هي المدرسة
+0047-1#6	{?1§la clé de la voiture}	مفتاح السيارة
+0047-1#7	{?1§une clé de voiture}	مفتاح سيارة
+0047-1#8	{?1§le directeur de l'école}	مدير المدرسة
+0047-1#9	{?1§un directeur d'école}	مدير مدرسة
+0047-1#10	{?1§la voiture de Karim}	سيارة كريم
+0047-1#11	{?1§l'université de Damas}	جامعة دمشق
+0047-1#12	{?1§un verre d'eau}	كأس ماء || كوب ماء
+0048-1#6	{?1§la ville du Caire}	مدينة القاهرة
+0048-1#7	{?1§la voiture du directeur}	سيارة المدير
+0048-1#8	{?1§la bibliothèque de l'université}	مكتبة الجامعة
+0048-1#9	{?1§l'école de mon frère}	مدرسة أخي
+0048-1#10	{?1§la montre de mon père}	ساعة أبي || ساعة والدي
+0048-1#11	{?1§la chambre des enfants}	غرفة الأطفال || غرفة الأولاد
+0048-1#12	{?1§le lundi matin}	صباح يوم الاثنين || صباح الاثنين || يوم الاثنين صباحا || في صباح يوم الاثنين
+0049-1#5	{?1§la clé de la chambre à coucher}	مفتاح غرفة النوم
+0049-1#6	{?1§la clé de la voiture du directeur}	مفتاح سيارة المدير
+0049-1#7	{?1§la voiture du directeur de l'école}	سيارة مدير المدرسة
+0049-1#8	{?1§les livres de la bibliothèque de l'université}	كتب مكتبة الجامعة
+0049-1#9	{?1§la porte de la cuisine du restaurant}	باب مطبخ المطعم
+0049-1#10	{?1§le nom du directeur de l'hôpital}	اسم مدير المستشفى
+0049-1#11	{?1§la clé de la porte de la chambre de la fille}	مفتاح باب غرفة البنت
+0049-1#12	{?1§un directeur de l'école de filles}	مدير لمدرسة البنات
+0050-1#6	{?1§la vieille voiture du médecin}	سيارة الطبيب القديمة
+0050-1#7	{?1§l'école du petit garçon}	مدرسة الولد الصغير
+0050-1#8	{?1§le nouveau directeur de l'école}	مدير المدرسة الجديد
+0050-1#9	{?1§les employés de la banque}	موظفو البنك || موظفو المصرف
+0050-1#10	{?1§les deux voitures du directeur}	سيارتا المدير
+0050-1#11	{?1§avec les instituteurs de l'école}	مع معلمي المدرسة
+0050-1#12	{?1§dans les deux livres de l'étudiant}	في كتابي الطالب

@@ -16,6 +16,6 @@ lang: ar
 > _izdāda ʿadadu s-sukkāni milyūnan._
 > La population a augmenté d'un million.
 
-**2** Avec « plein de » : *اِمْتَلَأَتِ الكَأْسُ مَاءً* (le verre s'est rempli d'eau ; *كَأْس* est féminin).
+**2** Avec « plein de » : *اِمْتَلَأَتِ الكَأْسُ مَاءً* (le verre s'est rempli d'eau ; *كَأْس* est féminin), ou, avec *كُوب*, masculin, *اِمْتَلَأَ الكُوبُ مَاءً*.
 
 **3** Après une mesure, l'accusatif n'est pas la seule construction : on dit aussi *كِيلُو لَحْمٍ* (annexion) ou *كِيلُو مِنَ اللَّحْمِ*.

@@ -9,10 +9,24 @@
 ;1;question;;;;{?1§la ville de Beyrouth}
 ;;answer;;;;{?1§مدينة بيروت}
 ;2;question;;;;{?1§la voiture de mon père}
-;;answer;;;;{?1§{سيارة أبي|سيارة ابي}}
+;;answer;;;;{?1§{سيارة أبي|سيارة ابي|سيارة والدي}}
 ;3;question;;;;{?1§le centre-ville}
 ;;answer;;;;{?1§وسط المدينة}
 ;4;question;;;;{?1§la chambre de la fille}
-;;answer;;;;{?1§غرفة البنت}
+;;answer;;;;{?1§{غرفة البنت|غرفة الفتاة}}
 ;5;question;;;;{?1§la table de la cuisine}
 ;;answer;;;;{?1§طاولة المطبخ}
+;6;question;;;;{?1§la ville du Caire}
+;;answer;;;;{?1§مدينة القاهرة}
+;7;question;;;;{?1§la voiture du directeur}
+;;answer;;;;{?1§سيارة المدير}
+;8;question;;;;{?1§la bibliothèque de l'université}
+;;answer;;;;{?1§مكتبة الجامعة}
+;9;question;;;;{?1§l'école de mon frère}
+;;answer;;;;{?1§{مدرسة أخي|مدرسة اخي}}
+;10;question;;;;{?1§la montre de mon père}
+;;answer;;;;{?1§{ساعة أبي|ساعة ابي|ساعة والدي}}
+;11;question;;;;{?1§la chambre des enfants}
+;;answer;;;;{?1§{غرفة الأطفال|غرفة الاطفال|غرفة الأولاد|غرفة الاولاد}}
+;12;question;;;;{?1§le lundi matin}
+;;answer;;;;{?1§{صباح يوم الاثنين|صباح الاثنين|يوم الاثنين صباحا|في صباح يوم الاثنين|في صباح الاثنين}}

@@ -10,6 +10,26 @@
 ;;answer;;;;{?1§هاتف}
 ;2;question;;;;{?1§كمبيوتر}
 ;;answer;;;;{?1§حاسوب}
+;3;question;;;;{?1§راديو}{type=clue§lang=fr-FR§radio}
+;;answer;;;;{?1§مذياع}
+;4;question;;;;{?1§بنك}{type=clue§lang=fr-FR§banque}
+;;answer;;;;{?1§مصرف}
+;5;question;;;;{?1§دكتور}{type=clue§lang=fr-FR§médecin}
+;;answer;;;;{?1§طبيب}
+;6;question;;;;{?1§باص}{type=clue§lang=fr-FR§bus}
+;;answer;;;;{?1§حافلة}
+;7;question;;;;{?1§أسانسير}{type=clue§lang=fr-FR§ascenseur}
+;;answer;;;;{?1§مصعد}
+;8;question;;;;{?1§بلكون}{type=clue§lang=fr-FR§balcon}
+;;answer;;;;{?1§شرفة}
+;9;question;;;;{?1§ماتش}{type=clue§lang=fr-FR§match}
+;;answer;;;;{?1§مباراة}
+;10;question;;;;{?1§فيزا}{type=clue§lang=fr-FR§visa}
+;;answer;;;;{?1§{تأشيرة|تاشيرة}}
+;11;question;;;;{?1§سندويتش}{type=clue§lang=fr-FR§sandwich}
+;;answer;;;;{?1§شطيرة}
+;12;question;;;;{?1§ميكروسكوب}{type=clue§lang=fr-FR§microscope}
+;;answer;;;;{?1§مجهر}
 0120-2;_;title;;;fr-FR;Quadrilitères
 ;;;;;ar-SA;الرباعي
 ;;wording;;;fr-FR;Traduisez
@@ -23,3 +43,21 @@
 ;;answer;;;;{?1§{ترجم الكتاب|هو ترجم الكتاب}}{type=affix§.}
 ;3;question;;;;{?1§un séisme}
 ;;answer;;;;{?1§زلزال}
+;4;question;;;;{?1§une traduction}
+;;answer;;;;{?1§ترجمة}
+;5;question;;;;{?1§un traducteur}
+;;answer;;;;{?1§مترجم}
+;6;question;;;;{?1§des séismes}
+;;answer;;;;{?1§زلازل}
+;7;question;;;;{?1§Elle traduit la lettre}{type=affix§.}
+;;answer;;;;{?1§{تترجم الرسالة|هي تترجم الرسالة}}{type=affix§.}
+;8;question;;;;{?1§Nous avons traduit le texte}{type=affix§.}
+;;answer;;;;{?1§{ترجمنا النص|نحن ترجمنا النص}}{type=affix§.}
+;9;question;;;;{?1§Ils traduisent le texte en français}{type=affix§.}
+;;answer;;;;{?1§{يترجمون النص إلى الفرنسية|يترجمون النص الى الفرنسية|يترجمون النص إلى اللغة الفرنسية|يترجمون النص الى اللغة الفرنسية|هم يترجمون النص إلى الفرنسية|هم يترجمون النص الى الفرنسية|هم يترجمون النص إلى اللغة الفرنسية|هم يترجمون النص الى اللغة الفرنسية}}{type=affix§.}
+;10;question;;;;{?1§Ils dominent le marché}{type=affix§.}{type=clue§des hommes}
+;;answer;;;;{?1§{يسيطرون على السوق|هم يسيطرون على السوق|يهيمنون على السوق|هم يهيمنون على السوق}}{type=affix§.}
+;11;question;;;;{?1§La guerre a secoué le pays}{type=affix§.}{type=clue§avec un verbe de quatre consonnes}
+;;answer;;;;{?1§{زلزلت الحرب البلد|الحرب زلزلت البلد|زلزلت الحرب البلاد|الحرب زلزلت البلاد}}{type=affix§.}
+;12;question;;;;{?1§Il a éparpillé les livres}{type=affix§.}{type=clue§{racine {lang=ar-SA§ب ع ث ر}}}
+;;answer;;;;{?1§{بعثر الكتب|هو بعثر الكتب}}{type=affix§.}

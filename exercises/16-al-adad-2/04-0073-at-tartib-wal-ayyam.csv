@@ -7,13 +7,29 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§la première leçon}
-;;answer;;;;{?1§{الدرس الأول|الدرس الاول}}
+;;answer;;;;{?1§{الدرس الأول|الدرس الاول|أول درس|اول درس}}
 ;2;question;;;;{?1§la deuxième leçon}
-;;answer;;;;{?1§الدرس الثاني}
+;;answer;;;;{?1§{الدرس الثاني|ثاني درس}}
 ;3;question;;;;{?1§la troisième année}
-;;answer;;;;{?1§السنة الثالثة}
+;;answer;;;;{?1§{السنة الثالثة|ثالث سنة|العام الثالث|ثالث عام}}
 ;4;question;;;;{?1§la première fois}
 ;;answer;;;;{?1§{المرة الأولى|المرة الاولى|أول مرة|اول مرة}}
+;5;question;;;;{?1§le premier jour}
+;;answer;;;;{?1§{اليوم الأول|اليوم الاول|أول يوم|اول يوم}}
+;6;question;;;;{?1§la deuxième voiture}
+;;answer;;;;{?1§{السيارة الثانية|ثاني سيارة}}
+;7;question;;;;{?1§le troisième livre}
+;;answer;;;;{?1§{الكتاب الثالث|ثالث كتاب}}
+;8;question;;;;{?1§la cinquième porte}
+;;answer;;;;{?1§{الباب الخامس|خامس باب}}
+;9;question;;;;{?1§la sixième leçon}
+;;answer;;;;{?1§{الدرس السادس|سادس درس}}
+;10;question;;;;{?1§la septième nuit}
+;;answer;;;;{?1§{الليلة السابعة|سابع ليلة}}
+;11;question;;;;{?1§la huitième semaine}
+;;answer;;;;{?1§{الأسبوع الثامن|الاسبوع الثامن|ثامن أسبوع|ثامن اسبوع}}
+;12;question;;;;{?1§la dixième étudiante}
+;;answer;;;;{?1§{الطالبة العاشرة|عاشر طالبة}}
 0073-2;_;title;;;fr-FR;Jours de la semaine
 ;;;;;ar-SA;أيام الأسبوع
 ;;wording;;;fr-FR;Traduisez

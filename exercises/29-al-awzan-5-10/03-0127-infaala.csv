@@ -7,8 +7,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Le verre s'est cassé}{type=affix§.}
-;;answer;;;;{?1§{انكسرت الكأس|انكسرت الكاس|الكأس انكسرت|الكاس انكسرت}}{type=affix§.}
+;;answer;;;;{?1§{انكسرت الكأس|انكسرت الكاس|الكأس انكسرت|الكاس انكسرت|انكسر الكوب|الكوب انكسر}}{type=affix§.}
 ;2;question;;;;{?1§La porte s'est ouverte}{type=affix§.}
 ;;answer;;;;{?1§{انفتح الباب|الباب انفتح}}{type=affix§.}
 ;3;question;;;;{?1§L'électricité a été coupée}{type=affix§.}
 ;;answer;;;;{?1§{انقطعت الكهرباء|الكهرباء انقطعت}}{type=affix§.}
+;4;question;;;;{?1§La fenêtre s'est ouverte}{type=affix§.}
+;;answer;;;;{?1§{انفتحت النافذة|النافذة انفتحت}}{type=affix§.}
+;5;question;;;;{?1§La chaise s'est cassée}{type=affix§.}
+;;answer;;;;{?1§{انكسر الكرسي|الكرسي انكسر}}{type=affix§.}
+;6;question;;;;{?1§L'eau a été coupée}{type=affix§.}
+;;answer;;;;{?1§{انقطع الماء|الماء انقطع|انقطعت المياه|المياه انقطعت}}{type=affix§.}
+;7;question;;;;{?1§Les verres se sont cassés}{type=affix§.}
+;;answer;;;;{?1§{انكسرت الكؤوس|الكؤوس انكسرت|انكسرت الأكواب|انكسرت الاكواب|الأكواب انكسرت|الاكواب انكسرت}}{type=affix§.}
+;8;question;;;;{?1§La porte s'ouvre}{type=affix§.}
+;;answer;;;;{?1§{ينفتح الباب|الباب ينفتح}}{type=affix§.}
+;9;question;;;;{?1§Le verre ne s'est pas cassé}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}
+;;answer;;;;{?1§{لم تنكسر الكأس|لم تنكسر الكاس|الكأس لم تنكسر|الكاس لم تنكسر|لم ينكسر الكوب|الكوب لم ينكسر}}{type=affix§.}
+;10;question;;;;{?1§La voiture s'est renversée}{type=affix§.}{type=clue§{racine {lang=ar-SA§ق ل ب}}}
+;;answer;;;;{?1§{انقلبت السيارة|السيارة انقلبت}}{type=affix§.}
+;11;question;;;;{?1§Le train s'est mis en route}{type=affix§.}{type=clue§{racine {lang=ar-SA§ط ل ق}}}
+;;answer;;;;{?1§{انطلق القطار|القطار انطلق}}{type=affix§.}
+;12;question;;;;{?1§Le feu s'est éteint}{type=affix§.}{type=clue§{racine {lang=ar-SA§ط ف أ}}}
+;;answer;;;;{?1§{انطفأت النار|انطفات النار|النار انطفأت|النار انطفات}}{type=affix§.}

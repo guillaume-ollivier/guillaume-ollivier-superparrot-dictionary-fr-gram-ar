@@ -17,3 +17,17 @@
 ;;answer;;;;{?1§البنت الصغيرة}
 ;5;question;;;;{?1§ad-dār al-ǧamīla}{type=clue§la belle demeure}
 ;;answer;;;;{?1§الدار الجميلة}
+;6;question;;;;{?1§al-bayt al-kabīr}{type=clue§la grande maison}
+;;answer;;;;{?1§البيت الكبير}
+;7;question;;;;{?1§al-walad aṣ-ṣaġīr}{type=clue§le petit garçon}
+;;answer;;;;{?1§الولد الصغير}
+;8;question;;;;{?1§aṭ-ṭabīb al-ǧadīd}{type=clue§le nouveau médecin}
+;;answer;;;;{?1§الطبيب الجديد}
+;9;question;;;;{?1§as-sayyāra al-ǧadīda}{type=clue§la voiture neuve}
+;;answer;;;;{?1§السيارة الجديدة}
+;10;question;;;;{?1§aš-šāriʿ aṭ-ṭawīl}{type=clue§la longue rue}
+;;answer;;;;{?1§الشارع الطويل}
+;11;question;;;;{?1§al-madrasa al-qadīma}{type=clue§la vieille école}
+;;answer;;;;{?1§المدرسة القديمة}
+;12;question;;;;{?1§al-bint ʾamām al-bāb}{type=clue§La fille est devant la porte.}
+;;answer;;;;{?1§{البنت أمام الباب|البنت امام الباب}}

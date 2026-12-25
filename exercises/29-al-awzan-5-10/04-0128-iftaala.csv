@@ -7,10 +7,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Les ministres se sont réunis hier}{type=affix§.}
-;;answer;;;;{?1§{اجتمع الوزراء أمس|اجتمع الوزراء امس|الوزراء اجتمعوا أمس|الوزراء اجتمعوا امس|أمس اجتمع الوزراء|امس اجتمع الوزراء}}{type=affix§.}
+;;answer;;;;{?1§{اجتمع الوزراء أمس|اجتمع الوزراء امس|الوزراء اجتمعوا أمس|الوزراء اجتمعوا امس|أمس اجتمع الوزراء|امس اجتمع الوزراء|اجتمع أمس الوزراء|اجتمع امس الوزراء}}{type=affix§.}
 ;2;question;;;;{?1§J'écoute la radio}{type=affix§.}
 ;;answer;;;;{?1§{أستمع إلى الراديو|استمع الى الراديو|أستمع إلى المذياع|استمع الى المذياع|أستمع للراديو|استمع للراديو|أستمع للمذياع|استمع للمذياع|أنا أستمع إلى الراديو|انا استمع الى الراديو|أنا أستمع إلى المذياع|انا استمع الى المذياع|أنا أستمع للراديو|انا استمع للراديو|أنا أستمع للمذياع|انا استمع للمذياع}}{type=affix§.}
 ;3;question;;;;{?1§La rue est encombrée}{type=affix§.}
 ;;answer;;;;{?1§الشارع مزدحم}{type=affix§.}
 ;4;question;;;;{?1§La voiture a heurté un arbre}{type=affix§.}
 ;;answer;;;;{?1§{اصطدمت السيارة بشجرة|السيارة اصطدمت بشجرة}}{type=affix§.}
+;5;question;;;;{?1§J'ai attendu le train}{type=affix§.}
+;;answer;;;;{?1§{انتظرت القطار|أنا انتظرت القطار|انا انتظرت القطار}}{type=affix§.}
+;6;question;;;;{?1§Elle a acheté une voiture}{type=affix§.}
+;;answer;;;;{?1§{اشترت سيارة|هي اشترت سيارة}}{type=affix§.}
+;7;question;;;;{?1§Attends-moi}{type=affix§!}{type=clue§à un homme}
+;;answer;;;;{?1§انتظرني}{type=affix§!}
+;8;question;;;;{?1§Nous nous réunissons à dix heures}{type=affix§.}
+;;answer;;;;{?1§{نجتمع في العاشرة|نجتمع في الساعة العاشرة|نحن نجتمع في العاشرة|نحن نجتمع في الساعة العاشرة|نجتمع الساعة العاشرة|نحن نجتمع الساعة العاشرة}}{type=affix§.}
+;9;question;;;;{?1§J'ai appelé ma mère}{type=affix§.}{type=clue§au téléphone}
+;;answer;;;;{?1§{اتصلت بأمي|اتصلت بامي|أنا اتصلت بأمي|انا اتصلت بامي|اتصلت بوالدتي|أنا اتصلت بوالدتي|انا اتصلت بوالدتي}}{type=affix§.}
+;10;question;;;;{?1§Ils respectent l'instituteur}{type=affix§.}
+;;answer;;;;{?1§{يحترمون المعلم|هم يحترمون المعلم}}{type=affix§.}
+;11;question;;;;{?1§Les hommes se sont mis d'accord}{type=affix§.}
+;;answer;;;;{?1§{اتفق الرجال|الرجال اتفقوا}}{type=affix§.}
+;12;question;;;;{?1§Elles attendent l'avion}{type=affix§.}
+;;answer;;;;{?1§{ينتظرن الطائرة|هن ينتظرن الطائرة}}{type=affix§.}

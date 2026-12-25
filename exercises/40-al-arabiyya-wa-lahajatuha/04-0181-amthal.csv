@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§الصين}
 ;4;question;;;;في التأني {?1§} وفي العجلة الندامة{type=affix§.}{type=clue§lang=fr-FR§Dans la lenteur, la sûreté…}
 ;;answer;;;;{?1§السلامة}
+;5;question;;;;الوقت من {?1§}{type=affix§.}{type=clue§lang=fr-FR§Le temps, c'est de l'or.}
+;;answer;;;;{?1§ذهب}
+;6;question;;;;الجار قبل {?1§}{type=affix§.}{type=clue§lang=fr-FR§Choisis le voisin avant la maison.}
+;;answer;;;;{?1§الدار}
+;7;question;;;;{?1§} وقت الضيق{type=affix§.}{type=clue§lang=fr-FR§C'est dans le besoin qu'on reconnaît l'ami.}
+;;answer;;;;{?1§الصديق}
+;8;question;;;;البعيد عن العين بعيد عن {?1§}{type=affix§.}{type=clue§lang=fr-FR§Loin des yeux, loin du cœur.}
+;;answer;;;;{?1§القلب}
+;9;question;;;;من جد {?1§}، ومن زرع حصد{type=affix§.}{type=clue§lang=fr-FR§Qui s'efforce trouve, et qui sème récolte.}
+;;answer;;;;{?1§وجد}
+;10;question;;;;درهم وقاية {?1§} من قنطار علاج{type=affix§.}{type=clue§lang=fr-FR§Mieux vaut prévenir que guérir.}
+;;answer;;;;{?1§خير}
+;11;question;;;;خير {?1§} ما قل ودل{type=affix§.}{type=clue§lang=fr-FR§Les meilleures paroles sont brèves et claires.}
+;;answer;;;;{?1§الكلام}
+;12;question;;;;رب أخ لك لم تلده {?1§}{type=affix§.}{type=clue§lang=fr-FR§Tu peux avoir un frère que ta mère n'a pas mis au monde (un ami).}
+;;answer;;;;{?1§{أمك|امك}}

@@ -1,18 +1,32 @@
 ﻿topic;item;attribute;section;index;locale;value
 0147-1;_;title;;;fr-FR;Les cinq noms
 ;;;;;ar-SA;الأسماء الخمسة
-;;wording;;;fr-FR;Traduisez
-;;;;;ar-SA;ترجم
+;;wording;;;fr-FR;Traduisez avec l'un des cinq noms
+;;;;;ar-SA;ترجم مستعملًا أحد الأسماء الخمسة
 ;;categories;;;;niv-b1
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Son père est médecin}{type=affix§.}
 ;;answer;;;;{?1§{أبوه طبيب|ابوه طبيب|أبوها طبيب|ابوها طبيب}}{type=affix§.}
-;2;question;;;;{?1§J'ai salué ton frère}{type=affix§.}
+;2;question;;;;{?1§J'ai salué ton frère}{type=affix§.}{type=clue§{racine {lang=ar-SA§س ل م}}}
 ;;answer;;;;{?1§{سلمت على أخيك|سلمت على اخيك|أنا سلمت على أخيك|انا سلمت على اخيك}}{type=affix§.}
 ;3;question;;;;{?1§J'ai vu son père}{type=affix§.}
-;;answer;;;;{?1§{رأيت أباه|رايت اباه|رأيت أباها|رايت اباها|أنا رأيت أباه|انا رايت اباه|أنا رأيت أباها|انا رايت اباها}}{type=affix§.}
+;;answer;;;;{?1§{رأيت أباه|رايت اباه|رأيت أباها|رايت اباها|أنا رأيت أباه|انا رايت اباه|أنا رأيت أباها|انا رايت اباها|شاهدت أباه|شاهدت اباه|شاهدت أباها|شاهدت اباها|أنا شاهدت أباه|انا شاهدت اباه|أنا شاهدت أباها|انا شاهدت اباها}}{type=affix§.}
 ;4;question;;;;{?1§Mon frère est ingénieur}{type=affix§.}
 ;;answer;;;;{?1§{أخي مهندس|اخي مهندس}}{type=affix§.}
 ;5;question;;;;{?1§le père d'Ahmed}
 ;;answer;;;;{?1§{أبو أحمد|ابو احمد}}
+;6;question;;;;{?1§J'ai vu ton frère}{type=affix§.}
+;;answer;;;;{?1§{رأيت أخاك|رايت اخاك|أنا رأيت أخاك|انا رايت اخاك|شاهدت أخاك|شاهدت اخاك|أنا شاهدت أخاك|انا شاهدت اخاك}}{type=affix§.}
+;7;question;;;;{?1§J'ai vu mon frère}{type=affix§.}
+;;answer;;;;{?1§{رأيت أخي|رايت اخي|أنا رأيت أخي|انا رايت اخي|شاهدت أخي|شاهدت اخي|أنا شاهدت أخي|انا شاهدت اخي}}{type=affix§.}
+;8;question;;;;{?1§Le frère de Mariam est ingénieur}{type=affix§.}
+;;answer;;;;{?1§{أخو مريم مهندس|اخو مريم مهندس}}{type=affix§.}
+;9;question;;;;{?1§la maison de son père}
+;;answer;;;;{?1§{بيت أبيه|بيت ابيه|بيت أبيها|بيت ابيها|منزل أبيه|منزل ابيه|منزل أبيها|منزل ابيها}}
+;10;question;;;;{?1§J'ai parlé avec ton père}{type=affix§.}
+;;answer;;;;{?1§{تكلمت مع أبيك|تكلمت مع ابيك|أنا تكلمت مع أبيك|انا تكلمت مع ابيك|تحدثت مع أبيك|تحدثت مع ابيك|أنا تحدثت مع أبيك|انا تحدثت مع ابيك|تكلمت إلى أبيك|تكلمت الى ابيك|أنا تكلمت إلى أبيك|انا تكلمت الى ابيك|تحدثت إلى أبيك|تحدثت الى ابيك|أنا تحدثت إلى أبيك|انا تحدثت الى ابيك}}{type=affix§.}
+;11;question;;;;{?1§un homme savant}{type=clue§littéralement « doté de science »}
+;;answer;;;;{?1§رجل ذو علم}
+;12;question;;;;{?1§J'ai vu un homme barbu}{type=affix§.}{type=clue§littéralement « doté d'une barbe »}
+;;answer;;;;{?1§{رأيت رجلا ذا لحية|رايت رجلا ذا لحية|أنا رأيت رجلا ذا لحية|انا رايت رجلا ذا لحية|شاهدت رجلا ذا لحية|أنا شاهدت رجلا ذا لحية|انا شاهدت رجلا ذا لحية}}{type=affix§.}

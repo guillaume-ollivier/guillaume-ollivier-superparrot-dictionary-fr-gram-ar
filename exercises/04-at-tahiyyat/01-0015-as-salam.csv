@@ -13,6 +13,20 @@
 ;3;question;;;;{?1§Salut}{type=affix§!}
 ;;answer;;;;{?1§{مرحبا|أهلا|اهلا}}{type=affix§!}
 ;4;question;;;;{?1§Bienvenue}{type=affix§!}
-;;answer;;;;{?1§{أهلا وسهلا|اهلا وسهلا|أهلا|اهلا}}{type=affix§!}
+;;answer;;;;{?1§{أهلا وسهلا|اهلا وسهلا|أهلا|اهلا|مرحبا}}{type=affix§!}
 ;5;question;;;;{?1§Au revoir}{type=affix§.}
 ;;answer;;;;{?1§{مع السلامة|إلى اللقاء|الى اللقاء}}{type=affix§.}
+;6;question;;;;{?1§Au revoir}{type=affix§.}{type=clue§litt. « avec la sécurité »}
+;;answer;;;;{?1§مع السلامة}{type=affix§.}
+;7;question;;;;{?1§Au revoir}{type=affix§.}{type=clue§à la prochaine}
+;;answer;;;;{?1§{إلى اللقاء|الى اللقاء}}{type=affix§.}
+;8;question;;;;{?1§Réponse à « que la paix soit sur vous »}{type=affix§.}
+;;answer;;;;{?1§{وعليكم السلام|وعليكم السلام ورحمة الله|وعليكم السلام ورحمة الله وبركاته}}{type=affix§.}
+;9;question;;;;{?1§Bienvenue}{type=affix§!}{type=clue§la formule complète, et non la forme courte}
+;;answer;;;;{?1§{أهلا وسهلا|اهلا وسهلا}}{type=affix§!}
+;10;question;;;;{?1§Réponse à « salut »}{type=affix§!}
+;;answer;;;;{?1§{مرحبا|أهلا|اهلا|أهلا وسهلا|اهلا وسهلا|مرحبا بك|أهلا بك|اهلا بك|أهلا وسهلا بك|اهلا وسهلا بك}}{type=affix§!}
+;11;question;;;;{?1§Bienvenue à toi}{type=affix§!}{type=clue§à une femme}
+;;answer;;;;{?1§{أهلا بك|اهلا بك|أهلا وسهلا بك|اهلا وسهلا بك|مرحبا بك}}{type=affix§!}
+;12;question;;;;{?1§Bienvenue à vous}{type=affix§!}{type=clue§à des hommes}
+;;answer;;;;{?1§{أهلا بكم|اهلا بكم|أهلا وسهلا بكم|اهلا وسهلا بكم|مرحبا بكم}}{type=affix§!}

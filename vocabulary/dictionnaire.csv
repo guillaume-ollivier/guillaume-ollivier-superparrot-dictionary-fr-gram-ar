@@ -151,6 +151,8 @@ word;fr:0;fr-FR;désolé;;;;reg-courant;;;adj;emotion;
 meaning;أَب;;;;;;;;;;;
 word;ar:0;ar;أَب;;;;reg-courant;freq-ultra;niv-a1;noun, mas;famille;
 word;ar:1;ar;أب;;;;reg-courant;freq-ultra;niv-a1;noun, mas;famille;
+word;ar:2;ar;وَالِد;;;;reg-courant;freq-tres;niv-a1;noun, mas;famille;
+word;ar:3;ar;والد;;;;reg-courant;freq-tres;niv-a1;noun, mas;famille;
 word;fr:0;fr-FR;père;;;;reg-courant;;;noun, mas;famille;art-fr-un
 meaning;أَبَدًا;;;;;;;;;;;
 word;ar:0;ar;أَبَدًا;;{lang=fr-FR§au présent ou au futur};;reg-courant;freq-tres;niv-a2;adv;frequence-temps;
@@ -719,6 +721,8 @@ word;fr:0;fr-FR;filles;;;;reg-courant;;;noun, fem, plur;famille;art-fr-des
 meaning;بَنْك;;;;;;;;;;;
 word;ar:0;ar;بَنْك;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;argent, batiment;
 word;ar:1;ar;بنك;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;argent, batiment;
+word;ar:2;ar;مَصْرِف;;;;reg-courant;freq-tres;niv-a1;noun, mas;argent, batiment;
+word;ar:3;ar;مصرف;;;;reg-courant;freq-tres;niv-a1;noun, mas;argent, batiment;
 word;fr:0;fr-FR;banque;;;;reg-courant;;;noun, fem;argent, batiment;art-fr-une
 meaning;بَيْت (مَسْكَن);;;;;;;;;;;
 word;ar:0;ar;بَيْت;مَسْكَن;;;reg-courant;freq-ultra;niv-a1;noun, mas;logement;
@@ -767,6 +771,8 @@ word;ar:0;ar;بِنْت;;{lang=fr-FR§sens général};;reg-courant;freq-tres;niv
 word;ar:1;ar;بنت;;{lang=fr-FR§sens général};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
 word;ar:2;ar;اِبْنَة;;{lang=fr-FR§par rapport aux parents};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
 word;ar:3;ar;ابنة;;{lang=fr-FR§par rapport aux parents};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
+word;ar:4;ar;فَتَاة;;{lang=fr-FR§sens général};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
+word;ar:5;ar;فتاة;;{lang=fr-FR§sens général};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
 word;fr:0;fr-FR;fille;;;;reg-courant;;;noun, fem;famille;art-fr-une
 meaning;تَأَخَّرَ;;;;;;;;;;;
 word;ar:0;ar;تَأَخَّرَ;;;;reg-courant;freq-tres;niv-a2;verb, verb-intrans, verb-derived;temps;
@@ -815,6 +821,8 @@ word;fr:0;fr-FR;se rencontrer;;;;reg-courant;;;verb, tense-inf;relation;
 meaning;تَكَلَّمَ;;;;;;;;;;;
 word;ar:0;ar;تَكَلَّمَ;;;;reg-courant;freq-tres;niv-a1;verb, verb-intrans, verb-derived;parole;
 word;ar:1;ar;تكلم;;;;reg-courant;freq-tres;niv-a1;verb, verb-intrans, verb-derived;parole;
+word;ar:2;ar;تَحَدَّثَ;;;;reg-courant;freq-tres;niv-a1;verb, verb-intrans, verb-derived;parole;
+word;ar:3;ar;تحدث;;;;reg-courant;freq-tres;niv-a1;verb, verb-intrans, verb-derived;parole;
 word;fr:0;fr-FR;parler;;;;reg-courant;;;verb, tense-inf;parole;
 meaning;تَمَّ;;;;;;;;;;;
 word;ar:0;ar;تَمَّ;;;;reg-courant;freq-tres;niv-b2;verb, verb-intrans;action;
@@ -1345,6 +1353,8 @@ word;fr:0;fr-FR;entendre;;;;reg-courant;;;verb, tense-inf;perception;
 meaning;سَنَة;;;;;;;;;;;
 word;ar:0;ar;سَنَة;;;;reg-courant;freq-ultra;niv-a1;noun, fem;calendrier, duree;
 word;ar:1;ar;سنة;;;;reg-courant;freq-ultra;niv-a1;noun, fem;calendrier, duree;
+word;ar:2;ar;عَام;;;;reg-courant;freq-tres;niv-a1;noun, mas;calendrier, duree;
+word;ar:3;ar;عام;;;;reg-courant;freq-tres;niv-a1;noun, mas;calendrier, duree;
 word;fr:0;fr-FR;année;;;;reg-courant;;;noun, fem;calendrier, duree;art-fr-une
 word;fr:1;fr-FR;an;;;;reg-courant;;;noun, mas;calendrier, duree;art-fr-un
 meaning;سَنَوَات;;;;;;;;;;;
@@ -1809,8 +1819,10 @@ word;ar:2;ar;فِلْم;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;art,
 word;ar:3;ar;فلم;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;art, media;
 word;fr:0;fr-FR;film;;;;reg-courant;;;noun, mas;art, media;art-fr-un
 meaning;قَابَلَ;;;;;;;;;;;
-word;ar:0;ar;قَابَلَ;;;;reg-courant;freq-tres;niv-a2;verb, verb-trans, verb-derived;relation;
-word;ar:1;ar;قابل;;;;reg-courant;freq-tres;niv-a2;verb, verb-trans, verb-derived;relation;
+word;ar:0;ar;قَابَلَ;;{lang=fr-FR§avec un complément direct};;reg-courant;freq-tres;niv-a2;verb, verb-trans, verb-derived;relation;
+word;ar:1;ar;قابل;;{lang=fr-FR§avec un complément direct};;reg-courant;freq-tres;niv-a2;verb, verb-trans, verb-derived;relation;
+word;ar:2;ar;اِلْتَقَى;;{lang=fr-FR§avec une préposition};;reg-courant;freq-tres;niv-a2;verb, verb-intrans, verb-derived;relation;
+word;ar:3;ar;التقى;;{lang=fr-FR§avec une préposition};;reg-courant;freq-tres;niv-a2;verb, verb-intrans, verb-derived;relation;
 word;fr:0;fr-FR;rencontrer;;;;reg-courant;;;verb, tense-inf;relation;
 meaning;قَادِم;;;;;;;;;;;
 word;ar:0;ar;قَادِم;;;;reg-courant;freq-tres;niv-a2;adj;moment;
@@ -1923,6 +1935,8 @@ word;fr:1;fr-FR;chat;;;;reg-courant;;;noun, mas;animal;art-fr-un
 meaning;كَأْس (لِلشُّرْب);;;;;;;;;;;
 word;ar:0;ar;كَأْس;لِلشُّرْب;;;reg-courant;freq-freq;niv-a1;noun, fem;objet, boisson;
 word;ar:1;ar;كأس;لِلشُّرْب;;;reg-courant;freq-freq;niv-a1;noun, fem;objet, boisson;
+word;ar:2;ar;كُوب;لِلشُّرْب;;;reg-courant;freq-tres;niv-a1;noun, mas;objet, boisson;
+word;ar:3;ar;كوب;لِلشُّرْب;;;reg-courant;freq-tres;niv-a1;noun, mas;objet, boisson;
 word;fr:0;fr-FR;verre;à boire;;;reg-courant;;;noun, mas;objet, boisson;art-fr-un
 meaning;كَاتِب;;;;;;;;;;;
 word;ar:0;ar;كَاتِب;;;;reg-courant;freq-freq;niv-a2;noun, mas;metier;
@@ -2137,6 +2151,8 @@ word;fr:1;fr-FR;quoi;;;;reg-courant;;;pron;communication;
 meaning;مَبْرُوك;;;;;;;;;;;
 word;ar:0;ar;مَبْرُوك;;;;reg-courant;freq-tres;niv-a1;interj;fete;
 word;ar:1;ar;مبروك;;;;reg-courant;freq-tres;niv-a1;interj;fete;
+word;ar:2;ar;مُبَارَك;;;;reg-courant;freq-freq;niv-a1;interj;fete;
+word;ar:3;ar;مبارك;;;;reg-courant;freq-freq;niv-a1;interj;fete;
 word;fr:0;fr-FR;félicitations;;;;reg-courant;;;interj;fete;
 meaning;مَتَاحِف;;;;;;;;;;;
 word;ar:0;ar;مَتَاحِف;;{lang=fr-FR§pluriel};;reg-courant;;niv-a1;noun, mas, plur, plur-broken;art, batiment;

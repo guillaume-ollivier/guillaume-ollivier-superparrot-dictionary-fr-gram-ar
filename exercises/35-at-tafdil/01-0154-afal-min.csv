@@ -31,3 +31,21 @@
 ;;answer;;;;{?1§{هي أكبر مني|هي اكبر مني|هي أكبر مني سنا|هي اكبر مني سنا|هي أكبر سنا مني|هي اكبر سنا مني}}{type=affix§.}
 ;3;question;;;;{?1§L'arabe est plus difficile que le français}{type=affix§.}
 ;;answer;;;;{?1§{العربية أصعب من الفرنسية|العربية اصعب من الفرنسية|اللغة العربية أصعب من اللغة الفرنسية|اللغة العربية اصعب من اللغة الفرنسية|اللغة العربية أصعب من الفرنسية|اللغة العربية اصعب من الفرنسية}}{type=affix§.}
+;4;question;;;;{?1§L'avion est plus rapide que le train}{type=affix§.}
+;;answer;;;;{?1§{الطائرة أسرع من القطار|الطائرة اسرع من القطار}}{type=affix§.}
+;5;question;;;;{?1§La nuit est plus longue que le jour}{type=affix§.}
+;;answer;;;;{?1§{الليل أطول من النهار|الليل اطول من النهار}}{type=affix§.}
+;6;question;;;;{?1§Ma maison est plus petite que la tienne}{type=affix§.}
+;;answer;;;;{?1§{بيتي أصغر من بيتك|بيتي اصغر من بيتك|منزلي أصغر من منزلك|منزلي اصغر من منزلك}}{type=affix§.}
+;7;question;;;;{?1§Elle est plus jeune que lui}{type=affix§.}
+;;answer;;;;{?1§{هي أصغر منه|هي اصغر منه|هي أصغر منه سنا|هي اصغر منه سنا|هي أصغر سنا منه|هي اصغر سنا منه}}{type=affix§.}
+;8;question;;;;{?1§Mes frères sont plus grands que moi}{type=affix§.}{type=clue§par la taille}
+;;answer;;;;{?1§{إخوتي أطول مني|اخوتي اطول مني|إخواني أطول مني|اخواني اطول مني}}{type=affix§.}
+;9;question;;;;{?1§Elle est plus intelligente que son frère}{type=affix§.}
+;;answer;;;;{?1§{هي أذكى من أخيها|هي اذكى من اخيها|هي أكثر ذكاء من أخيها|هي اكثر ذكاء من اخيها|هي أكثر من أخيها ذكاء|هي اكثر من اخيها ذكاء}}{type=affix§.}
+;10;question;;;;{?1§Le thé est moins cher que le café}{type=affix§.}
+;;answer;;;;{?1§{الشاي أرخص من القهوة|الشاي ارخص من القهوة|الشاي أقل ثمنا من القهوة|الشاي اقل ثمنا من القهوة|الشاي أقل سعرا من القهوة|الشاي اقل سعرا من القهوة|الشاي أقل من القهوة ثمنا|الشاي اقل من القهوة ثمنا|الشاي أقل من القهوة سعرا|الشاي اقل من القهوة سعرا}}{type=affix§.}
+;11;question;;;;{?1§Ma voiture est plus récente que la tienne}{type=affix§.}
+;;answer;;;;{?1§{سيارتي أحدث من سيارتك|سيارتي احدث من سيارتك|سيارتي أجد من سيارتك|سيارتي اجد من سيارتك}}{type=affix§.}
+;12;question;;;;{?1§La santé vaut mieux que l'argent}{type=affix§.}
+;;answer;;;;{?1§{الصحة خير من المال|الصحة أفضل من المال|الصحة افضل من المال|الصحة أحسن من المال|الصحة احسن من المال}}{type=affix§.}

@@ -12,3 +12,21 @@
 ;;answer;;;;{?1§{ضحك ضحكا شديدا|هو ضحك ضحكا شديدا}}{type=affix§.}
 ;3;question;;;;{?1§Il a refusé catégoriquement}{type=affix§.}
 ;;answer;;;;{?1§{رفض رفضا قاطعا|رفض رفضا|هو رفض رفضا قاطعا|هو رفض رفضا}}{type=affix§.}
+;4;question;;;;{?1§Il a dormi profondément}{type=affix§.}
+;;answer;;;;{?1§{نام نوما عميقا|هو نام نوما عميقا}}{type=affix§.}
+;5;question;;;;{?1§J'ai attendu longtemps}{type=affix§.}
+;;answer;;;;{?1§{انتظرت انتظارا طويلا|أنا انتظرت انتظارا طويلا|انا انتظرت انتظارا طويلا}}{type=affix§.}
+;6;question;;;;{?1§Elle a beaucoup pleuré}{type=affix§.}
+;;answer;;;;{?1§{بكت بكاء شديدا|بكت بكاء كثيرا|بكت بكاء طويلا|هي بكت بكاء شديدا|هي بكت بكاء كثيرا|هي بكت بكاء طويلا}}{type=affix§.}
+;7;question;;;;{?1§Il a couru vite}{type=affix§.}
+;;answer;;;;{?1§{جرى جريا سريعا|ركض ركضا سريعا|هو جرى جريا سريعا|هو ركض ركضا سريعا}}{type=affix§.}
+;8;question;;;;{?1§Je l'ai beaucoup remercié}{type=affix§.}{type=clue§un homme}
+;;answer;;;;{?1§{شكرته شكرا جزيلا|شكرته شكرا كثيرا|أنا شكرته شكرا جزيلا|انا شكرته شكرا جزيلا|أنا شكرته شكرا كثيرا|انا شكرته شكرا كثيرا}}{type=affix§.}
+;9;question;;;;{?1§Elle s'est mise très en colère}{type=affix§.}
+;;answer;;;;{?1§{غضبت غضبا شديدا|غضبت غضبا كبيرا|هي غضبت غضبا شديدا|هي غضبت غضبا كبيرا}}{type=affix§.}
+;10;question;;;;{?1§Nous lui avons rendu visite deux fois}{type=affix§.}{type=clue§à un homme, avec le nom verbal}
+;;answer;;;;{?1§{زرناه زيارتين|نحن زرناه زيارتين}}{type=affix§.}
+;11;question;;;;{?1§Ils ont beaucoup progressé}{type=affix§.}{type=clue§des hommes}
+;;answer;;;;{?1§{تقدموا تقدما كبيرا|تقدموا تقدما عظيما|هم تقدموا تقدما كبيرا|هم تقدموا تقدما عظيما}}{type=affix§.}
+;12;question;;;;{?1§La ville a complètement changé}{type=affix§.}
+;;answer;;;;{?1§{تغيرت المدينة تغيرا كاملا|تغيرت المدينة تغيرا تاما|تغيرت المدينة تغيرا كليا|المدينة تغيرت تغيرا كاملا|المدينة تغيرت تغيرا تاما|المدينة تغيرت تغيرا كليا}}{type=affix§.}

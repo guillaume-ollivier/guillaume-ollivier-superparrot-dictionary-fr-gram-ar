@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{البيوت كبيرة|المنازل كبيرة}}{type=affix§.}
 ;5;question;;;;{?1§Les ingénieurs sont fatigués}{type=affix§.}
 ;;answer;;;;{?1§المهندسون متعبون}{type=affix§.}
+;6;question;;;;{?1§Les universités sont grandes}{type=affix§.}
+;;answer;;;;{?1§الجامعات كبيرة}{type=affix§.}
+;7;question;;;;{?1§Les tables sont petites}{type=affix§.}
+;;answer;;;;{?1§الطاولات صغيرة}{type=affix§.}
+;8;question;;;;{?1§Les leçons sont difficiles}{type=affix§.}
+;;answer;;;;{?1§الدروس صعبة}{type=affix§.}
+;9;question;;;;{?1§Les chiens sont petits}{type=affix§.}
+;;answer;;;;{?1§الكلاب صغيرة}{type=affix§.}
+;10;question;;;;{?1§de belles voitures}
+;;answer;;;;{?1§سيارات جميلة}
+;11;question;;;;{?1§Les étudiantes sont fatiguées}{type=affix§.}
+;;answer;;;;{?1§الطالبات متعبات}{type=affix§.}
+;12;question;;;;{?1§Les deux voitures sont neuves}{type=affix§.}
+;;answer;;;;{?1§السيارتان جديدتان}{type=affix§.}

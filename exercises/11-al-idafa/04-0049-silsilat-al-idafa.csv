@@ -9,8 +9,24 @@
 ;1;question;;;;{?1§la clé de la porte de la maison}
 ;;answer;;;;{?1§{مفتاح باب البيت|مفتاح باب المنزل}}
 ;2;question;;;;{?1§le directeur de l'école de filles}
-;;answer;;;;{?1§مدير مدرسة البنات}
+;;answer;;;;{?1§{مدير مدرسة البنات|مدير مدرسة الفتيات}}
 ;3;question;;;;{?1§la porte de la chambre de la fille}
-;;answer;;;;{?1§باب غرفة البنت}
+;;answer;;;;{?1§{باب غرفة البنت|باب غرفة الفتاة}}
 ;4;question;;;;{?1§le nom de la rue de l'école}
 ;;answer;;;;{?1§اسم شارع المدرسة}
+;5;question;;;;{?1§la clé de la chambre à coucher}
+;;answer;;;;{?1§مفتاح غرفة النوم}
+;6;question;;;;{?1§la clé de la voiture du directeur}
+;;answer;;;;{?1§مفتاح سيارة المدير}
+;7;question;;;;{?1§la voiture du directeur de l'école}
+;;answer;;;;{?1§سيارة مدير المدرسة}
+;8;question;;;;{?1§les livres de la bibliothèque de l'université}
+;;answer;;;;{?1§كتب مكتبة الجامعة}
+;9;question;;;;{?1§la porte de la cuisine du restaurant}
+;;answer;;;;{?1§باب مطبخ المطعم}
+;10;question;;;;{?1§le nom du directeur de l'hôpital}
+;;answer;;;;{?1§اسم مدير المستشفى}
+;11;question;;;;{?1§la clé de la porte de la chambre de la fille}
+;;answer;;;;{?1§{مفتاح باب غرفة البنت|مفتاح باب غرفة الفتاة}}
+;12;question;;;;{?1§un directeur de l'école de filles}
+;;answer;;;;{?1§{مدير لمدرسة البنات|مدير لمدرسة الفتيات}}

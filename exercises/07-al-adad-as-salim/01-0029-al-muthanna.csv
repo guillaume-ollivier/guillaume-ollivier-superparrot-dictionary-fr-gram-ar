@@ -31,3 +31,21 @@
 ;;answer;;;;{?1§{عندي أختان|عندي اختان|لي أختان|لي اختان}}{type=affix§.}
 ;3;question;;;;{?1§J'ai deux frères}{type=affix§.}
 ;;answer;;;;{?1§{عندي أخوان|عندي اخوان|لي أخوان|لي اخوان}}{type=affix§.}
+;4;question;;;;{?1§avec deux garçons}
+;;answer;;;;{?1§مع ولدين}
+;5;question;;;;{?1§dans deux villes}
+;;answer;;;;{?1§في مدينتين}
+;6;question;;;;{?1§entre deux maisons}
+;;answer;;;;{?1§{بين بيتين|بين منزلين}}
+;7;question;;;;{?1§après deux jours}
+;;answer;;;;{?1§بعد يومين}
+;8;question;;;;{?1§J'ai deux livres}{type=affix§.}
+;;answer;;;;{?1§{عندي كتابان|لي كتابان}}{type=affix§.}
+;9;question;;;;{?1§J'ai deux voitures}{type=affix§.}
+;;answer;;;;{?1§{عندي سيارتان|لي سيارتان}}{type=affix§.}
+;10;question;;;;{?1§Les deux livres sont sur la table}{type=affix§.}
+;;answer;;;;{?1§الكتابان على الطاولة}{type=affix§.}
+;11;question;;;;{?1§Les deux filles sont à l'école}{type=affix§.}
+;;answer;;;;{?1§{البنتان في المدرسة|الفتاتان في المدرسة}}{type=affix§.}
+;12;question;;;;{?1§J'ai étudié dans deux universités}{type=affix§.}
+;;answer;;;;{?1§{درست في جامعتين|أنا درست في جامعتين|انا درست في جامعتين}}{type=affix§.}

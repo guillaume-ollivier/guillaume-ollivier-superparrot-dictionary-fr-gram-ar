@@ -7,8 +7,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§La lettre est envoyée demain}{type=affix§.}
-;;answer;;;;{?1§{ترسل الرسالة غدا|الرسالة ترسل غدا|سترسل الرسالة غدا|الرسالة سترسل غدا|سوف ترسل الرسالة غدا|الرسالة سوف ترسل غدا|غدا ترسل الرسالة|غدا سترسل الرسالة|غدا سوف ترسل الرسالة}}{type=affix§.}
+;;answer;;;;{?1§{ترسل الرسالة غدا|الرسالة ترسل غدا|سترسل الرسالة غدا|الرسالة سترسل غدا|سوف ترسل الرسالة غدا|الرسالة سوف ترسل غدا|غدا ترسل الرسالة|غدا سترسل الرسالة|غدا سوف ترسل الرسالة|ترسل غدا الرسالة|سترسل غدا الرسالة|سوف ترسل غدا الرسالة}}{type=affix§.}
 ;2;question;;;;{?1§Ce mot est utilisé souvent}{type=affix§.}
-;;answer;;;;{?1§{تستعمل هذه الكلمة كثيرا|هذه الكلمة تستعمل كثيرا}}{type=affix§.}
+;;answer;;;;{?1§{تستعمل هذه الكلمة كثيرا|هذه الكلمة تستعمل كثيرا|تستخدم هذه الكلمة كثيرا|هذه الكلمة تستخدم كثيرا}}{type=affix§.}
 ;3;question;;;;{?1§Il a été vu au marché}{type=affix§.}
 ;;answer;;;;{?1§{شوهد في السوق|هو شوهد في السوق}}{type=affix§.}
+;4;question;;;;{?1§La porte a été fermée}{type=affix§.}
+;;answer;;;;{?1§{أغلق الباب|اغلق الباب|الباب أغلق|الباب اغلق}}{type=affix§.}
+;5;question;;;;{?1§Un nouveau président a été élu}{type=affix§.}
+;;answer;;;;{?1§انتخب رئيس جديد}{type=affix§.}
+;6;question;;;;{?1§Elle a été vue à la gare}{type=affix§.}
+;;answer;;;;{?1§{شوهدت في المحطة|هي شوهدت في المحطة|شوهدت في محطة القطار|هي شوهدت في محطة القطار}}{type=affix§.}
+;7;question;;;;{?1§Les invités ont été accueillis}{type=affix§.}
+;;answer;;;;{?1§{استقبل الضيوف|الضيوف استقبلوا}}{type=affix§.}
+;8;question;;;;{?1§La voiture a été réparée}{type=affix§.}
+;;answer;;;;{?1§{أصلحت السيارة|اصلحت السيارة|السيارة أصلحت|السيارة اصلحت|صلحت السيارة|السيارة صلحت}}{type=affix§.}
+;9;question;;;;{?1§Cet homme est respecté}{type=affix§.}{type=clue§avec un verbe}
+;;answer;;;;{?1§{يحترم هذا الرجل|هذا الرجل يحترم}}{type=affix§.}
+;10;question;;;;{?1§L'arabe est enseigné à l'université}{type=affix§.}
+;;answer;;;;{?1§{تدرس العربية في الجامعة|العربية تدرس في الجامعة|تدرس اللغة العربية في الجامعة|اللغة العربية تدرس في الجامعة|تعلم العربية في الجامعة|العربية تعلم في الجامعة|تعلم اللغة العربية في الجامعة|اللغة العربية تعلم في الجامعة}}{type=affix§.}
+;11;question;;;;{?1§La lettre n'a pas été envoyée}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}
+;;answer;;;;{?1§{لم ترسل الرسالة|الرسالة لم ترسل}}{type=affix§.}
+;12;question;;;;{?1§On s'est mis d'accord sur la date}{type=affix§.}{type=clue§au passif impersonnel}
+;;answer;;;;{?1§{اتفق على الموعد|اتفق على التاريخ}}{type=affix§.}

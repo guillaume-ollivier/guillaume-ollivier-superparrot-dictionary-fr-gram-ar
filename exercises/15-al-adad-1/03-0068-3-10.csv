@@ -13,7 +13,7 @@
 ;3;question;;;;{?1§cinq garçons}
 ;;answer;;;;{?1§{خمسة أولاد|خمسة اولاد}}
 ;4;question;;;;{?1§quatre filles}
-;;answer;;;;{?1§{أربع بنات|اربع بنات}}
+;;answer;;;;{?1§{أربع بنات|اربع بنات|أربع فتيات|اربع فتيات}}
 ;5;question;;;;{?1§sept jours}
 ;;answer;;;;{?1§{سبعة أيام|سبعة ايام}}
 ;6;question;;;;{?1§dix étudiantes}

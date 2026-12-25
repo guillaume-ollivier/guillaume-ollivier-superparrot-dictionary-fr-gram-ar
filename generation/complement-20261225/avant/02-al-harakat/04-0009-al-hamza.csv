@@ -1,0 +1,23 @@
+﻿topic;item;attribute;section;index;locale;value
+0009-1;_;title;;;fr-FR;La hamza
+;;;;;ar-SA;الهمزة
+;;wording;;;fr-FR;Écrivez en arabe
+;;;;;ar-SA;اكتب بالعربية
+;;categories;;;;niv-a1
+;;answer_media;;;;touch
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§ʾab}{type=clue§père}
+;;answer;;;;{?1§{أب|اب}}
+;2;question;;;;{?1§ʾumm}{type=clue§mère}
+;;answer;;;;{?1§{أم|ام}}
+;3;question;;;;{?1§suʾāl}{type=clue§question}
+;;answer;;;;{?1§سؤال}
+;4;question;;;;{?1§raʾīs}{type=clue§président}
+;;answer;;;;{?1§رئيس}
+;5;question;;;;{?1§māʾ}{type=clue§eau}
+;;answer;;;;{?1§ماء}
+;6;question;;;;{?1§samāʾ}{type=clue§ciel}
+;;answer;;;;{?1§سماء}
+;7;question;;;;{?1§ʾāḫir}{type=clue§dernier}
+;;answer;;;;{?1§{آخر|اخر}}

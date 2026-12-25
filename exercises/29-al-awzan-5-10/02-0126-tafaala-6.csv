@@ -8,9 +8,25 @@
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Les étudiants ont coopéré}{type=affix§.}
 ;;answer;;;;{?1§{تعاون الطلاب|الطلاب تعاونوا|تعاون الطلبة|الطلبة تعاونوا}}{type=affix§.}
-;2;question;;;;{?1§Nous nous sommes rencontrés à la gare}{type=affix§.}
-;;answer;;;;{?1§{تقابلنا في المحطة|نحن تقابلنا في المحطة}}{type=affix§.}
-;3;question;;;;{?1§Nous déjeunons à une heure}{type=affix§.}
-;;answer;;;;{?1§{نتناول الغداء في الواحدة|نتناول الغداء في الساعة الواحدة|نحن نتناول الغداء في الواحدة|نحن نتناول الغداء في الساعة الواحدة}}{type=affix§.}
+;2;question;;;;{?1§Nous nous sommes rencontrés à la gare}{type=affix§.}{type=clue§{racine {lang=ar-SA§ق ب ل}}}
+;;answer;;;;{?1§{تقابلنا في المحطة|نحن تقابلنا في المحطة|تقابلنا في محطة القطار|نحن تقابلنا في محطة القطار}}{type=affix§.}
+;3;question;;;;{?1§Nous déjeunons à une heure}{type=affix§.}{type=clue§{un verbe de racine {lang=ar-SA§ن و ل}}}
+;;answer;;;;{?1§{نتناول الغداء في الواحدة|نتناول الغداء في الساعة الواحدة|نحن نتناول الغداء في الواحدة|نحن نتناول الغداء في الساعة الواحدة|نتناول الغداء الساعة الواحدة|نحن نتناول الغداء الساعة الواحدة}}{type=affix§.}
 ;4;question;;;;{?1§Ils s'écrivent}{type=affix§.}
-;;answer;;;;{?1§{يتكاتبون|هم يتكاتبون}}{type=affix§.}
+;;answer;;;;{?1§{يتكاتبون|هم يتكاتبون|يتراسلون|هم يتراسلون}}{type=affix§.}
+;5;question;;;;{?1§J'ai coopéré avec mon ami}{type=affix§.}
+;;answer;;;;{?1§{تعاونت مع صديقي|أنا تعاونت مع صديقي|انا تعاونت مع صديقي}}{type=affix§.}
+;6;question;;;;{?1§Elle a pris le déjeuner à la maison}{type=affix§.}{type=clue§{un verbe de racine {lang=ar-SA§ن و ل}}}
+;;answer;;;;{?1§{تناولت الغداء في البيت|تناولت الغداء في المنزل|هي تناولت الغداء في البيت|هي تناولت الغداء في المنزل}}{type=affix§.}
+;7;question;;;;{?1§Ils se rencontrent ici}{type=affix§.}{type=clue§{des hommes, racine {lang=ar-SA§ق ب ل}}}
+;;answer;;;;{?1§{يتقابلون هنا|هم يتقابلون هنا}}{type=affix§.}
+;8;question;;;;{?1§Coopérez}{type=affix§!}{type=clue§à des hommes}
+;;answer;;;;{?1§تعاونوا}{type=affix§!}
+;9;question;;;;{?1§Nous n'avons pas coopéré}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}
+;;answer;;;;{?1§{لم نتعاون|نحن لم نتعاون}}{type=affix§.}
+;10;question;;;;{?1§Il fait semblant d'être malade}{type=affix§.}{type=clue§{un verbe de racine {lang=ar-SA§م ر ض}}}
+;;answer;;;;{?1§{يتمارض|هو يتمارض}}{type=affix§.}
+;11;question;;;;{?1§Les filles se sont rencontrées au marché}{type=affix§.}{type=clue§{racine {lang=ar-SA§ق ب ل}}}
+;;answer;;;;{?1§{تقابلت البنات في السوق|البنات تقابلن في السوق|تقابلت الفتيات في السوق|الفتيات تقابلن في السوق}}{type=affix§.}
+;12;question;;;;{?1§Les deux femmes s'écrivent}{type=affix§.}
+;;answer;;;;{?1§{تتكاتب المرأتان|تتكاتب المراتان|المرأتان تتكاتبان|المراتان تتكاتبان|تتراسل المرأتان|تتراسل المراتان|المرأتان تتراسلان|المراتان تتراسلان}}{type=affix§.}

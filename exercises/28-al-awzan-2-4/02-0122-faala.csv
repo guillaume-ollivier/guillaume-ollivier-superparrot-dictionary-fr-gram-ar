@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§{شاهدنا الفيلم|نحن شاهدنا الفيلم|شاهدنا الفلم|نحن شاهدنا الفلم}}{type=affix§.}
 ;4;question;;;;{?1§Ils ont discuté du problème}{type=affix§.}
 ;;answer;;;;{?1§{ناقشوا المشكلة|هم ناقشوا المشكلة}}{type=affix§.}
+;5;question;;;;{?1§Nous avons voyagé}{type=affix§.}
+;;answer;;;;{?1§{سافرنا|نحن سافرنا}}{type=affix§.}
+;6;question;;;;{?1§Elle m'a aidé}{type=affix§.}
+;;answer;;;;{?1§{ساعدتني|هي ساعدتني}}{type=affix§.}
+;7;question;;;;{?1§Elle regarde la télévision}{type=affix§.}
+;;answer;;;;{?1§{تشاهد التلفاز|هي تشاهد التلفاز|تشاهد التلفزيون|هي تشاهد التلفزيون}}{type=affix§.}
+;8;question;;;;{?1§As-tu essayé}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§{هل حاولت|أحاولت|احاولت}}{type=affix§؟}
+;9;question;;;;{?1§J'ai correspondu avec mon ami}{type=affix§.}{type=clue§{racine {lang=ar-SA§ك ت ب}}}
+;;answer;;;;{?1§{كاتبت صديقي|أنا كاتبت صديقي|انا كاتبت صديقي}}{type=affix§.}
+;10;question;;;;{?1§J'ai essayé d'écrire}{type=affix§.}
+;;answer;;;;{?1§{حاولت أن أكتب|حاولت ان اكتب|حاولت الكتابة|أنا حاولت أن أكتب|انا حاولت ان اكتب|أنا حاولت الكتابة|انا حاولت الكتابة}}{type=affix§.}
+;11;question;;;;{?1§Les deux garçons ont voyagé en Égypte}{type=affix§.}
+;;answer;;;;{?1§{سافر الولدان إلى مصر|سافر الولدان الى مصر|الولدان سافرا إلى مصر|الولدان سافرا الى مصر}}{type=affix§.}
+;12;question;;;;{?1§Elles ont regardé le film}{type=affix§.}
+;;answer;;;;{?1§{شاهدن الفيلم|شاهدن الفلم|هن شاهدن الفيلم|هن شاهدن الفلم}}{type=affix§.}

@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§جامعة القاهرة}
 ;5;question;;;;{?1§une tasse de café}
 ;;answer;;;;{?1§فنجان قهوة}
+;6;question;;;;{?1§la clé de la voiture}
+;;answer;;;;{?1§مفتاح السيارة}
+;7;question;;;;{?1§une clé de voiture}
+;;answer;;;;{?1§مفتاح سيارة}
+;8;question;;;;{?1§le directeur de l'école}
+;;answer;;;;{?1§مدير المدرسة}
+;9;question;;;;{?1§un directeur d'école}
+;;answer;;;;{?1§مدير مدرسة}
+;10;question;;;;{?1§la voiture de Karim}
+;;answer;;;;{?1§سيارة كريم}
+;11;question;;;;{?1§l'université de Damas}
+;;answer;;;;{?1§جامعة دمشق}
+;12;question;;;;{?1§un verre d'eau}
+;;answer;;;;{?1§{كأس ماء|كاس ماء|كوب ماء}}

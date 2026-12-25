@@ -20,7 +20,13 @@ De 6 à 9 : *سَادِس* (sixième, sur une racine ancienne _s-d-s_), *سَا�
 > _ad-darsu l-ʾawwalu wa-l-ḥiṣṣatu ṯ-ṯāniyatu_
 > la première leçon et le deuxième cours
 
-*أَوَّل* se place aussi **devant** un nom indéfini, en annexion : *أَوَّلُ مَرَّةٍ* (la première fois), à côté de *المَرَّةُ الأُولَى*.
+L'ordinal se place aussi **devant** un nom indéfini, en annexion : *أَوَّلُ مَرَّةٍ* (la première fois), à côté de *المَرَّةُ الأُولَى*. Il reste alors au **masculin**, même si le nom est féminin :
+
+> *ثَانِي سَيَّارَةٍ*
+> _ṯānī sayyāratin_
+> la deuxième voiture
+
+On dit aussi, avec l'accord, *السَّيَّارَةُ الثَّانِيَةُ*.
 
 **2** Les jours de la semaine sont, pour la plupart, formés sur les nombres, en comptant à partir du dimanche.
 

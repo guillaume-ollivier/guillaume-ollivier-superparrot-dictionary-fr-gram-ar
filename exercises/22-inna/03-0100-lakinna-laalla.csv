@@ -6,9 +6,27 @@
 ;;categories;;;;niv-b1
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§Peut-être que le directeur est occupé}{type=affix§.}
+;1;question;;;;{?1§Peut-être que le directeur est occupé}{type=affix§.}{type=clue§une sœur de inna}
 ;;answer;;;;{?1§لعل المدير مشغول}{type=affix§.}
 ;2;question;;;;{?1§La maison est vieille mais le jardin est beau}{type=affix§.}
 ;;answer;;;;{?1§{البيت قديم لكن الحديقة جميلة|البيت قديم ولكن الحديقة جميلة|البيت قديم، لكن الحديقة جميلة|البيت قديم، ولكن الحديقة جميلة|المنزل قديم لكن الحديقة جميلة|المنزل قديم ولكن الحديقة جميلة|المنزل قديم، لكن الحديقة جميلة|المنزل قديم، ولكن الحديقة جميلة}}{type=affix§.}
-;3;question;;;;{?1§Si seulement le temps était beau}{type=affix§!}
-;;answer;;;;{?1§{ليت الجو جميل|ليت الطقس جميل}}{type=affix§!}
+;3;question;;;;{?1§Si seulement le temps était beau}{type=affix§!}{type=clue§une sœur de inna}
+;;answer;;;;{?1§{ليت الجو جميل|ليت الطقس جميل|يا ليت الجو جميل|يا ليت الطقس جميل}}{type=affix§!}
+;4;question;;;;{?1§Peut-être que le train est arrivé}{type=affix§.}{type=clue§une sœur de inna}
+;;answer;;;;{?1§{لعل القطار وصل|لعل القطار قد وصل}}{type=affix§.}
+;5;question;;;;{?1§Le restaurant est petit mais la cuisine est grande}{type=affix§.}
+;;answer;;;;{?1§{المطعم صغير لكن المطبخ كبير|المطعم صغير، لكن المطبخ كبير|المطعم صغير ولكن المطبخ كبير|المطعم صغير، ولكن المطبخ كبير}}{type=affix§.}
+;6;question;;;;{?1§L'examen est long mais les questions sont faciles}{type=affix§.}
+;;answer;;;;{?1§{الامتحان طويل لكن الأسئلة سهلة|الامتحان طويل لكن الاسئلة سهلة|الامتحان طويل، لكن الأسئلة سهلة|الامتحان طويل، لكن الاسئلة سهلة|الامتحان طويل ولكن الأسئلة سهلة|الامتحان طويل ولكن الاسئلة سهلة|الامتحان طويل، ولكن الأسئلة سهلة|الامتحان طويل، ولكن الاسئلة سهلة}}{type=affix§.}
+;7;question;;;;{?1§On dirait que l'homme est malade}{type=affix§.}{type=clue§une sœur de inna}
+;;answer;;;;{?1§{كأن الرجل مريض|كان الرجل مريض}}{type=affix§.}
+;8;question;;;;{?1§comme si la ville était un grand jardin}{type=clue§une sœur de inna}
+;;answer;;;;{?1§{كأن المدينة حديقة كبيرة|كان المدينة حديقة كبيرة|وكأن المدينة حديقة كبيرة|وكان المدينة حديقة كبيرة}}
+;9;question;;;;{?1§Si seulement la maison était proche}{type=affix§!}{type=clue§une sœur de inna}
+;;answer;;;;{?1§{ليت البيت قريب|ليت المنزل قريب|يا ليت البيت قريب|يا ليت المنزل قريب}}{type=affix§!}
+;10;question;;;;{?1§Si seulement les examens étaient faciles}{type=affix§!}{type=clue§une sœur de inna}
+;;answer;;;;{?1§{ليت الامتحانات سهلة|يا ليت الامتحانات سهلة}}{type=affix§!}
+;11;question;;;;{?1§Si seulement les étudiants comprenaient}{type=affix§!}{type=clue§une sœur de inna}
+;;answer;;;;{?1§{ليت الطلاب يفهمون|ليت الطلبة يفهمون|يا ليت الطلاب يفهمون|يا ليت الطلبة يفهمون}}{type=affix§!}
+;12;question;;;;{?1§Peut-être que les employés sont occupés}{type=affix§.}{type=clue§une sœur de inna}
+;;answer;;;;{?1§لعل الموظفين مشغولون}{type=affix§.}

@@ -9,6 +9,24 @@
 ;1;question;;;;{?1§l'arabe standard}
 ;;answer;;;;{?1§{الفصحى|العربية الفصحى|اللغة العربية الفصحى}}
 ;2;question;;;;{?1§le dialecte}
-;;answer;;;;{?1§{العامية|اللهجة}}
+;;answer;;;;{?1§{العامية|اللهجة|اللهجة العامية}}
 ;3;question;;;;{?1§Je veux boire un café}{type=affix§.}
-;;answer;;;;{?1§{أريد أن أشرب قهوة|اريد ان اشرب قهوة|أنا أريد أن أشرب قهوة|انا اريد ان اشرب قهوة}}{type=affix§.}
+;;answer;;;;{?1§{أريد أن أشرب قهوة|اريد ان اشرب قهوة|أنا أريد أن أشرب قهوة|انا اريد ان اشرب قهوة|أريد شرب قهوة|اريد شرب قهوة|أنا أريد شرب قهوة|انا اريد شرب قهوة}}{type=affix§.}
+;4;question;;;;{?1§la langue arabe}
+;;answer;;;;{?1§اللغة العربية}
+;5;question;;;;{?1§le dialecte égyptien}
+;;answer;;;;{?1§{اللهجة المصرية|العامية المصرية|اللهجة العامية المصرية}}
+;6;question;;;;{?1§les dialectes arabes}
+;;answer;;;;{?1§{اللهجات العربية|العاميات العربية}}
+;7;question;;;;{?1§Je ne sais pas}{type=affix§.}{type=clue§en arabe standard}
+;;answer;;;;{?1§{لا أعرف|لا اعرف|لا أدري|لا ادري|لا أعلم|لا اعلم|أنا لا أعرف|انا لا اعرف|أنا لا أدري|انا لا ادري|أنا لا أعلم|انا لا اعلم}}{type=affix§.}
+;8;question;;;;{?1§Que veux-tu}{type=affix§?}{type=clue§en arabe standard, à un homme}
+;;answer;;;;{?1§{ماذا تريد|ما الذي تريده|ما الذي تريد}}{type=affix§؟}
+;9;question;;;;{?1§Je veux dormir maintenant}{type=affix§.}{type=clue§en arabe standard}
+;;answer;;;;{?1§{أريد أن أنام الآن|اريد ان انام الان|أريد النوم الآن|اريد النوم الان|أنا أريد أن أنام الآن|انا اريد ان انام الان|أنا أريد النوم الآن|انا اريد النوم الان}}{type=affix§.}
+;10;question;;;;{?1§J'irai demain}{type=affix§.}{type=clue§en arabe standard}
+;;answer;;;;{?1§{سأذهب غدا|ساذهب غدا|سوف أذهب غدا|سوف اذهب غدا|أنا سأذهب غدا|انا ساذهب غدا|أنا سوف أذهب غدا|انا سوف اذهب غدا|غدا سأذهب|غدا ساذهب|غدا سوف أذهب|غدا سوف اذهب}}{type=affix§.}
+;11;question;;;;{?1§Ils écrivent}{type=affix§.}{type=clue§en arabe standard, deux hommes}
+;;answer;;;;{?1§{يكتبان|هما يكتبان}}{type=affix§.}
+;12;question;;;;{?1§Je ne comprends pas le dialecte}{type=affix§.}
+;;answer;;;;{?1§{لا أفهم العامية|لا افهم العامية|لا أفهم اللهجة|لا افهم اللهجة|لا أفهم اللهجة العامية|لا افهم اللهجة العامية|أنا لا أفهم العامية|انا لا افهم العامية|أنا لا أفهم اللهجة|انا لا افهم اللهجة|أنا لا أفهم اللهجة العامية|انا لا افهم اللهجة العامية}}{type=affix§.}

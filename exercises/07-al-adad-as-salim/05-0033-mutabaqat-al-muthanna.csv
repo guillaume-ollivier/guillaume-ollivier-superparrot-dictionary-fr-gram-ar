@@ -7,10 +7,26 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Les deux filles sont belles}{type=affix§.}
-;;answer;;;;{?1§البنتان جميلتان}{type=affix§.}
+;;answer;;;;{?1§{البنتان جميلتان|الفتاتان جميلتان}}{type=affix§.}
 ;2;question;;;;{?1§Les deux livres sont nouveaux}{type=affix§.}
 ;;answer;;;;{?1§الكتابان جديدان}{type=affix§.}
 ;3;question;;;;{?1§Les deux voitures sont vieilles}{type=affix§.}
 ;;answer;;;;{?1§السيارتان قديمتان}{type=affix§.}
 ;4;question;;;;{?1§Les deux maisons sont petites}{type=affix§.}
 ;;answer;;;;{?1§{البيتان صغيران|المنزلان صغيران}}{type=affix§.}
+;5;question;;;;{?1§deux belles chambres}
+;;answer;;;;{?1§غرفتان جميلتان}
+;6;question;;;;{?1§les deux nouveaux étudiants}
+;;answer;;;;{?1§الطالبان الجديدان}
+;7;question;;;;{?1§Les deux examens sont faciles}{type=affix§.}
+;;answer;;;;{?1§الامتحانان سهلان}{type=affix§.}
+;8;question;;;;{?1§Les deux villes sont grandes}{type=affix§.}
+;;answer;;;;{?1§المدينتان كبيرتان}{type=affix§.}
+;9;question;;;;{?1§Ils sont fatigués}{type=affix§.}{type=clue§deux hommes}
+;;answer;;;;{?1§هما متعبان}{type=affix§.}
+;10;question;;;;{?1§Elles sont fatiguées}{type=affix§.}{type=clue§deux filles}
+;;answer;;;;{?1§هما متعبتان}{type=affix§.}
+;11;question;;;;{?1§J'ai deux nouveaux livres}{type=affix§.}
+;;answer;;;;{?1§{عندي كتابان جديدان|لي كتابان جديدان}}{type=affix§.}
+;12;question;;;;{?1§dans deux grandes villes}
+;;answer;;;;{?1§في مدينتين كبيرتين}

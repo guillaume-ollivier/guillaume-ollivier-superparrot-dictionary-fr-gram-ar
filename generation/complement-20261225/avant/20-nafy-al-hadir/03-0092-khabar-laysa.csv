@@ -1,0 +1,18 @@
+﻿topic;item;attribute;section;index;locale;value
+0092-1;_;title;;;fr-FR;Phrases avec laysa
+;;;;;ar-SA;جمل بليس
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je ne suis pas médecin}{type=affix§.}
+;;answer;;;;{?1§{لست طبيبا|أنا لست طبيبا|انا لست طبيبا|لست بطبيب|أنا لست بطبيب|انا لست بطبيب}}{type=affix§.}
+;2;question;;;;{?1§La maison n'est pas grande}{type=affix§.}
+;;answer;;;;{?1§{ليس البيت كبيرا|البيت ليس كبيرا|ليس البيت بكبير|البيت ليس بكبير|ليس المنزل كبيرا|المنزل ليس كبيرا|ليس المنزل بكبير|المنزل ليس بكبير}}{type=affix§.}
+;3;question;;;;{?1§Elle n'est pas fatiguée}{type=affix§.}
+;;answer;;;;{?1§{ليست متعبة|هي ليست متعبة|ليست بمتعبة|هي ليست بمتعبة}}{type=affix§.}
+;4;question;;;;{?1§Je n'ai pas le temps}{type=affix§.}
+;;answer;;;;{?1§{ليس عندي وقت|ليس لدي وقت}}{type=affix§.}
+;5;question;;;;{?1§Ils ne sont pas étudiants}{type=affix§.}
+;;answer;;;;{?1§{ليسوا طلابا|هم ليسوا طلابا|ليسوا بطلاب|هم ليسوا بطلاب|ليسوا طلبة|هم ليسوا طلبة|ليسوا بطلبة|هم ليسوا بطلبة}}{type=affix§.}

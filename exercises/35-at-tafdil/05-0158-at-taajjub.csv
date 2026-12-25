@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§{ما أجملها|ما اجملها}}{type=affix§!}
 ;4;question;;;;{?1§Comme la mer est grande}{type=affix§!}
 ;;answer;;;;{?1§{ما أكبر البحر|ما اكبر البحر}}{type=affix§!}
+;5;question;;;;{?1§Que cette ville est belle}{type=affix§!}
+;;answer;;;;{?1§{ما أجمل هذه المدينة|ما اجمل هذه المدينة}}{type=affix§!}
+;6;question;;;;{?1§Comme cette leçon est facile}{type=affix§!}
+;;answer;;;;{?1§{ما أسهل هذا الدرس|ما اسهل هذا الدرس}}{type=affix§!}
+;7;question;;;;{?1§Comme la route est longue}{type=affix§!}
+;;answer;;;;{?1§{ما أطول الطريق|ما اطول الطريق}}{type=affix§!}
+;8;question;;;;{?1§Comme il est grand}{type=affix§!}{type=clue§par la taille}
+;;answer;;;;{?1§{ما أطوله|ما اطوله}}{type=affix§!}
+;9;question;;;;{?1§Qu'ils sont généreux}{type=affix§!}
+;;answer;;;;{?1§{ما أكرمهم|ما اكرمهم}}{type=affix§!}
+;10;question;;;;{?1§Comme tes yeux sont beaux}{type=affix§!}
+;;answer;;;;{?1§{ما أجمل عينيك|ما اجمل عينيك|ما أجمل عيونك|ما اجمل عيونك}}{type=affix§!}
+;11;question;;;;{?1§Quelle journée}{type=affix§!}
+;;answer;;;;{?1§يا له من يوم}{type=affix§!}
+;12;question;;;;{?1§Quelle nuit}{type=affix§!}
+;;answer;;;;{?1§يا لها من ليلة}{type=affix§!}

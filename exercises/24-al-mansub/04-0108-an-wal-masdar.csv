@@ -9,8 +9,24 @@
 ;1;question;;;;{?1§avant de sortir}{type=clue§nous}
 ;;answer;;;;{?1§{قبل أن نخرج|قبل ان نخرج|قبل خروجنا}}
 ;2;question;;;;{?1§après qu'il est sorti}
-;;answer;;;;{?1§{بعد أن خرج|بعد ان خرج|بعد خروجه}}
+;;answer;;;;{?1§{بعد أن خرج|بعد ان خرج|بعد خروجه|بعدما خرج}}
 ;3;question;;;;{?1§Je veux voyager}{type=affix§.}{type=clue§nom verbal}
 ;;answer;;;;{?1§{أريد السفر|اريد السفر|أنا أريد السفر|انا اريد السفر}}{type=affix§.}
 ;4;question;;;;{?1§avant son départ}
-;;answer;;;;{?1§{قبل خروجه|قبل سفره}}
+;;answer;;;;{?1§{قبل خروجه|قبل سفره|قبل أن يخرج|قبل ان يخرج|قبل أن يسافر|قبل ان يسافر|قبل ذهابه|قبل أن يذهب|قبل ان يذهب|قبل خروجها|قبل سفرها|قبل ذهابها|قبل أن تخرج|قبل ان تخرج|قبل أن تسافر|قبل ان تسافر|قبل أن تذهب|قبل ان تذهب}}
+;5;question;;;;{?1§avant qu'ils sortent}
+;;answer;;;;{?1§{قبل أن يخرجوا|قبل ان يخرجوا|قبل خروجهم}}
+;6;question;;;;{?1§après que nous sommes entrés}
+;;answer;;;;{?1§{بعد أن دخلنا|بعد ان دخلنا|بعدما دخلنا|بعد دخولنا}}
+;7;question;;;;{?1§avant son arrivée}{type=clue§à elle}
+;;answer;;;;{?1§{قبل وصولها|قبل أن تصل|قبل ان تصل}}
+;8;question;;;;{?1§avant de dormir}{type=clue§tu, une femme}
+;;answer;;;;{?1§{قبل أن تنامي|قبل ان تنامي|قبل نومك}}
+;9;question;;;;{?1§après avoir étudié}{type=clue§je}
+;;answer;;;;{?1§{بعد أن درست|بعد ان درست|بعدما درست|بعد دراستي}}
+;10;question;;;;{?1§avant que la leçon commence}
+;;answer;;;;{?1§{قبل أن يبدأ الدرس|قبل ان يبدا الدرس|قبل بداية الدرس|قبل بدء الدرس}}
+;11;question;;;;{?1§J'aime nager}{type=affix§.}{type=clue§nom verbal}
+;;answer;;;;{?1§{أحب السباحة|احب السباحة|أنا أحب السباحة|انا احب السباحة}}{type=affix§.}
+;12;question;;;;{?1§Il a refusé d'entrer}{type=affix§.}{type=clue§nom verbal}
+;;answer;;;;{?1§{رفض الدخول|هو رفض الدخول}}{type=affix§.}

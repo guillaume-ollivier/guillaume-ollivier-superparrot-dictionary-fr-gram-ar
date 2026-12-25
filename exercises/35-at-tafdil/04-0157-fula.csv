@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§{الحرب العالمية الأولى|الحرب العالمية الاولى}}
 ;4;question;;;;{?1§le Moyen-Orient}
 ;;answer;;;;{?1§{الشرق الأوسط|الشرق الاوسط}}
+;5;question;;;;{?1§ma sœur aînée}
+;;answer;;;;{?1§{أختي الكبرى|اختي الكبرى|أختي الكبيرة|اختي الكبيرة}}
+;6;question;;;;{?1§mon petit frère}
+;;answer;;;;{?1§{أخي الأصغر|اخي الاصغر|أخي الصغير|اخي الصغير}}
+;7;question;;;;{?1§la première leçon}{type=clue§adjectif après le nom}
+;;answer;;;;{?1§{الدرس الأول|الدرس الاول}}
+;8;question;;;;{?1§la première année}{type=clue§nom féminin suivi de l'adjectif}
+;;answer;;;;{?1§{السنة الأولى|السنة الاولى}}
+;9;question;;;;{?1§les études supérieures}{type=clue§littéralement « les plus hautes »}
+;;answer;;;;{?1§الدراسات العليا}
+;10;question;;;;{?1§le Moyen Âge}{type=clue§littéralement « les siècles du milieu »}
+;;answer;;;;{?1§{القرون الوسطى|العصور الوسطى}}
+;11;question;;;;{?1§l'Asie centrale}{type=clue§littéralement « l'Asie du milieu »}
+;;answer;;;;{?1§{آسيا الوسطى|اسيا الوسطى}}
+;12;question;;;;{?1§la Grande-Bretagne}{type=clue§{au superlatif de {lang=ar-SA§عظيم}}}
+;;answer;;;;{?1§بريطانيا العظمى}

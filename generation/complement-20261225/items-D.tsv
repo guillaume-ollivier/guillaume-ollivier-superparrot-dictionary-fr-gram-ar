@@ -1,0 +1,180 @@
+0110-1	{?1§N'ouvre pas la fenêtre}{type=affix§!}{type=clue§à une femme}	لا تفتحي النافذة
+0110-1	{?1§Ne jouez pas ici}{type=affix§!}{type=clue§à des hommes}	لا تلعبوا هنا
+0110-1	{?1§N'écrivez pas}{type=affix§!}{type=clue§à deux personnes}	لا تكتبا
+0110-1	{?1§Ne riez pas}{type=affix§!}{type=clue§à des femmes}	لا تضحكن
+0110-1	{?1§N'aie pas peur}{type=affix§!}{type=clue§à un homme}	لا تخف
+0110-1	{?1§N'aie pas peur}{type=affix§!}{type=clue§à une femme}	لا تخافي
+0110-1	{?1§N'oubliez pas le livre}{type=affix§!}{type=clue§à des hommes}	لا تنسوا الكتاب
+0111-1	{?1§Qu'il écrive}{type=affix§.}	ليكتب
+0111-1	{?1§Qu'elle entre}{type=affix§.}	لتدخل
+0111-1	{?1§Qu'elles sortent}{type=affix§.}	ليخرجن
+0111-1	{?1§Qu'il étudie donc}{type=affix§.}	فليدرس
+0111-1	{?1§Et qu'il sorte}{type=affix§.}	وليخرج
+0111-1	{?1§Écrivons la leçon}{type=affix§.}	لنكتب الدرس || هيا نكتب الدرس || دعنا نكتب الدرس || دعونا نكتب الدرس || هيا بنا نكتب الدرس
+0111-1	{?1§Que les étudiants entrent}{type=affix§.}	ليدخل الطلاب || ليدخل الطلبة
+0111-1	{?1§Qu'ils sortent}{type=affix§.}{type=clue§deux hommes}	ليخرجا
+0112-1	{?1§Étudie, tu réussiras}{type=affix§.}{type=clue§à une femme}	ادرسي، تنجحي
+0112-1	{?1§Cherche, tu trouveras}{type=affix§.}{type=clue§à un homme}	ابحث، تجد
+0112-1	{?1§Écoute, tu comprendras}{type=affix§.}{type=clue§à un homme}	اسمع، تفهم || استمع، تفهم
+0112-1	{?1§Étudiez, vous réussirez}{type=affix§.}{type=clue§à des hommes}	ادرسوا، تنجحوا
+0112-1	{?1§Demande, tu sauras}{type=affix§.}{type=clue§à une femme}	اسألي، تعرفي || اسألي، تعلمي
+0112-1	{?1§Viens, nous irons ensemble}{type=affix§.}{type=clue§à un homme}	تعال، نذهب معا
+0112-1	{?1§Si nous étudions, nous réussirons}{type=affix§.}{type=clue§{avec {lang=ar-SA§إن}}}	إن ندرس، ننجح
+0112-1	{?1§Ne sois pas paresseux, tu réussiras}{type=affix§.}{type=clue§à un homme}	لا تكسل، تنجح || لا تكن كسولا، تنجح || لا تكن كسلان، تنجح
+0112-1	{?1§Sortez, vous verrez la lune}{type=affix§.}{type=clue§à des hommes}	اخرجوا، تروا القمر
+0116-1	{?1§Interdit d'entrer}{type=affix§.}	ممنوع الدخول || الدخول ممنوع || يمنع الدخول
+0116-1	{?1§Écris ton nom, s'il te plaît}{type=affix§.}{type=clue§à une femme}	اكتبي اسمك، من فضلك || اكتبي اسمك، لو سمحت || من فضلك، اكتبي اسمك || لو سمحت، اكتبي اسمك
+0116-1	{?1§Sortez, s'il vous plaît}{type=affix§.}{type=clue§à des hommes}	اخرجوا، من فضلكم || اخرجوا، لو سمحتم || من فضلكم، اخرجوا || لو سمحتم، اخرجوا
+0116-1	{?1§Pourrais-tu fermer la porte}{type=affix§?}{type=clue§à une femme}	هل يمكن أن تغلقي الباب || هل يمكنك أن تغلقي الباب || هل تستطيعين أن تغلقي الباب || هل يمكنك إغلاق الباب || هل تستطيعين إغلاق الباب
+0116-1	{?1§Pourrais-tu m'aider}{type=affix§?}{type=clue§à un homme}	هل يمكن أن تساعدني || هل يمكنك أن تساعدني || هل تستطيع أن تساعدني || هل يمكنك مساعدتي || هل تستطيع مساعدتي
+0116-1	{?1§Pourriez-vous attendre}{type=affix§?}{type=clue§à des hommes}	هل يمكن أن تنتظروا || هل يمكنكم أن تنتظروا || هل تستطيعون أن تنتظروا || هل يمكنكم الانتظار || هل تستطيعون الانتظار
+0116-1	{?1§Attendez ici, je vous prie}{type=affix§.}{type=clue§{à des hommes, avec {lang=ar-SA§أرجو}}}	أرجو أن تنتظروا هنا || أرجو منكم أن تنتظروا هنا || أرجو الانتظار هنا
+0116-1	{?1§Merci de ne pas fumer}{type=affix§.}{type=clue§{à un homme, avec {lang=ar-SA§أرجو}}}	أرجو ألا تدخن || أرجو أن لا تدخن || أرجو منك ألا تدخن || أرجو عدم التدخين
+0120-1	{?1§راديو}{type=clue§lang=fr-FR§radio}	مذياع
+0120-1	{?1§بنك}{type=clue§lang=fr-FR§banque}	مصرف
+0120-1	{?1§دكتور}{type=clue§lang=fr-FR§médecin}	طبيب
+0120-1	{?1§باص}{type=clue§lang=fr-FR§bus}	حافلة
+0120-1	{?1§أسانسير}{type=clue§lang=fr-FR§ascenseur}	مصعد
+0120-1	{?1§بلكون}{type=clue§lang=fr-FR§balcon}	شرفة
+0120-1	{?1§ماتش}{type=clue§lang=fr-FR§match}	مباراة
+0120-1	{?1§فيزا}{type=clue§lang=fr-FR§visa}	تأشيرة
+0120-1	{?1§سندويتش}{type=clue§lang=fr-FR§sandwich}	شطيرة
+0120-1	{?1§ميكروسكوب}{type=clue§lang=fr-FR§microscope}	مجهر
+0120-2	{?1§une traduction}	ترجمة
+0120-2	{?1§un traducteur}	مترجم
+0120-2	{?1§des séismes}	زلازل
+0120-2	{?1§Elle traduit la lettre}{type=affix§.}	تترجم الرسالة || هي تترجم الرسالة
+0120-2	{?1§Nous avons traduit le texte}{type=affix§.}	ترجمنا النص || نحن ترجمنا النص
+0120-2	{?1§Ils traduisent le texte en français}{type=affix§.}	يترجمون النص إلى الفرنسية || يترجمون النص إلى اللغة الفرنسية || هم يترجمون النص إلى الفرنسية || هم يترجمون النص إلى اللغة الفرنسية
+0120-2	{?1§Ils dominent le marché}{type=affix§.}{type=clue§des hommes}	يسيطرون على السوق || هم يسيطرون على السوق || يهيمنون على السوق || هم يهيمنون على السوق
+0120-2	{?1§La guerre a secoué le pays}{type=affix§.}{type=clue§avec un verbe de quatre consonnes}	زلزلت الحرب البلد || الحرب زلزلت البلد || زلزلت الحرب البلاد || الحرب زلزلت البلاد
+0120-2	{?1§Il a éparpillé les livres}{type=affix§.}{type=clue§{racine {lang=ar-SA§ب ع ث ر}}}	بعثر الكتب || هو بعثر الكتب
+0121-1	{?1§Nous avons réfléchi}{type=affix§.}	فكرنا || نحن فكرنا
+0121-1	{?1§Elle a enseigné le français}{type=affix§.}	درست الفرنسية || درست اللغة الفرنسية || علمت الفرنسية || علمت اللغة الفرنسية || هي درست الفرنسية || هي درست اللغة الفرنسية || هي علمت الفرنسية || هي علمت اللغة الفرنسية
+0121-1	{?1§J'ai salué le directeur}{type=affix§.}	سلمت على المدير || أنا سلمت على المدير || حييت المدير || أنا حييت المدير
+0121-1	{?1§As-tu réfléchi}{type=affix§?}{type=clue§à une femme}	هل فكرت || أفكرت
+0121-1	{?1§Ils ont prié à la mosquée}{type=affix§.}	صلوا في المسجد || هم صلوا في المسجد
+0121-1	{?1§Ma mère m'a appris à écrire}{type=affix§.}	علمتني أمي الكتابة || أمي علمتني الكتابة || علمتني أمي أن أكتب || أمي علمتني أن أكتب
+0121-1	{?1§Le garçon a brisé les verres}{type=affix§.}	كسر الولد الكؤوس || الولد كسر الكؤوس
+0121-1	{?1§J'ai changé mon nom}{type=affix§.}{type=clue§{racine {lang=ar-SA§غ ي ر}}}	غيرت اسمي || أنا غيرت اسمي
+0122-1	{?1§Nous avons voyagé}{type=affix§.}	سافرنا || نحن سافرنا
+0122-1	{?1§Elle m'a aidé}{type=affix§.}	ساعدتني || هي ساعدتني
+0122-1	{?1§Elle regarde la télévision}{type=affix§.}	تشاهد التلفاز || هي تشاهد التلفاز || تشاهد التلفزيون || هي تشاهد التلفزيون
+0122-1	{?1§As-tu essayé}{type=affix§?}{type=clue§à un homme}	هل حاولت || أحاولت
+0122-1	{?1§J'ai correspondu avec mon ami}{type=affix§.}{type=clue§{racine {lang=ar-SA§ك ت ب}}}	كاتبت صديقي || أنا كاتبت صديقي
+0122-1	{?1§J'ai essayé d'écrire}{type=affix§.}	حاولت أن أكتب || حاولت الكتابة || أنا حاولت أن أكتب || أنا حاولت الكتابة
+0122-1	{?1§Les deux garçons ont voyagé en Égypte}{type=affix§.}	سافر الولدان إلى مصر || الولدان سافرا إلى مصر
+0122-1	{?1§Elles ont regardé le film}{type=affix§.}	شاهدن الفيلم || شاهدن الفلم || هن شاهدن الفيلم || هن شاهدن الفلم
+0123-1	{?1§Elle a envoyé un cadeau}{type=affix§.}	أرسلت هدية || هي أرسلت هدية
+0123-1	{?1§Ils ont fermé la fenêtre}{type=affix§.}	أغلقوا النافذة || هم أغلقوا النافذة
+0123-1	{?1§Il est devenu directeur}{type=affix§.}	أصبح مديرا || صار مديرا || هو أصبح مديرا || هو صار مديرا
+0123-1	{?1§J'ai aimé la ville}{type=affix§.}	أحببت المدينة || أنا أحببت المدينة || أعجبتني المدينة
+0123-1	{?1§J'ai fait sortir le chien}{type=affix§.}	أخرجت الكلب || أنا أخرجت الكلب
+0123-1	{?1§L'instituteur a fait asseoir l'enfant}{type=affix§.}	أجلس المعلم الطفل || المعلم أجلس الطفل
+0123-1	{?1§Il m'a informé}{type=affix§.}{type=clue§{racine {lang=ar-SA§ع ل م}}}	أعلمني || هو أعلمني
+0123-1	{?1§Ils ont terminé la leçon}{type=affix§.}	أنهوا الدرس || أكملوا الدرس || هم أنهوا الدرس || هم أكملوا الدرس
+0124-2	{?1§J'aide ma mère}{type=affix§.}	أساعد أمي || أنا أساعد أمي
+0124-2	{?1§Elle regarde le film}{type=affix§.}	تشاهد الفيلم || تشاهد الفلم || هي تشاهد الفيلم || هي تشاهد الفلم
+0124-2	{?1§J'aime ma ville}{type=affix§.}	أحب مدينتي || أنا أحب مدينتي
+0124-2	{?1§Que regardes-tu}{type=affix§?}{type=clue§à une femme}	ماذا تشاهدين
+0124-2	{?1§Ils envoient des lettres}{type=affix§.}	يرسلون رسائل || هم يرسلون رسائل
+0124-2	{?1§Ma sœur voyage beaucoup}{type=affix§.}	تسافر أختي كثيرا || أختي تسافر كثيرا
+0124-2	{?1§L'instituteur ne ferme pas la porte}{type=affix§.}	لا يغلق المعلم الباب || المعلم لا يغلق الباب
+0124-2	{?1§Elles enseignent à l'école}{type=affix§.}	يدرسن في المدرسة || هن يدرسن في المدرسة || يعلمن في المدرسة || هن يعلمن في المدرسة
+0124-2	{?1§Les deux garçons nous aident}{type=affix§.}	يساعدنا الولدان || الولدان يساعداننا
+0125-1	{?1§J'ai appris le français}{type=affix§.}	تعلمت الفرنسية || تعلمت اللغة الفرنسية || أنا تعلمت الفرنسية || أنا تعلمت اللغة الفرنسية
+0125-1	{?1§Elle parle avec le directeur}{type=affix§.}	تتكلم مع المدير || هي تتكلم مع المدير || تتحدث مع المدير || هي تتحدث مع المدير
+0125-1	{?1§Elles apprennent l'arabe}{type=affix§.}	يتعلمن العربية || يتعلمن اللغة العربية || هن يتعلمن العربية || هن يتعلمن اللغة العربية
+0125-1	{?1§Pourquoi es-tu en retard}{type=affix§?}{type=clue§à une femme}	لماذا تأخرت || لماذا أنت متأخرة
+0125-1	{?1§Nous n'avons pas parlé}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}	لم نتكلم || نحن لم نتكلم || لم نتحدث || نحن لم نتحدث
+0125-1	{?1§Ne sois pas en retard}{type=affix§!}{type=clue§à un homme}	لا تتأخر || لا تكن متأخرا
+0125-1	{?1§Le temps a changé}{type=affix§.}{type=clue§{la météo, racine {lang=ar-SA§غ ي ر}}}	تغير الجو || الجو تغير || تغير الطقس || الطقس تغير
+0126-1	{?1§J'ai coopéré avec mon ami}{type=affix§.}	تعاونت مع صديقي || أنا تعاونت مع صديقي
+0126-1	{?1§Elle a pris le déjeuner à la maison}{type=affix§.}	تناولت الغداء في البيت || تناولت الغداء في المنزل || هي تناولت الغداء في البيت || هي تناولت الغداء في المنزل
+0126-1	{?1§Ils se rencontrent ici}{type=affix§.}{type=clue§des hommes}	يتقابلون هنا || هم يتقابلون هنا
+0126-1	{?1§Coopérez}{type=affix§!}{type=clue§à des hommes}	تعاونوا
+0126-1	{?1§Nous n'avons pas coopéré}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}	لم نتعاون || نحن لم نتعاون
+0126-1	{?1§Il fait semblant d'être malade}{type=affix§.}{type=clue§{racine {lang=ar-SA§م ر ض}}}	يتمارض || هو يتمارض
+0126-1	{?1§Les filles se sont rencontrées au marché}{type=affix§.}	تقابلت البنات في السوق || البنات تقابلن في السوق
+0126-1	{?1§Les deux femmes s'écrivent}{type=affix§.}	تتكاتب المرأتان || المرأتان تتكاتبان
+0127-1	{?1§La fenêtre s'est ouverte}{type=affix§.}	انفتحت النافذة || النافذة انفتحت
+0127-1	{?1§La chaise s'est cassée}{type=affix§.}	انكسر الكرسي || الكرسي انكسر
+0127-1	{?1§L'eau a été coupée}{type=affix§.}	انقطع الماء || الماء انقطع || انقطعت المياه || المياه انقطعت
+0127-1	{?1§Les verres se sont cassés}{type=affix§.}	انكسرت الكؤوس || الكؤوس انكسرت
+0127-1	{?1§La porte s'ouvre}{type=affix§.}	ينفتح الباب || الباب ينفتح
+0127-1	{?1§Le verre ne s'est pas cassé}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}	لم تنكسر الكأس || الكأس لم تنكسر
+0127-1	{?1§La voiture s'est renversée}{type=affix§.}{type=clue§{racine {lang=ar-SA§ق ل ب}}}	انقلبت السيارة || السيارة انقلبت
+0127-1	{?1§Le train s'est mis en route}{type=affix§.}{type=clue§{racine {lang=ar-SA§ط ل ق}}}	انطلق القطار || القطار انطلق
+0127-1	{?1§Le feu s'est éteint}{type=affix§.}{type=clue§{racine {lang=ar-SA§ط ف أ}}}	انطفأت النار || النار انطفأت
+0128-1	{?1§J'ai attendu le train}{type=affix§.}	انتظرت القطار || أنا انتظرت القطار
+0128-1	{?1§Elle a acheté une voiture}{type=affix§.}	اشترت سيارة || هي اشترت سيارة
+0128-1	{?1§Attends-moi}{type=affix§!}{type=clue§à un homme}	انتظرني
+0128-1	{?1§Nous nous réunissons à dix heures}{type=affix§.}	نجتمع في العاشرة || نجتمع في الساعة العاشرة || نحن نجتمع في العاشرة || نحن نجتمع في الساعة العاشرة
+0128-1	{?1§J'ai appelé ma mère}{type=affix§.}{type=clue§au téléphone}	اتصلت بأمي || أنا اتصلت بأمي
+0128-1	{?1§Ils respectent l'instituteur}{type=affix§.}	يحترمون المعلم || هم يحترمون المعلم
+0128-1	{?1§Les hommes se sont mis d'accord}{type=affix§.}	اتفق الرجال || الرجال اتفقوا
+0128-1	{?1§Elles attendent l'avion}{type=affix§.}	ينتظرن الطائرة || هن ينتظرن الطائرة
+0129-1	{?1§Je me suis réveillé}{type=affix§.}	استيقظت || أنا استيقظت
+0129-1	{?1§Elle a utilisé la voiture}{type=affix§.}	استعملت السيارة || استخدمت السيارة || هي استعملت السيارة || هي استخدمت السيارة
+0129-1	{?1§J'ai accueilli mon ami à l'aéroport}{type=affix§.}	استقبلت صديقي في المطار || أنا استقبلت صديقي في المطار
+0129-1	{?1§Il a demandé pardon à Dieu}{type=affix§.}	استغفر الله || هو استغفر الله
+0129-1	{?1§l'accueil des invités}	استقبال الضيوف
+0129-1	{?1§Elle se réveille à six heures}{type=affix§.}	تستيقظ في السادسة || تستيقظ في الساعة السادسة || هي تستيقظ في السادسة || هي تستيقظ في الساعة السادسة
+0129-1	{?1§Ils utilisent le dictionnaire}{type=affix§.}	يستعملون القاموس || يستخدمون القاموس || هم يستعملون القاموس || هم يستخدمون القاموس || يستعملون المعجم || يستخدمون المعجم || هم يستعملون المعجم || هم يستخدمون المعجم
+0129-1	{?1§Utilise ce stylo}{type=affix§!}{type=clue§à une femme}	استعملي هذا القلم || استخدمي هذا القلم
+0129-1	{?1§Le ministre a accueilli les étudiants}{type=affix§.}	استقبل الوزير الطلاب || الوزير استقبل الطلاب || استقبل الوزير الطلبة || الوزير استقبل الطلبة
+0131-1	{?1§وصف}{type=clue§lang=fr-FR§décrire}	يصف
+0131-1	{?1§وعد}{type=clue§lang=fr-FR§promettre}	يعد
+0131-1	{?1§وزن}{type=clue§lang=fr-FR§peser}	يزن
+0131-1	{?1§وجب}{type=clue§lang=fr-FR§falloir, être obligatoire}	يجب
+0131-1	{?1§وقع}{type=clue§lang=fr-FR§tomber}	يقع
+0131-1	{?1§ورث}{type=clue§lang=fr-FR§hériter}	يرث
+0131-1	{?1§وثق}{type=clue§lang=fr-FR§avoir confiance}	يثق
+0131-2	{?1§Nous sommes arrivés}{type=affix§.}	وصلنا || نحن وصلنا
+0131-2	{?1§Elle pose la tasse sur la table}{type=affix§.}	تضع الفنجان على الطاولة || هي تضع الفنجان على الطاولة
+0131-2	{?1§Le train s'arrête ici}{type=affix§.}	يقف القطار هنا || القطار يقف هنا || يتوقف القطار هنا || القطار يتوقف هنا
+0131-2	{?1§Quand arrivez-vous}{type=affix§?}{type=clue§à des hommes}	متى تصلون
+0131-2	{?1§Nous ne trouvons pas la route}{type=affix§.}	لا نجد الطريق || نحن لا نجد الطريق
+0131-2	{?1§Arrêtez-vous}{type=affix§!}{type=clue§à des hommes}	قفوا || توقفوا
+0131-2	{?1§Je n'ai pas trouvé mon stylo}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}	لم أجد قلمي || أنا لم أجد قلمي
+0131-2	{?1§Ne pose pas le sac ici}{type=affix§!}{type=clue§à une femme}	لا تضعي الحقيبة هنا
+0131-2	{?1§Elles posent les livres sur la table}{type=affix§.}	يضعن الكتب على الطاولة || هن يضعن الكتب على الطاولة
+0139-1	{?1§Il voit le problème}{type=affix§.}	يرى المشكلة || هو يرى المشكلة
+0139-1	{?1§Le directeur est venu}{type=affix§.}	جاء المدير || المدير جاء || أتى المدير || المدير أتى || حضر المدير || المدير حضر
+0139-1	{?1§Nous sommes venus}{type=affix§.}	جئنا || أتينا || نحن جئنا || نحن أتينا
+0139-1	{?1§Elle a vu la lune}{type=affix§.}	رأت القمر || هي رأت القمر
+0139-1	{?1§Vois-tu la voiture}{type=affix§?}{type=clue§à une femme}	هل ترين السيارة || أترين السيارة
+0139-1	{?1§Ils ont vu Ahmed}{type=affix§.}	رأوا أحمد || هم رأوا أحمد
+0139-1	{?1§Je ne l'ai pas vue}{type=affix§.}{type=clue§{avec {lang=ar-SA§لم}}}	لم أرها || أنا لم أرها
+0142-2	{?1§Elle va à l'école}{type=affix§.}	هي ذاهبة إلى المدرسة
+0142-2	{?1§La fille est en retard}{type=affix§.}	البنت متأخرة
+0142-2	{?1§L'homme est debout}{type=affix§.}{type=clue§{verbe {lang=ar-SA§وقف}}}	الرجل واقف
+0142-2	{?1§J'habite à Paris}{type=affix§.}{type=clue§un homme parle}	أنا ساكن في باريس || أنا مقيم في باريس
+0142-2	{?1§Tu as compris}{type=affix§?}{type=clue§à une femme}	هل أنت فاهمة || أنت فاهمة || أأنت فاهمة
+0142-2	{?1§Ils sont assis dans le jardin}{type=affix§.}{type=clue§des hommes}	هم جالسون في الحديقة
+0142-2	{?1§Nous allons à l'université}{type=affix§.}{type=clue§des hommes parlent}	نحن ذاهبون إلى الجامعة
+0142-2	{?1§Je voyage demain}{type=affix§.}{type=clue§un homme parle}	أنا مسافر غدا || غدا أنا مسافر
+0142-2	{?1§Les deux filles vont au marché}{type=affix§.}	البنتان ذاهبتان إلى السوق
+0143-1	{?1§فهم}	مفهوم
+0143-1	{?1§منع}{type=clue§lang=fr-FR§interdire}	ممنوع
+0143-1	{?1§شرب}	مشروب
+0143-1	{?1§قرأ}	مقروء
+0143-1	{?1§أرسل}	مرسل
+0143-1	{?1§أغلق}	مغلق
+0143-1	{?1§استعمل}	مستعمل
+0143-2	{?1§La bibliothèque est ouverte}{type=affix§.}	المكتبة مفتوحة
+0143-2	{?1§La chaise est cassée}{type=affix§.}	الكرسي مكسور
+0143-2	{?1§Je suis occupé}{type=affix§.}{type=clue§un homme parle}	أنا مشغول
+0143-2	{?1§un écrivain connu}	كاتب معروف || كاتب مشهور
+0143-2	{?1§Le restaurant est fermé}{type=affix§.}	المطعم مغلق || المطعم مقفل
+0143-2	{?1§des livres d'occasion}	كتب مستعملة
+0143-2	{?1§Les portes sont ouvertes}{type=affix§.}	الأبواب مفتوحة
+0143-2	{?1§La lettre est écrite en arabe}{type=affix§.}	الرسالة مكتوبة بالعربية || الرسالة مكتوبة باللغة العربية
+0143-2	{?1§Les ingénieurs sont occupés}{type=affix§.}	المهندسون مشغولون
+0144-1	{?1§كتب ← مفعلة}	مكتبة
+0144-1	{?1§درس ← مفعلة}	مدرسة
+0144-1	{?1§صنع ← مفعل}	مصنع
+0144-1	{?1§سجد ← مفعِل}	مسجد
+0144-1	{?1§وعد ← مفعِل}	موعد
+0144-1	{?1§نشر ← مفعال}	منشار
+0144-1	{?1§مسح ← مفعلة}	ممسحة

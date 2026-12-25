@@ -1,0 +1,188 @@
+# Lot B — complément des séries courtes (2026-12-25)
+# 0053-1
+0053-1	{?1§طاولة + ي}	طاولتي
+0053-1	{?1§حقيبة + ها}	حقيبتها
+0053-1	{?1§هدية + ك}	هديتك
+0053-1	{?1§مدينة + كم}	مدينتكم
+0053-1	{?1§قطة + هن}	قطتهن
+0053-1	{?1§رسالة + كن}	رسالتكن
+0053-1	{?1§مشكلة + هما}	مشكلتهما
+# 0055-1
+0055-1	{?1§Il te connaît}{type=affix§.}	يعرفك || هو يعرفك
+0055-1	{?1§Il m'aime}{type=affix§.}	يحبني || هو يحبني
+0055-1	{?1§Je la connais}{type=affix§.}	أعرفها || أنا أعرفها
+0055-1	{?1§Je l'aime}{type=affix§.}{type=clue§lui}	أحبه || أنا أحبه
+0055-1	{?1§Elle me connaît}{type=affix§.}	تعرفني || هي تعرفني
+0055-1	{?1§Il vous connaît}{type=affix§.}{type=clue§à des hommes}	يعرفكم || هو يعرفكم
+0055-1	{?1§Nous les connaissons}{type=affix§.}{type=clue§elles}	نعرفهن || نحن نعرفهن
+# 0059-1
+0059-1	{?1§là-bas}	هناك
+0059-1	{?1§Il y a une gare proche}{type=affix§.}	هناك محطة قريبة || توجد محطة قريبة
+0059-1	{?1§Sur la table, il y a un livre}{type=affix§.}	على الطاولة كتاب || هناك كتاب على الطاولة || يوجد كتاب على الطاولة || يوجد على الطاولة كتاب
+0059-1	{?1§Il y a deux restaurants ici}{type=affix§.}	هناك مطعمان هنا || يوجد مطعمان هنا || يوجد هنا مطعمان || هنا مطعمان
+0059-1	{?1§Dans la rue, il y a un nouveau restaurant}{type=affix§.}	في الشارع مطعم جديد || هناك مطعم جديد في الشارع || يوجد مطعم جديد في الشارع || يوجد في الشارع مطعم جديد
+0059-1	{?1§Dans la voiture, il y a une femme}{type=affix§.}	في السيارة امرأة || هناك امرأة في السيارة || توجد امرأة في السيارة || توجد في السيارة امرأة
+0059-1	{?1§Dans la ville, il y a une grande école}{type=affix§.}	في المدينة مدرسة كبيرة || هناك مدرسة كبيرة في المدينة || توجد مدرسة كبيرة في المدينة || توجد في المدينة مدرسة كبيرة
+# 0061-1
+0061-1	{?1§La gare est-elle proche}{type=affix§?}	هل المحطة قريبة
+0061-1	{?1§Es-tu médecin}{type=affix§?}{type=clue§à une femme}	هل أنت طبيبة || أأنت طبيبة
+0061-1	{?1§Est-ce que c'est un restaurant}{type=affix§?}	هل هذا مطعم || أهذا مطعم
+0061-1	{?1§Sont-ils étudiants}{type=affix§?}	هل هم طلاب || أهم طلاب || هل هم طلبة || أهم طلبة
+0061-1	{?1§Étudies-tu l'arabe}{type=affix§?}{type=clue§à un homme}	هل تدرس العربية || أتدرس العربية || هل تدرس اللغة العربية || أتدرس اللغة العربية
+0061-1	{?1§N'est-ce pas}{type=affix§?}	أليس كذلك
+0061-1	{?1§si}{type=clue§réponse à une question négative}	بلى
+# 0062-1
+0062-1	{?1§Qui es-tu}{type=affix§?}	من أنت
+0062-1	{?1§Qui est-elle}{type=affix§?}	من هي
+0062-1	{?1§Quel est son nom}{type=affix§?}{type=clue§à elle}	ما اسمها
+0062-1	{?1§Quel est le problème}{type=affix§?}	ما المشكلة || ما هي المشكلة
+0062-1	{?1§Que veux-tu}{type=affix§?}{type=clue§à un homme}	ماذا تريد
+0062-1	{?1§Que bois-tu}{type=affix§?}{type=clue§à un homme}	ماذا تشرب
+0062-1	{?1§Qu'a-t-il écrit}{type=affix§?}	ماذا كتب
+# 0063-1
+0063-1	{?1§Où es-tu}{type=affix§?}	أين أنت
+0063-1	{?1§Où est mon livre}{type=affix§?}	أين كتابي
+0063-1	{?1§D'où est-il}{type=affix§?}	من أين هو
+0063-1	{?1§Comment est le restaurant}{type=affix§?}	كيف المطعم || كيف هو المطعم
+0063-1	{?1§Quand sors-tu}{type=affix§?}{type=clue§à un homme}	متى تخرج
+0063-1	{?1§Où va-t-il}{type=affix§?}	إلى أين يذهب || أين يذهب
+0063-1	{?1§Quand es-tu arrivé}{type=affix§?}	متى وصلت
+# 0064-1
+0064-1	{?1§Combien de voitures}{type=affix§?}	كم سيارة
+0064-1	{?1§Combien d'heures}{type=affix§?}	كم ساعة
+0064-1	{?1§Combien de fois}{type=affix§?}	كم مرة
+0064-1	{?1§Combien de dollars}{type=affix§?}	كم دولارا
+0064-1	{?1§Combien de sœurs as-tu}{type=affix§?}	كم أختا لك || كم أختا عندك || كم أختا لديك
+0064-1	{?1§Combien de chambres y a-t-il dans la maison}{type=affix§?}	كم غرفة في البيت || كم غرفة في المنزل || كم غرفة توجد في البيت || كم غرفة توجد في المنزل
+0064-1	{?1§Combien coûte ce livre}{type=affix§?}	بكم هذا الكتاب || كم ثمن هذا الكتاب || كم سعر هذا الكتاب
+# 0065-1
+0065-1	{?1§Pourquoi est-il ici}{type=affix§?}	لماذا هو هنا
+0065-1	{?1§Quel jour}{type=affix§?}	أي يوم
+0065-1	{?1§Dans quel restaurant}{type=affix§?}	في أي مطعم
+0065-1	{?1§Quelle langue étudies-tu}{type=affix§?}{type=clue§à un homme}	أي لغة تدرس || أية لغة تدرس
+0065-1	{?1§De quel pays es-tu}{type=affix§?}	من أي بلد أنت || من أي دولة أنت || من أية دولة أنت
+0065-1	{?1§Pourquoi vas-tu au marché}{type=affix§?}{type=clue§à un homme}	لماذا تذهب إلى السوق
+0065-1	{?1§Parce que je suis fatigué}{type=affix§.}	لأنني متعب || لأني متعب
+0065-1	{?1§Parce que j'ai un cours}{type=affix§.}	لأن عندي درسا || لأن لدي درسا || لأن عندي حصة || لأن لدي حصة
+# 0067-1
+0067-1	{?1§un seul livre}	كتاب واحد
+0067-1	{?1§une seule fois}	مرة واحدة
+0067-1	{?1§un seul jour}	يوم واحد
+0067-1	{?1§deux questions}	سؤالان || سؤالان اثنان
+0067-1	{?1§deux villes}	مدينتان || مدينتان اثنتان
+0067-1	{?1§deux sœurs}	أختان || أختان اثنتان
+0067-1	{?1§J'ai une seule sœur}{type=affix§.}	لي أخت واحدة || عندي أخت واحدة || لدي أخت واحدة
+# 0070-1
+0070-1	{?1§seize garçons}	ستة عشر ولدا
+0070-1	{?1§dix-sept dollars}	سبعة عشر دولارا
+0070-1	{?1§douze livres}	اثنا عشر كتابا
+0070-1	{?1§onze voitures}	إحدى عشرة سيارة
+0070-1	{?1§douze étudiantes}	اثنتا عشرة طالبة
+0070-1	{?1§quatorze ans}	أربع عشرة سنة || أربعة عشر عاما
+0070-1	{?1§dix-huit voitures}	ثماني عشرة سيارة
+# 0071-2
+0071-2	{?1§J'ai quarante ans}{type=affix§.}	عمري أربعون سنة || عمري أربعون عاما
+0071-2	{?1§Il a cinquante ans}{type=affix§.}	عمره خمسون سنة || عمره خمسون عاما
+0071-2	{?1§Elle a soixante ans}{type=affix§.}	عمرها ستون سنة || عمرها ستون عاما
+0071-2	{?1§soixante-dix dollars}	سبعون دولارا
+0071-2	{?1§quatre-vingt-dix jours}	تسعون يوما
+0071-2	{?1§Mon frère a vingt ans}{type=affix§.}	عمر أخي عشرون سنة || أخي عمره عشرون سنة || عمر أخي عشرون عاما || أخي عمره عشرون عاما
+0071-2	{?1§Il a trente-cinq ans}{type=affix§.}	عمره خمس وثلاثون سنة || عمره خمسة وثلاثون عاما
+0071-2	{?1§J'ai vingt et un ans}{type=affix§.}	عمري إحدى وعشرون سنة || عمري واحدة وعشرون سنة || عمري واحد وعشرون عاما
+0071-2	{?1§Elle a vingt-deux ans}{type=affix§.}	عمرها اثنتان وعشرون سنة || عمرها اثنان وعشرون عاما
+# 0072-1
+0072-1	{?1§cent livres}{type=clue§à lire}	مائة كتاب || مئة كتاب
+0072-1	{?1§un million de dollars}	مليون دولار
+0072-1	{?1§trois cents}	ثلاثمائة || ثلاثمئة || ثلاث مائة || ثلاث مئة
+0072-1	{?1§cinq cents voitures}	خمسمائة سيارة || خمسمئة سيارة || خمس مائة سيارة || خمس مئة سيارة
+0072-1	{?1§quatre mille dollars}	أربعة آلاف دولار
+0072-1	{?1§cent cinquante étudiants}	مائة وخمسون طالبا || مئة وخمسون طالبا
+0072-1	{?1§deux cents dollars}	مائتا دولار || مئتا دولار
+# 0073-1
+0073-1	{?1§le premier jour}	اليوم الأول || أول يوم
+0073-1	{?1§la deuxième voiture}	السيارة الثانية
+0073-1	{?1§le troisième livre}	الكتاب الثالث || ثالث كتاب
+0073-1	{?1§la cinquième porte}	الباب الخامس || خامس باب
+0073-1	{?1§la sixième leçon}	الدرس السادس || سادس درس
+0073-1	{?1§la septième nuit}	الليلة السابعة
+0073-1	{?1§la huitième semaine}	الأسبوع الثامن || ثامن أسبوع
+0073-1	{?1§la dixième étudiante}	الطالبة العاشرة
+# 0076-2
+0076-2	{?1§Elle s'est assise}{type=affix§.}	جلست || هي جلست
+0076-2	{?1§Il est allé à l'école}{type=affix§.}	ذهب إلى المدرسة || هو ذهب إلى المدرسة
+0076-2	{?1§Elle a écrit une lettre}{type=affix§.}	كتبت رسالة || هي كتبت رسالة
+0076-2	{?1§Il a étudié à l'université}{type=affix§.}	درس في الجامعة || هو درس في الجامعة
+0076-2	{?1§J'ai bu du thé}{type=affix§.}	شربت الشاي || شربت شايا || أنا شربت الشاي || أنا شربت شايا
+0076-2	{?1§Je suis sorti de la maison}{type=affix§.}	خرجت من البيت || خرجت من المنزل || أنا خرجت من البيت || أنا خرجت من المنزل
+0076-2	{?1§Tu as écrit la leçon}{type=affix§.}	كتبت الدرس || أنت كتبت الدرس
+0076-2	{?1§As-tu étudié l'arabe}{type=affix§?}	هل درست العربية || هل درست اللغة العربية || أدرست العربية || أدرست اللغة العربية
+# 0078-1
+0078-1	أنتما {?1§كتب}	كتبتما
+0078-1	هما {?1§شرب}{type=clue§lang=fr-FR§masculin}	شربا
+0078-1	هما {?1§ذهب}{type=clue§lang=fr-FR§féminin}	ذهبتا
+0078-1	أنتما {?1§درس}	درستما
+0078-1	هما {?1§دخل}{type=clue§lang=fr-FR§féminin}	دخلتا
+0078-1	الولدان {?1§لعب}	لعبا
+0078-1	البنتان {?1§وصل}	وصلتا
+# 0079-1
+0079-1	{?1§Le train est arrivé}{type=affix§.}	وصل القطار
+0079-1	{?1§L'étudiante est allée à l'école}{type=affix§.}	ذهبت الطالبة إلى المدرسة
+0079-1	{?1§Les garçons sont sortis}{type=affix§.}	خرج الأولاد
+0079-1	{?1§Les ingénieurs sont arrivés}{type=affix§.}	وصل المهندسون
+0079-1	{?1§Les femmes se sont assises}{type=affix§.}	جلست النساء
+0079-1	{?1§Les deux garçons sont entrés}{type=affix§.}	دخل الولدان
+0079-1	{?1§Les deux étudiantes ont écrit une lettre}{type=affix§.}	كتبت الطالبتان رسالة
+# 0080-1
+0080-1	{?1§Elle est déjà arrivée}{type=affix§.}	قد وصلت || لقد وصلت || هي قد وصلت
+0080-1	{?1§L'étudiant est déjà sorti}{type=affix§.}	قد خرج الطالب || لقد خرج الطالب || الطالب قد خرج
+0080-1	{?1§J'ai déjà écrit la lettre}{type=affix§.}	قد كتبت الرسالة || لقد كتبت الرسالة || أنا قد كتبت الرسالة
+0080-1	{?1§Ils sont déjà sortis}{type=affix§.}	قد خرجوا || لقد خرجوا || هم قد خرجوا
+0080-1	{?1§Nous avons déjà étudié cette leçon}{type=affix§.}	قد درسنا هذا الدرس || لقد درسنا هذا الدرس || نحن قد درسنا هذا الدرس
+0080-1	{?1§Les étudiants sont déjà arrivés}{type=affix§.}	قد وصل الطلاب || لقد وصل الطلاب || الطلاب قد وصلوا || قد وصل الطلبة || لقد وصل الطلبة || الطلبة قد وصلوا
+0080-1	{?1§Mon frère est déjà allé à l'école}{type=affix§.}	قد ذهب أخي إلى المدرسة || لقد ذهب أخي إلى المدرسة || أخي قد ذهب إلى المدرسة
+0080-1	{?1§Je suis vraiment très fatigué}{type=affix§.}{type=clue§avec un verbe à l'accompli}	لقد تعبت كثيرا || قد تعبت كثيرا || لقد تعبت جدا || قد تعبت جدا
+# 0081-1
+0081-1	هي {?1§يكتب}	تكتب
+0081-1	أنا {?1§يدرس}	أدرس
+0081-1	نحن {?1§يذهب}	نذهب
+0081-1	أنت {?1§يشرب}{type=clue§lang=fr-FR§à un homme}	تشرب
+0081-1	هي {?1§يجلس}	تجلس
+0081-1	أنا {?1§يخرج}	أخرج
+0081-1	نحن {?1§يعرف}	نعرف
+# 0082-2
+0082-2	{?1§Elle écrit la leçon}{type=affix§.}	تكتب الدرس || هي تكتب الدرس
+0082-2	{?1§Il boit du thé}{type=affix§.}	يشرب الشاي || يشرب شايا || هو يشرب الشاي || هو يشرب شايا
+0082-2	{?1§J'étudie l'arabe}{type=affix§.}	أدرس العربية || أدرس اللغة العربية || أنا أدرس العربية || أنا أدرس اللغة العربية
+0082-2	{?1§Je vais à la gare}{type=affix§.}	أذهب إلى المحطة || أنا أذهب إلى المحطة
+0082-2	{?1§Elle sort de la maison}{type=affix§.}	تخرج من البيت || تخرج من المنزل || هي تخرج من البيت || هي تخرج من المنزل
+0082-2	{?1§Vas-tu à l'université}{type=affix§?}{type=clue§à un homme}	هل تذهب إلى الجامعة || أتذهب إلى الجامعة
+0082-2	{?1§Tu écris une lettre}{type=affix§.}{type=clue§à une femme}	تكتبين رسالة || أنت تكتبين رسالة
+0082-2	{?1§Où étudies-tu}{type=affix§?}{type=clue§à une femme}	أين تدرسين
+# 0083-2
+0083-2	{?1§Nous allons à l'école}{type=affix§.}	نذهب إلى المدرسة || نحن نذهب إلى المدرسة
+0083-2	{?1§Nous étudions l'arabe}{type=affix§.}	ندرس العربية || ندرس اللغة العربية || نحن ندرس العربية || نحن ندرس اللغة العربية
+0083-2	{?1§Ils vont au marché}{type=affix§.}	يذهبون إلى السوق || هم يذهبون إلى السوق
+0083-2	{?1§Qu'étudiez-vous}{type=affix§?}{type=clue§à des hommes}	ماذا تدرسون
+0083-2	{?1§Allez-vous à l'université}{type=affix§?}{type=clue§à des hommes}	هل تذهبون إلى الجامعة || أتذهبون إلى الجامعة
+0083-2	{?1§Elles écrivent la leçon}{type=affix§.}	يكتبن الدرس || هن يكتبن الدرس
+0083-2	{?1§Elles jouent dans le jardin}{type=affix§.}	يلعبن في الحديقة || هن يلعبن في الحديقة
+0083-2	{?1§Vous buvez du café}{type=affix§.}{type=clue§à des femmes}	تشربن القهوة || تشربن قهوة || أنتن تشربن القهوة || أنتن تشربن قهوة
+0083-2	{?1§Où allez-vous}{type=affix§?}{type=clue§à des femmes}	إلى أين تذهبن || أين تذهبن
+# 0085-1
+0085-1	هما {?1§يخرج}{type=clue§lang=fr-FR§masculin}	يخرجان
+0085-1	هما {?1§يكتب}{type=clue§lang=fr-FR§féminin}	تكتبان
+0085-1	أنتما {?1§يذهب}	تذهبان
+0085-1	هما {?1§يجلس}{type=clue§lang=fr-FR§féminin}	تجلسان
+0085-1	أنتما {?1§يدرس}	تدرسان
+0085-1	الولدان {?1§يلعب}	يلعبان
+0085-1	البنتان {?1§يشرب}	تشربان
+0085-1	الطالبتان {?1§يدخل}	تدخلان
+# 0086-1
+0086-1	{?1§Nous étudions tous les soirs}{type=affix§.}	ندرس كل مساء || نحن ندرس كل مساء || كل مساء ندرس
+0086-1	{?1§Elle joue maintenant}{type=affix§.}	تلعب الآن || هي تلعب الآن || الآن تلعب || هي الآن تلعب
+0086-1	{?1§Les Égyptiens boivent du thé}{type=affix§.}	يشرب المصريون الشاي || المصريون يشربون الشاي || يشرب المصريون شايا || المصريون يشربون شايا
+0086-1	{?1§Je pars en voyage demain}{type=affix§.}	أسافر غدا || أنا أسافر غدا || غدا أسافر || سأسافر غدا || سوف أسافر غدا
+0086-1	{?1§Nous partons en voyage lundi}{type=affix§.}	نسافر يوم الاثنين || نحن نسافر يوم الاثنين || يوم الاثنين نسافر || نسافر الاثنين || سنسافر يوم الاثنين || سوف نسافر يوم الاثنين
+0086-1	{?1§Elle est sortie en riant}{type=affix§.}	خرجت تضحك || خرجت وهي تضحك || خرجت ضاحكة || هي خرجت تضحك || هي خرجت ضاحكة
+0086-1	{?1§Il se peut que le train soit en retard}{type=affix§.}	قد يتأخر القطار || القطار قد يتأخر || ربما يتأخر القطار || يمكن أن يتأخر القطار || من الممكن أن يتأخر القطار
+0086-1	{?1§Il se peut qu'il sorte}{type=affix§.}	قد يخرج || هو قد يخرج || ربما يخرج || يمكن أن يخرج || من الممكن أن يخرج

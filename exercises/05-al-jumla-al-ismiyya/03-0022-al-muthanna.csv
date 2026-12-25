@@ -14,3 +14,19 @@
 ;;answer;;;;{?1§هما}
 ;4;question;;;;{?1§Ils sont deux frères}{type=affix§.}
 ;;answer;;;;{?1§{هما أخوان|هما اخوان}}{type=affix§.}
+;5;question;;;;{?1§vous}{type=clue§à deux femmes}
+;;answer;;;;{?1§{أنتما|انتما}}
+;6;question;;;;{?1§nous deux}{type=clue§en un seul mot}
+;;answer;;;;{?1§نحن}
+;7;question;;;;{?1§Elles sont deux sœurs}{type=affix§.}
+;;answer;;;;{?1§{هما أختان|هما اختان}}{type=affix§.}
+;8;question;;;;{?1§Vous êtes deux frères}{type=affix§.}
+;;answer;;;;{?1§{أنتما أخوان|انتما اخوان}}{type=affix§.}
+;9;question;;;;{?1§Ils sont du Liban}{type=affix§.}{type=clue§deux personnes}
+;;answer;;;;{?1§هما من لبنان}{type=affix§.}
+;10;question;;;;{?1§Vous êtes de Tunisie}{type=affix§.}{type=clue§à deux personnes}
+;;answer;;;;{?1§{أنتما من تونس|انتما من تونس}}{type=affix§.}
+;11;question;;;;{?1§Nous sommes de France}{type=affix§.}{type=clue§deux personnes}
+;;answer;;;;{?1§نحن من فرنسا}{type=affix§.}
+;12;question;;;;{?1§D'où êtes-vous}{type=affix§?}{type=clue§à deux personnes}
+;;answer;;;;{?1§{من أين أنتما|من اين انتما}}{type=affix§؟}

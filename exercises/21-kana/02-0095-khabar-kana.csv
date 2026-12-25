@@ -16,3 +16,17 @@
 ;;answer;;;;{?1§{كانت عندي سيارة|كان عندي سيارة|كانت لي سيارة|كان لي سيارة|كانت لدي سيارة|كان لدي سيارة}}{type=affix§.}
 ;5;question;;;;{?1§Ils étaient fatigués}{type=affix§.}
 ;;answer;;;;{?1§{كانوا متعبين|هم كانوا متعبين}}{type=affix§.}
+;6;question;;;;{?1§J'étais malade}{type=affix§.}
+;;answer;;;;{?1§{كنت مريضا|كنت مريضة|أنا كنت مريضا|انا كنت مريضا|أنا كنت مريضة|انا كنت مريضة}}{type=affix§.}
+;7;question;;;;{?1§La maison était vieille}{type=affix§.}
+;;answer;;;;{?1§{كان البيت قديما|كان المنزل قديما|البيت كان قديما|المنزل كان قديما}}{type=affix§.}
+;8;question;;;;{?1§Nous étions occupés}{type=affix§.}
+;;answer;;;;{?1§{كنا مشغولين|نحن كنا مشغولين}}{type=affix§.}
+;9;question;;;;{?1§Les maisons étaient petites}{type=affix§.}
+;;answer;;;;{?1§{كانت البيوت صغيرة|كانت المنازل صغيرة|البيوت كانت صغيرة|المنازل كانت صغيرة}}{type=affix§.}
+;10;question;;;;{?1§Nous avions une grande maison}{type=affix§.}
+;;answer;;;;{?1§{كان عندنا بيت كبير|كان عندنا منزل كبير|كان لدينا بيت كبير|كان لدينا منزل كبير|كان لنا بيت كبير|كان لنا منزل كبير}}{type=affix§.}
+;11;question;;;;{?1§Il ne faisait pas beau}{type=affix§.}
+;;answer;;;;{?1§{لم يكن الجو جميلا|لم يكن الطقس جميلا|ما كان الجو جميلا|ما كان الطقس جميلا|الجو لم يكن جميلا|الجو ما كان جميلا|الطقس لم يكن جميلا|الطقس ما كان جميلا}}{type=affix§.}
+;12;question;;;;{?1§Elle n'était pas médecin}{type=affix§.}
+;;answer;;;;{?1§{لم تكن طبيبة|ما كانت طبيبة|هي لم تكن طبيبة|هي ما كانت طبيبة}}{type=affix§.}

@@ -11,6 +11,22 @@
 ;2;question;;;;{?1§Qu'il parte donc}{type=affix§.}
 ;;answer;;;;{?1§فليذهب}{type=affix§.}
 ;3;question;;;;{?1§Commençons}{type=affix§.}
-;;answer;;;;{?1§{لنبدأ|لنبدا|دعنا نبدأ|دعنا نبدا|هيا نبدأ|هيا نبدا}}{type=affix§.}
+;;answer;;;;{?1§{لنبدأ|لنبدا|دعنا نبدأ|دعنا نبدا|هيا نبدأ|هيا نبدا|دعونا نبدأ|دعونا نبدا|هيا بنا نبدأ|هيا بنا نبدا}}{type=affix§.}
 ;4;question;;;;{?1§Qu'ils écrivent}{type=affix§.}
 ;;answer;;;;{?1§ليكتبوا}{type=affix§.}
+;5;question;;;;{?1§Qu'il écrive}{type=affix§.}
+;;answer;;;;{?1§ليكتب}{type=affix§.}
+;6;question;;;;{?1§Qu'elle entre}{type=affix§.}
+;;answer;;;;{?1§لتدخل}{type=affix§.}
+;7;question;;;;{?1§Qu'elles sortent}{type=affix§.}
+;;answer;;;;{?1§ليخرجن}{type=affix§.}
+;8;question;;;;{?1§Qu'il étudie donc}{type=affix§.}
+;;answer;;;;{?1§فليدرس}{type=affix§.}
+;9;question;;;;{?1§Et qu'il sorte}{type=affix§.}
+;;answer;;;;{?1§وليخرج}{type=affix§.}
+;10;question;;;;{?1§Écrivons la leçon}{type=affix§.}
+;;answer;;;;{?1§{لنكتب الدرس|هيا نكتب الدرس|دعنا نكتب الدرس|دعونا نكتب الدرس|هيا بنا نكتب الدرس}}{type=affix§.}
+;11;question;;;;{?1§Que les étudiants entrent}{type=affix§.}
+;;answer;;;;{?1§{ليدخل الطلاب|ليدخل الطلبة}}{type=affix§.}
+;12;question;;;;{?1§Qu'ils sortent}{type=affix§.}{type=clue§deux hommes}
+;;answer;;;;{?1§ليخرجا}{type=affix§.}

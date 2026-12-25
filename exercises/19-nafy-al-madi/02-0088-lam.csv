@@ -31,3 +31,21 @@
 ;;answer;;;;{?1§{لم يخرج|هو لم يخرج}}{type=affix§.}
 ;3;question;;;;{?1§Ils ne sont pas allés au marché}{type=affix§.}
 ;;answer;;;;{?1§{لم يذهبوا إلى السوق|لم يذهبوا الى السوق|هم لم يذهبوا إلى السوق|هم لم يذهبوا الى السوق}}{type=affix§.}
+;4;question;;;;{?1§Nous n'avons pas étudié}{type=affix§.}
+;;answer;;;;{?1§{لم ندرس|نحن لم ندرس}}{type=affix§.}
+;5;question;;;;{?1§Elle n'a pas bu de café}{type=affix§.}
+;;answer;;;;{?1§{لم تشرب القهوة|لم تشرب قهوة|هي لم تشرب القهوة|هي لم تشرب قهوة}}{type=affix§.}
+;6;question;;;;{?1§Tu n'as pas écrit la lettre}{type=affix§.}{type=clue§à une femme}
+;;answer;;;;{?1§{لم تكتبي الرسالة|أنت لم تكتبي الرسالة|انت لم تكتبي الرسالة}}{type=affix§.}
+;7;question;;;;{?1§Vous n'avez pas compris la leçon}{type=affix§.}{type=clue§à des hommes}
+;;answer;;;;{?1§{لم تفهموا الدرس|أنتم لم تفهموا الدرس|انتم لم تفهموا الدرس}}{type=affix§.}
+;8;question;;;;{?1§Elles ne sont pas sorties}{type=affix§.}
+;;answer;;;;{?1§{لم يخرجن|هن لم يخرجن}}{type=affix§.}
+;9;question;;;;{?1§Le garçon n'a pas ouvert la porte}{type=affix§.}
+;;answer;;;;{?1§{لم يفتح الولد الباب|الولد لم يفتح الباب}}{type=affix§.}
+;10;question;;;;{?1§Les étudiants n'ont pas compris la question}{type=affix§.}
+;;answer;;;;{?1§{لم يفهم الطلاب السؤال|لم يفهم الطلبة السؤال|الطلاب لم يفهموا السؤال|الطلبة لم يفهموا السؤال}}{type=affix§.}
+;11;question;;;;{?1§Les deux étudiants n'ont pas compris}{type=affix§.}
+;;answer;;;;{?1§{لم يفهم الطالبان|الطالبان لم يفهما}}{type=affix§.}
+;12;question;;;;{?1§Il n'a pas oublié}{type=affix§.}
+;;answer;;;;{?1§{لم ينس|هو لم ينس}}{type=affix§.}

@@ -21,4 +21,6 @@ lang: ar
 > _hal tatakallamīna l-faransiyyata?_
 > Parles-tu français ? (à une femme)
 
+*تَحَدَّثَ* _taḥaddaṯa_, de forme V lui aussi, s'emploie comme *تَكَلَّمَ* ; « parler avec, parler à » : *مَعَ* ou *إِلَى*.
+
 **3** « Être en retard » se dit avec l'accompli, *تَأَخَّرَ القِطَارُ* (le train est en retard, litt. a pris du retard), ou avec le participe (§32.3) : *القِطَارُ مُتَأَخِّرٌ*.
