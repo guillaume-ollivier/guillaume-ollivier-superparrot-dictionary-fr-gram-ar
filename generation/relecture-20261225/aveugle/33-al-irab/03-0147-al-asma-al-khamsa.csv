@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0147-1;_;title;;;fr-FR;Les cinq noms
+;;;;;ar-SA;الأسماء الخمسة
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Son père est médecin}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§J'ai salué ton frère}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§J'ai vu son père}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Mon frère est ingénieur}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§le père d'Ahmed}
+;;answer;;;;???

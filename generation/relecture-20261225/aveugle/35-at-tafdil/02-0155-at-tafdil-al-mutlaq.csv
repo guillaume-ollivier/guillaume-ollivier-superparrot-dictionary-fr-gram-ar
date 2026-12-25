@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0155-1;_;title;;;fr-FR;Superlatif
+;;;;;ar-SA;التفضيل المطلق
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§la plus grande ville}
+;;answer;;;;???
+;2;question;;;;{?1§la plus grande des villes}
+;;answer;;;;???
+;3;question;;;;{?1§le plus beau jour}
+;;answer;;;;???
+;4;question;;;;{?1§le plus âgé d'entre eux}
+;;answer;;;;???
+;5;question;;;;{?1§l'étudiante la plus intelligente}
+;;answer;;;;???

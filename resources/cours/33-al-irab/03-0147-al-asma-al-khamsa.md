@@ -3,7 +3,7 @@ lang: ar
 ---
 # Les « cinq noms »
 
-**1** Quelques noms très courants allongent leur voyelle de cas devant un complément (annexion ou suffixe autre que _-ī_) :
+**1** Cinq noms (*أَب* père, *أَخ* frère, *حَم* beau-père, *فَم* bouche — *فُو* en annexion —, *ذُو* doté de) allongent leur voyelle de cas devant un complément (annexion ou suffixe autre que _-ī_ : *أَبِي*, *أَخِي* ne changent pas). Les trois plus courants :
 
 | nom | nominatif | accusatif | génitif |
 | --- | --- | --- | --- |

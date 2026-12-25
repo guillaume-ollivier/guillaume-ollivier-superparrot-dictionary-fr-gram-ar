@@ -1,0 +1,25 @@
+topic;item;attribute;section;index;locale;value
+0003-1;_;title;;;fr-FR;Assembler les lettres
+;;;;;ar-SA;تركيب الحروف
+;;wording;;;fr-FR;Écrivez le mot en liant les lettres
+;;;;;ar-SA;اكتب الكلمة
+;;categories;;;;niv-a1
+;;answer_media;;;;touch
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§ش + م + س}{type=clue§lang=fr-FR§soleil}
+;;answer;;;;???
+;2;question;;;;{?1§ص + ي + ف}{type=clue§lang=fr-FR§été}
+;;answer;;;;???
+;3;question;;;;{?1§س + ي + ف}{type=clue§lang=fr-FR§épée}
+;;answer;;;;???
+;4;question;;;;{?1§ط + ب + ي + ب}{type=clue§lang=fr-FR§médecin}
+;;answer;;;;???
+;5;question;;;;{?1§ع + ر + ب + ي}{type=clue§lang=fr-FR§arabe}
+;;answer;;;;???
+;6;question;;;;{?1§غ + ر + ب}{type=clue§lang=fr-FR§ouest}
+;;answer;;;;???
+;7;question;;;;{?1§ظ + ه + ر}{type=clue§lang=fr-FR§dos}
+;;answer;;;;???
+;8;question;;;;{?1§ض + ي + ف}{type=clue§lang=fr-FR§invité}
+;;answer;;;;???

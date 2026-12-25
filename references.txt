@@ -862,6 +862,8 @@ item         | 0098-1:1                     | item@CB063652-94F1-5F6E-8F0C-38B72
 item         | 0098-1:2                     | item@5BBEB927-78EC-57A4-9126-8E3D166EE776
 item         | 0098-1:3                     | item@500D3461-64BA-5C35-A7DA-680F0161E93D
 item         | 0098-1:4                     | item@0C58BE6B-2E5B-548C-8B6F-82F456F5F89C
+item         | 0098-1:5                     | item@36CA0E12-4391-5AE8-AE05-578E2F9958AB
+item         | 0098-1:6                     | item@7B533099-7DF0-5DA0-BA0E-5D4E8D3645B5
 item         | 0099-1:1                     | item@4FF79CAC-0DE1-5AFB-B8B2-59A7A8AACD5F
 item         | 0099-1:2                     | item@42834EE5-7779-59AB-9AA5-F967BCFD512A
 item         | 0099-1:3                     | item@5FEAC67C-2822-59B8-9997-DC5234636D8C
@@ -896,6 +898,8 @@ item         | 0105-1:3                     | item@98896086-0BFA-5A10-A880-45D72
 item         | 0105-1:4                     | item@70B8E978-7F5C-5637-A4A9-3294A60D562C
 item         | 0105-1:5                     | item@98503624-CC6A-5FFD-A9EC-4037613F6A82
 item         | 0105-1:6                     | item@9352089C-6A56-5DFF-9223-8CACB3F4205D
+item         | 0105-1:7                     | item@2276B637-591B-5670-BD44-030AE4E60D58
+item         | 0105-1:8                     | item@A92E39B2-C8D0-5506-9222-FFCFF24E6095
 item         | 0106-1:1                     | item@79F60FE2-46BA-58F3-8C07-903868D7FBA1
 item         | 0106-1:2                     | item@C262189F-207B-5B61-B650-0441A56B976C
 item         | 0106-1:3                     | item@E80110C4-4A58-5260-9511-599379382ED3
@@ -915,6 +919,8 @@ item         | 0109-1:2                     | item@AA972F03-FCFE-5588-AD9A-7D005
 item         | 0109-1:3                     | item@1E1C0DB4-FC7B-5909-A4BA-E0E91F2469AE
 item         | 0109-1:4                     | item@B72E310B-AC62-5FE0-8BE1-B0A14870B012
 item         | 0109-1:5                     | item@C94DDECD-FF56-52CC-B715-18EEAD3F3A13
+item         | 0109-1:6                     | item@9249B5CF-EC53-56F3-80F0-E650F51098C8
+item         | 0109-1:7                     | item@C1142688-DF96-58B5-8FF2-E8115B3EEBB3
 item         | 0110-1:1                     | item@0D579970-E632-5F2B-807E-96BDEE3CA8D9
 item         | 0110-1:2                     | item@05C17879-AB5A-5E5B-8DD3-DFB044964435
 item         | 0110-1:3                     | item@5586A489-08B5-500D-8BE1-7BDCFB151120
@@ -1737,8 +1743,10 @@ meaning      | ذِكْرَى                      | mean@7133B509-33D8-53BA-93E
 meaning      | ذِكْرَيَات                   | mean@F722F774-A8AE-5987-A987-CB57E9C0A25D
 meaning      | رَأَى                        | mean@63F4E4B7-5B90-5E40-8D62-6BBDBDAF9F9E
 meaning      | رَئِيس                       | mean@D27AB9CC-E20F-5F74-BC69-48D0CAD909D7
+meaning      | رَادْيُو                     | mean@CA29B78C-A43B-579F-BB60-3CD64352155B
 meaning      | رَجَا                        | mean@E423F073-2C40-58B7-8EBF-3C54F1759AFA
 meaning      | رَجُل                        | mean@CFC93405-5FA6-5F5A-AE47-51CCB559A55F
+meaning      | رَخِيص                       | mean@0914A5B5-5AD1-5955-9203-6FD82BF651C9
 meaning      | رَدَّ                        | mean@9D9FA861-E704-53F3-AB2A-8E53724A5D34
 meaning      | رَسَائِل                     | mean@30699EC4-94B6-51E9-8CE5-C57ACD6F8581
 meaning      | رَفَضَ                       | mean@5AB3E0B6-A9DB-598C-B79D-59C18BF88F07
@@ -1880,6 +1888,7 @@ meaning      | فِنْجَان                     | mean@B9996A3A-55BF-5391-9E
 meaning      | فِي                          | mean@2DB7ABF9-9159-502E-BB56-1A96F7A77161
 meaning      | فِيل                         | mean@5ECB7A7F-D0BD-579F-A13B-4FBFDD220798
 meaning      | فِيلْم                       | mean@268BDBE8-07EB-5FF7-9811-ACCF81C111E8
+meaning      | قَابَلَ                      | mean@1F019F73-A146-57F2-81B9-FCFF00DD64D0
 meaning      | قَادِم                       | mean@C9D98662-DFC8-5D32-A2AF-C7F7FC4DF693
 meaning      | قَاضٍ                        | mean@B50BCED4-6FD7-551A-ABBD-835D10F8D617
 meaning      | قَاطِع                       | mean@8C906FF2-96DE-53DC-8CBE-A58D0EE07CA1
@@ -2324,7 +2333,7 @@ tag          | emotion                      | tag@75A947A5-5494-5B79-B488-725849
 tag          | etat                         | tag@C7E314BC-BAB4-5706-8EE3-DB855ADF89BD
 tag          | famille                      | tag@FE2E6016-DD21-5FCD-B336-BE7C9BC33C47
 tag          | fete                         | tag@09E8E7D2-9F2F-5109-B094-433E99779EAB
-tag          | frequence                    | tag@BF033583-3FAA-54E4-BBF2-D163BB8610B1
+tag          | frequence-temps              | tag@C155D098-1225-5376-870F-E90B6A7D9519
 tag          | geographie                   | tag@51172540-F9E7-506E-A1D8-F44FC6AC6A24
 tag          | geste                        | tag@8A6C44EB-73E1-57C7-9E95-593B0A308186
 tag          | habitation                   | tag@ACDF4108-AA24-5886-8507-BBAC4FE3787A
@@ -2845,6 +2854,8 @@ word         | أَكْثَر:fr:0                 | word@E4E47EB1-AA8A-5050-9CE
 word         | أَكْثَر:fr:1                 | word@C48774AE-8DF4-5220-8628-9A0EB42D7F83
 word         | أَكْمَلَ:ar:0                | word@8D925264-C86E-5264-BE9C-53E0AD7EC459
 word         | أَكْمَلَ:ar:1                | word@50F94B7C-C823-5BBA-853E-F1181000548B
+word         | أَكْمَلَ:ar:2                | word@DADC7C09-3E82-5F64-8D96-BC5610ACA949
+word         | أَكْمَلَ:ar:3                | word@023F04A1-7479-5DFF-9AC9-7E2BDAA1F10E
 word         | أَكْمَلَ:fr:0                | word@48F99F6F-0CED-5D56-9DF8-4EBCCE6230C7
 word         | أَكْمَلَ:fr:1                | word@3BD8BF4F-56B3-50D5-A9CC-03CE5F8857C5
 word         | أَلْف:ar:0                   | word@C36DCF7D-002A-52D7-B3D4-0418590AD4EE
@@ -3119,6 +3130,8 @@ word         | بَنْك:ar:1                   | word@36ED4659-A000-527E-9F27-
 word         | بَنْك:fr:0                   | word@7B51D0C2-4544-59EC-8ED9-85122907F787
 word         | بَيْت (مَسْكَن):ar:0         | word@7F807F12-5C0C-5B8B-A3C5-9D581EF1050E
 word         | بَيْت (مَسْكَن):ar:1         | word@AEC663F2-D64A-578F-BD79-F1E4A3F638A7
+word         | بَيْت (مَسْكَن):ar:2         | word@20C611B9-4E2D-5E1A-AB3E-15F96BE45F3D
+word         | بَيْت (مَسْكَن):ar:3         | word@B950E566-1940-5B73-9B6B-98E9B25085D2
 word         | بَيْت (مَسْكَن):fr:0         | word@1EF7D43F-FB60-5EBC-A376-AFC817DC606D
 word         | بَيْرُوت:ar:0                | word@D2E8B763-F5D5-5E0E-8ECE-8321782C5F79
 word         | بَيْرُوت:ar:1                | word@2815DB2F-9153-59D8-9C8F-F7CA80193BC3
@@ -3149,6 +3162,8 @@ word         | بِنَاء:ar:1                  | word@B0FCEA22-0222-57FB-B44E
 word         | بِنَاء:fr:0                  | word@59D7CF75-FDC9-5590-9679-91190922DA9F
 word         | بِنْت:ar:0                   | word@6994A5FC-C98E-583E-B374-4B4DBB0E555D
 word         | بِنْت:ar:1                   | word@CBADA6A5-60C2-5A4E-BBB9-16BBBE0C54F3
+word         | بِنْت:ar:2                   | word@C5B45616-4042-58AF-826C-70906D22C5BA
+word         | بِنْت:ar:3                   | word@D433ACE7-9B34-563C-9AFD-CDE88FA24029
 word         | بِنْت:fr:0                   | word@A43F1549-D251-5AB5-A272-878D51E40FE2
 word         | تَأَخَّرَ:ar:0               | word@07E34FF1-C14E-5415-AD2A-5B9A531E86DF
 word         | تَأَخَّرَ:ar:1               | word@4CE81E51-F163-5F25-92C3-6C64ACBC185C
@@ -3472,12 +3487,21 @@ word         | رَئِيس:ar:0                  | word@E5AB3157-FE01-55B4-A63D
 word         | رَئِيس:ar:1                  | word@52D4DA5C-9DF0-561C-B0A4-E60FC017643D
 word         | رَئِيس:fr:0                  | word@DFD7D3F2-23D6-54CC-AE9F-AB3C047FB8C6
 word         | رَئِيس:fr:1                  | word@33796C8F-178C-50C7-A044-A3C12007AD14
+word         | رَادْيُو:ar:0                | word@B0BE2344-794F-513A-894B-E568D20576CC
+word         | رَادْيُو:ar:1                | word@30878E4F-B3BF-58CC-9D42-AD03D051B88E
+word         | رَادْيُو:ar:2                | word@D115D099-73E7-53CE-853A-1B82546F2BF0
+word         | رَادْيُو:ar:3                | word@B295980F-D782-53D6-8B96-C62425F3F216
+word         | رَادْيُو:fr:0                | word@290B8F87-F68A-5C77-B4D0-FA05D750FB2B
 word         | رَجَا:ar:0                   | word@C3F47E63-CE2D-5487-B362-8B74B6C767F5
 word         | رَجَا:ar:1                   | word@899517DD-C401-55DD-970A-76DC02FAA882
 word         | رَجَا:fr:0                   | word@453DFD39-69B0-5D3C-9807-A5B6BC025CCE
 word         | رَجُل:ar:0                   | word@BBAA0848-2BC1-5FE5-8A00-6B3E2733C2E4
 word         | رَجُل:ar:1                   | word@CE3E7E90-F04F-58CE-BD16-4D4ECA51DC30
 word         | رَجُل:fr:0                   | word@1C4BE89A-0D25-54D1-8632-CA3B63E906ED
+word         | رَخِيص:ar:0                  | word@5E5EE174-AD44-5D9D-8CF5-F7421D586426
+word         | رَخِيص:ar:1                  | word@E9CF63C1-444E-58D2-B52B-6540177967E6
+word         | رَخِيص:fr:0                  | word@2D805CA2-2879-5FAF-8483-2ED69EF98027
+word         | رَخِيص:fr:1                  | word@9BB08101-F882-56CC-B6EC-509293DDB681
 word         | رَدَّ:ar:0                   | word@28897AE5-11F5-59E1-A4C7-E69A2E38BDCF
 word         | رَدَّ:ar:1                   | word@7966E54D-FBC2-5801-864D-EAAC4CDB1B2F
 word         | رَدَّ:fr:0                   | word@B5E3F0FA-E5AE-5003-A20B-2BC2B7A95DA0
@@ -3859,6 +3883,8 @@ word         | عُلُوم:ar:1                  | word@0297E4BE-73C8-5EA7-8F3A
 word         | عُلُوم:fr:0                  | word@A9F507CB-44D8-56EE-BDDB-B0FF57EF95F0
 word         | عُمْر:ar:0                   | word@4EB04F03-448B-58C5-B614-E5B79A8AE257
 word         | عُمْر:ar:1                   | word@E1F269FA-B51C-5979-8E05-1643FAB77209
+word         | عُمْر:ar:2                   | word@DE6D5B14-C8D8-5928-9488-2C4A896C98C3
+word         | عُمْر:ar:3                   | word@0953757A-C35A-5573-8A20-9578386FC0E7
 word         | عُمْر:fr:0                   | word@D0A945F4-5FE5-507F-8D4F-9E59A9B3A155
 word         | عُيُون:ar:0                  | word@CD4CC891-9489-5884-9FCF-69981D725870
 word         | عُيُون:ar:1                  | word@1B4EFD2B-F513-5991-8ADD-327BAC7AC128
@@ -3937,7 +3963,12 @@ word         | فِيل:ar:1                    | word@B78D3802-9C86-5C28-B69F-4
 word         | فِيل:fr:0                    | word@BE4FDA9D-E78F-513E-A283-DAB8C5E533A3
 word         | فِيلْم:ar:0                  | word@8041AEFF-2530-53E1-82A1-0874E511A5FD
 word         | فِيلْم:ar:1                  | word@216EDF13-DE53-5122-972C-40A36885DC2D
+word         | فِيلْم:ar:2                  | word@81734239-A0C4-5586-AC78-23EE20CB355F
+word         | فِيلْم:ar:3                  | word@D2CAB6E3-EFEC-508B-9593-8BE3BB03263A
 word         | فِيلْم:fr:0                  | word@CF22F074-1481-5728-A6F6-CA3F86D682AE
+word         | قَابَلَ:ar:0                 | word@2A600D0E-D8E0-5D35-AF5D-4E16B4B2C1C4
+word         | قَابَلَ:ar:1                 | word@C809CACF-AC45-55F1-BD44-36F81B8452F2
+word         | قَابَلَ:fr:0                 | word@F48857BB-8F32-52C8-9D28-437E9A0B9D20
 word         | قَادِم:ar:0                  | word@DD7A1E94-68AA-5209-AF80-63836DD87EBE
 word         | قَادِم:ar:1                  | word@6B491CB4-B46D-527D-B449-67D2524FD7F6
 word         | قَادِم:fr:0                  | word@38570F30-6044-5938-9913-803720269F8A

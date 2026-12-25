@@ -9,7 +9,7 @@ lang: ar
 > _ḥaḍara ṭ-ṭullābu ʾillā ṭāliban._
 > Les étudiants sont venus, sauf un.
 
-**2** Après une négation, *لَا … إِلَّا* / *مَا … إِلَّا* = « ne… que » :
+**2** Après une négation, *لَا … إِلَّا* / *مَا … إِلَّا* = « ne… que » ; le nom prend alors le cas de sa fonction dans la phrase (ici complément : *المَاءَ*) :
 
 > *لَا أَشْرَبُ إِلَّا المَاءَ.*
 > _lā ʾašrabu ʾillā l-māʾa._

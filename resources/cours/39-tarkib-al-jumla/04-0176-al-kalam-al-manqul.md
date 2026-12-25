@@ -13,6 +13,6 @@ lang: ar
 > _ʾaʿlanati l-wizāratu ʾanna l-madārisa satuġlaqu._
 > Le ministère a annoncé que les écoles seraient fermées.
 
-**2** Question rapportée : *سَأَلَنِي هَلْ…* / *سَأَلَنِي مَتَى…* (il m'a demandé si / quand…).
+**2** Question rapportée : *سَأَلَنِي هَلْ…* / *سَأَلَنِي مَتَى…* (il m'a demandé si / quand…). « Si » se dit aussi *إِنْ* ou *إِذَا* + *كَانَ* : *سَأَلَنِي إِنْ كُنْتُ طَالِبًا* (il m'a demandé si j'étais étudiant).
 
 **3** Ordre rapporté : *طَلَبَ مِنِّي أَنْ…* + subjonctif (il m'a demandé de…).

@@ -28,8 +28,8 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Mon père enseigne à l'université}{type=affix§.}
-;;answer;;;;{?1§{يدرس أبي في الجامعة|يدرس ابي في الجامعة}}{type=affix§.}
+;;answer;;;;{?1§{يدرس أبي في الجامعة|يدرس ابي في الجامعة|أبي يدرس في الجامعة|ابي يدرس في الجامعة}}{type=affix§.}
 ;2;question;;;;{?1§J'envoie une lettre}{type=affix§.}
-;;answer;;;;{?1§{أرسل رسالة|ارسل رسالة}}{type=affix§.}
+;;answer;;;;{?1§{أرسل رسالة|ارسل رسالة|أنا أرسل رسالة|انا ارسل رسالة}}{type=affix§.}
 ;3;question;;;;{?1§Nous voyageons demain}{type=affix§.}
-;;answer;;;;{?1§نسافر غدا}{type=affix§.}
+;;answer;;;;{?1§{نسافر غدا|سنسافر غدا|سوف نسافر غدا|نحن نسافر غدا|نحن سنسافر غدا|نحن سوف نسافر غدا|غدا نسافر|غدا سنسافر|غدا سوف نسافر}}{type=affix§.}

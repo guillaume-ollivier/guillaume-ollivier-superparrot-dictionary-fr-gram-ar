@@ -19,4 +19,4 @@ lang: ar
 
 **2** Les pluriels d'**êtres humains** gardent l'accord au pluriel : *المُعَلِّمُونَ مُتْعَبُونَ*.
 
-**3** Le duel, lui, s'accorde toujours au duel : *السَّيَّارَتَانِ جَدِيدَتَانِ*.
+**3** Le duel, lui, s'accorde toujours au duel : *السَّيَّارَتَانِ جَدِيدَتَانِ*. Seule exception : un verbe placé avant son sujet reste au singulier (§17.5).

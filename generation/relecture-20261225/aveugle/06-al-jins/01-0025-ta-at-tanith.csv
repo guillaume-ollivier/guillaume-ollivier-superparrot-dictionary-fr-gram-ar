@@ -1,0 +1,35 @@
+topic;item;attribute;section;index;locale;value
+0025-1;_;title;;;fr-FR;Mettre au féminin
+;;;;;ar-SA;التأنيث
+;;wording;;;fr-FR;Donnez le féminin
+;;;;;ar-SA;اكتب المؤنث
+;;categories;;;;niv-a1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§طالب}
+;;answer;;;;???
+;2;question;;;;{?1§كبير}
+;;answer;;;;???
+;3;question;;;;{?1§جديد}
+;;answer;;;;???
+;4;question;;;;{?1§صغير}
+;;answer;;;;???
+;5;question;;;;{?1§جميل}
+;;answer;;;;???
+;6;question;;;;{?1§مهندس}
+;;answer;;;;???
+0025-2;_;title;;;fr-FR;Accorder l'adjectif
+;;;;;ar-SA;المطابقة
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§La chambre est petite}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§La voiture est neuve}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§La ville est belle}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Le marché est grand}{type=affix§.}
+;;answer;;;;???

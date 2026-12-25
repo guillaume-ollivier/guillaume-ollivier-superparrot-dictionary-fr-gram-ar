@@ -9,7 +9,7 @@ lang: ar
 | --- | --- | --- |
 | *مُهَنْدِسٌ* | *مُهَنْدِسُونَ* _muhandisūna_ | *مُهَنْدِسِينَ* _muhandisīna_ |
 | *مُعَلِّمٌ* | *مُعَلِّمُونَ* _muʿallimūna_ | *مُعَلِّمِينَ* _muʿallimīna_ |
-| *مُسْلِمٌ* | *مُسْلِمُونَ* | *مُسْلِمِينَ* |
+| *مُسْلِمٌ* | *مُسْلِمُونَ* _muslimūna_ | *مُسْلِمِينَ* _muslimīna_ |
 
 **2** On l'appelle « sain » parce que le mot reste intact : on ne fait qu'ajouter.
 
@@ -17,4 +17,4 @@ lang: ar
 > _al-muʿallimūna fī l-madrasati._
 > Les instituteurs sont à l'école.
 
-**3** Les adjectifs qualifiant des hommes prennent aussi ce pluriel : *مُتْعَبُونَ* (fatigués).
+**3** Beaucoup d'adjectifs qualifiant des hommes, surtout les participes, prennent aussi ce pluriel : *مُتْعَبُونَ* (fatigués) ; d'autres ont un pluriel brisé (§8.4).

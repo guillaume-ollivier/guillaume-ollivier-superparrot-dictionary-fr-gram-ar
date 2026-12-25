@@ -7,12 +7,12 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Les voyageurs sont arrivés}{type=affix§.}
-;;answer;;;;{?1§وصل المسافرون}{type=affix§.}
+;;answer;;;;{?1§{وصل المسافرون|المسافرون وصلوا}}{type=affix§.}
 ;2;question;;;;{?1§Les voyageuses sont arrivées}{type=affix§.}
-;;answer;;;;{?1§وصلت المسافرات}{type=affix§.}
+;;answer;;;;{?1§{وصلت المسافرات|المسافرات وصلن}}{type=affix§.}
 ;3;question;;;;{?1§Les avions sont arrivés}{type=affix§.}
-;;answer;;;;{?1§وصلت الطائرات}{type=affix§.}
+;;answer;;;;{?1§{وصلت الطائرات|الطائرات وصلت}}{type=affix§.}
 ;4;question;;;;{?1§Les voyageurs, ils sont arrivés}{type=affix§.}
 ;;answer;;;;{?1§المسافرون وصلوا}{type=affix§.}
 ;5;question;;;;{?1§Les étudiantes ont écrit}{type=affix§.}
-;;answer;;;;{?1§كتبت الطالبات}{type=affix§.}
+;;answer;;;;{?1§{كتبت الطالبات|الطالبات كتبن}}{type=affix§.}

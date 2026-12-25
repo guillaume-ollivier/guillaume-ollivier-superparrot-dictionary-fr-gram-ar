@@ -13,7 +13,9 @@ lang: ar
 | *ظَلَّ* | rester | *ظَلَّ صَامِتًا* (il est resté silencieux) |
 | *لَيْسَ* | ne pas être | (§20.2) |
 
-**2** *مَا زَالَ* / *لَا يَزَالُ* « toujours, encore » se construit aussi avec un inaccompli :
+*صَارَ* et *أَصْبَحَ* s'emploient indifféremment au sens de « devenir ».
+
+**2** *مَا زَالَ* et *لَا يَزَالُ*, équivalents, « toujours, encore », se construisent aussi avec un inaccompli :
 
 > *مَا زَالَ يَعْمَلُ فِي البَنْكِ.*
 > _mā zāla yaʿmalu fī l-banki._

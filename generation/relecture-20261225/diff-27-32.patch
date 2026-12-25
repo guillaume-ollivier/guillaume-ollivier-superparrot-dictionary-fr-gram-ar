@@ -1,0 +1,564 @@
+diff -ruN generation/relecture-20261225/avant/cours/27-al-jidr-wal-wazn/03-0119-al-mujam.md resources/cours/27-al-jidr-wal-wazn/03-0119-al-mujam.md
+--- generation/relecture-20261225/avant/cours/27-al-jidr-wal-wazn/03-0119-al-mujam.md	2026-11-10 17:15:49
++++ resources/cours/27-al-jidr-wal-wazn/03-0119-al-mujam.md	2026-12-25 08:05:08
+@@ -5,15 +5,15 @@
+ 
+ **1** Les dictionnaires classiques sont rangés **par racine** : pour trouver *مَكْتَبَة*, on cherche _ك ت ب_.
+ 
+-**2** Il faut donc retirer les lettres **ajoutées** (préfixes, suffixes, voyelles longues de schème). Elles sont toutes dans le mot mnémotechnique *سَأَلْتُمُونِيهَا* : _س أ ل ت م و ن ي ه ا_.
++**2** Il faut donc retirer les lettres **ajoutées** (préfixes, suffixes, voyelles longues de schème). Elles sont toutes dans le mot mnémotechnique *سَأَلْتُمُونِيهَا* : _س أ ل ت م و ن ي ه ا_ — mais ces lettres peuvent aussi appartenir à la racine (*سَأَلَ*, *عَلِمَ*), et le redoublement d'une consonne de la racine (_šadda_ de la forme II, §28.1) est lui aussi un ajout.
+ 
+ | mot | lettres ajoutées | racine |
+ | --- | --- | --- |
+ | *اِسْتِقْبَال* (accueil) | _ا س ت ا_ | _ق ب ل_ |
+-| *مُسْتَشْفَى* (hôpital) | _م س ت ى_ | _ش ف ي_ |
++| *مُسْتَشْفَى* (hôpital) | _م س ت_ (le _ى_ final est le _ي_ de la racine) | _ش ف ي_ |
+ | *مَطَار* (aéroport) | _م_ (le _ā_ cache le _ي_) | _ط ي ر_ |
+ 
+-**3** Attention aux racines faibles (§30.1, §31.1) : une lettre _و_ ou _ي_ de la racine peut se cacher dans un _ā_.
++**3** Attention aux racines faibles : une lettre _و_ ou _ي_ de la racine peut disparaître (§30.1) ou se cacher dans un _ā_ (§30.2, §31.1).
+ 
+ > *أَبْحَثُ عَنِ الكَلِمَةِ فِي القَامُوسِ.*
+ > _ʾabḥaṯu ʿani l-kalimati fī l-qāmūsi._
+diff -ruN generation/relecture-20261225/avant/exercises/27-al-jidr-wal-wazn/02-0118-awzan-al-asma.csv exercises/27-al-jidr-wal-wazn/02-0118-awzan-al-asma.csv
+--- generation/relecture-20261225/avant/exercises/27-al-jidr-wal-wazn/02-0118-awzan-al-asma.csv	2026-10-11 20:48:31
++++ exercises/27-al-jidr-wal-wazn/02-0118-awzan-al-asma.csv	2026-12-25 08:06:46
+@@ -14,7 +14,7 @@
+ ;;answer;;;;{?1§ملعب}
+ ;4;question;;;;{?1§عرف ← مفعول}
+ ;;answer;;;;{?1§معروف}
+-;5;question;;;;{?1§خبز ← فعال}
++;5;question;;;;{?1§خبز ← فعّال}
+ ;;answer;;;;{?1§خباز}
+ ;6;question;;;;{?1§كتب ← فعالة}
+ ;;answer;;;;{?1§كتابة}
+diff -ruN generation/relecture-20261225/avant/exercises/27-al-jidr-wal-wazn/04-0120-ar-rubai.csv exercises/27-al-jidr-wal-wazn/04-0120-ar-rubai.csv
+--- generation/relecture-20261225/avant/exercises/27-al-jidr-wal-wazn/04-0120-ar-rubai.csv	2026-10-11 20:48:31
++++ exercises/27-al-jidr-wal-wazn/04-0120-ar-rubai.csv	2026-12-25 08:06:46
+@@ -18,8 +18,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je traduis le texte}{type=affix§.}
+-;;answer;;;;{?1§{أترجم النص|اترجم النص}}{type=affix§.}
++;;answer;;;;{?1§{أترجم النص|اترجم النص|أنا أترجم النص|انا اترجم النص}}{type=affix§.}
+ ;2;question;;;;{?1§Il a traduit le livre}{type=affix§.}
+-;;answer;;;;{?1§ترجم الكتاب}{type=affix§.}
++;;answer;;;;{?1§{ترجم الكتاب|هو ترجم الكتاب}}{type=affix§.}
+ ;3;question;;;;{?1§un séisme}
+ ;;answer;;;;{?1§زلزال}
+diff -ruN generation/relecture-20261225/avant/cours/28-al-awzan-2-4/01-0121-fa-ala.md resources/cours/28-al-awzan-2-4/01-0121-fa-ala.md
+--- generation/relecture-20261225/avant/cours/28-al-awzan-2-4/01-0121-fa-ala.md	2026-11-10 17:15:49
++++ resources/cours/28-al-awzan-2-4/01-0121-fa-ala.md	2026-12-25 08:05:08
+@@ -3,7 +3,7 @@
+ ---
+ # Forme II : _faʿʿala_
+ 
+-**1** Le verbe simple (forme I) peut être modifié selon dix schèmes, numérotés par les grammairiens européens. La **forme II** double la 2ᵉ consonne (_šadda_) :
++**1** Le verbe simple (forme I) a des formes **dérivées**, que les grammairiens européens numérotent de II à X (les formes XI à XV existent, mais sont rares). La **forme II** double la 2ᵉ consonne (_šadda_) :
+ 
+ | forme I | forme II |
+ | --- | --- |
+@@ -13,7 +13,7 @@
+ 
+ **2** Valeurs : **causatif** (faire faire) et **intensif** (faire beaucoup).
+ 
+-**3** Certains verbes n'existent qu'en forme II : *فَكَّرَ* (penser), *صَلَّى* (prier).
++**3** Certains verbes courants n'ont pas de forme I en usage : *فَكَّرَ* (penser, réfléchir), *صَلَّى* (prier).
+ 
+ > *عَلَّمَنِي أَبِي السِّبَاحَةَ.*
+ > _ʿallamanī ʾabī s-sibāḥata._
+diff -ruN generation/relecture-20261225/avant/cours/28-al-awzan-2-4/03-0123-afala.md resources/cours/28-al-awzan-2-4/03-0123-afala.md
+--- generation/relecture-20261225/avant/cours/28-al-awzan-2-4/03-0123-afala.md	2026-11-10 17:15:49
++++ resources/cours/28-al-awzan-2-4/03-0123-afala.md	2026-12-25 08:05:08
+@@ -11,10 +11,10 @@
+ | *جَلَسَ* (s'asseoir) | *أَجْلَسَ* (faire asseoir) |
+ | *عَلِمَ* (savoir) | *أَعْلَمَ* (informer) |
+ 
+-**2** Verbes fréquents : *أَرْسَلَ* (envoyer), *أَغْلَقَ* (fermer), *أَحَبَّ* (aimer), *أَصْبَحَ* (devenir), *أَكْمَلَ* (achever).
++**2** Verbes fréquents : *أَرْسَلَ* (envoyer), *أَغْلَقَ* (fermer), *أَحَبَّ* (aimer), *أَصْبَحَ* (devenir), *أَكْمَلَ* (achever), *أَنْهَى* (terminer ; *أَنْهَيْنَا* : nous avons terminé, §31.1).
+ 
+ > *أَخْرَجَ المِفْتَاحَ مِنْ جَيْبِهِ.*
+ > _ʾaḫraǧa l-miftāḥa min ǧaybihi._
+ > Il a sorti la clé de sa poche.
+ 
+-**3** La _hamza_ de forme IV est stable : elle s'écrit _أ_ (et se tape ainsi).
++**3** La _hamza_ de forme IV est une _hamza_ de coupure : elle se prononce même après un mot (*وَأَخْرَجَ* _wa-ʾaḫraǧa_) et s'écrit _أ_ (et se tape ainsi) à l'accompli et à l'impératif ; elle disparaît à l'inaccompli (§28.4).
+diff -ruN generation/relecture-20261225/avant/exercises/28-al-awzan-2-4/01-0121-fa-ala.csv exercises/28-al-awzan-2-4/01-0121-fa-ala.csv
+--- generation/relecture-20261225/avant/exercises/28-al-awzan-2-4/01-0121-fa-ala.csv	2026-10-11 20:48:31
++++ exercises/28-al-awzan-2-4/01-0121-fa-ala.csv	2026-12-25 08:06:46
+@@ -7,10 +7,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Il a enseigné l'arabe}{type=affix§.}
+-;;answer;;;;{?1§درس العربية}{type=affix§.}
++;;answer;;;;{?1§{درس العربية|درس اللغة العربية|علم العربية|علم اللغة العربية|هو درس العربية|هو درس اللغة العربية|هو علم العربية|هو علم اللغة العربية}}{type=affix§.}
+ ;2;question;;;;{?1§Mon père m'a appris à nager}{type=affix§.}
+-;;answer;;;;{?1§{علمني أبي السباحة|علمني ابي السباحة}}{type=affix§.}
+-;3;question;;;;{?1§J'ai pensé}{type=affix§.}
+-;;answer;;;;{?1§فكرت}{type=affix§.}
++;;answer;;;;{?1§{علمني أبي السباحة|علمني ابي السباحة|أبي علمني السباحة|ابي علمني السباحة}}{type=affix§.}
++;3;question;;;;{?1§J'ai réfléchi}{type=affix§.}
++;;answer;;;;{?1§{فكرت|أنا فكرت|انا فكرت}}{type=affix§.}
+ ;4;question;;;;{?1§Elle a brisé le verre}{type=affix§.}
+-;;answer;;;;{?1§{كسرت الكأس|كسرت الكاس}}{type=affix§.}
++;;answer;;;;{?1§{كسرت الكأس|كسرت الكاس|هي كسرت الكأس|هي كسرت الكاس}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/28-al-awzan-2-4/02-0122-faala.csv exercises/28-al-awzan-2-4/02-0122-faala.csv
+--- generation/relecture-20261225/avant/exercises/28-al-awzan-2-4/02-0122-faala.csv	2026-10-11 20:48:31
++++ exercises/28-al-awzan-2-4/02-0122-faala.csv	2026-12-25 08:06:46
+@@ -7,10 +7,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§J'ai aidé mon ami}{type=affix§.}
+-;;answer;;;;{?1§ساعدت صديقي}{type=affix§.}
++;;answer;;;;{?1§{ساعدت صديقي|أنا ساعدت صديقي|انا ساعدت صديقي}}{type=affix§.}
+ ;2;question;;;;{?1§Il a essayé}{type=affix§.}
+-;;answer;;;;{?1§حاول}{type=affix§.}
++;;answer;;;;{?1§{حاول|هو حاول}}{type=affix§.}
+ ;3;question;;;;{?1§Nous avons regardé le film}{type=affix§.}
+-;;answer;;;;{?1§شاهدنا الفيلم}{type=affix§.}
++;;answer;;;;{?1§{شاهدنا الفيلم|نحن شاهدنا الفيلم}}{type=affix§.}
+ ;4;question;;;;{?1§Ils ont discuté du problème}{type=affix§.}
+-;;answer;;;;{?1§ناقشوا المشكلة}{type=affix§.}
++;;answer;;;;{?1§{ناقشوا المشكلة|هم ناقشوا المشكلة}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/28-al-awzan-2-4/03-0123-afala.csv exercises/28-al-awzan-2-4/03-0123-afala.csv
+--- generation/relecture-20261225/avant/exercises/28-al-awzan-2-4/03-0123-afala.csv	2026-10-11 20:48:31
++++ exercises/28-al-awzan-2-4/03-0123-afala.csv	2026-12-25 08:06:46
+@@ -7,10 +7,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Il a sorti la clé}{type=affix§.}
+-;;answer;;;;{?1§{أخرج المفتاح|اخرج المفتاح}}{type=affix§.}
++;;answer;;;;{?1§{أخرج المفتاح|اخرج المفتاح|هو أخرج المفتاح|هو اخرج المفتاح}}{type=affix§.}
+ ;2;question;;;;{?1§J'ai envoyé la lettre}{type=affix§.}
+-;;answer;;;;{?1§{أرسلت الرسالة|ارسلت الرسالة}}{type=affix§.}
++;;answer;;;;{?1§{أرسلت الرسالة|ارسلت الرسالة|أنا أرسلت الرسالة|انا ارسلت الرسالة}}{type=affix§.}
+ ;3;question;;;;{?1§Elle a fermé la porte}{type=affix§.}
+-;;answer;;;;{?1§{أغلقت الباب|اغلقت الباب}}{type=affix§.}
++;;answer;;;;{?1§{أغلقت الباب|اغلقت الباب|هي أغلقت الباب|هي اغلقت الباب}}{type=affix§.}
+ ;4;question;;;;{?1§Nous avons terminé le travail}{type=affix§.}
+-;;answer;;;;{?1§{أكملنا العمل|اكملنا العمل}}{type=affix§.}
++;;answer;;;;{?1§{أكملنا العمل|اكملنا العمل|أنهينا العمل|انهينا العمل|نحن أكملنا العمل|نحن اكملنا العمل|نحن أنهينا العمل|نحن انهينا العمل}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/28-al-awzan-2-4/04-0124-mudari-2-4.csv exercises/28-al-awzan-2-4/04-0124-mudari-2-4.csv
+--- generation/relecture-20261225/avant/exercises/28-al-awzan-2-4/04-0124-mudari-2-4.csv	2026-10-15 14:57:43
++++ exercises/28-al-awzan-2-4/04-0124-mudari-2-4.csv	2026-12-25 08:06:46
+@@ -28,8 +28,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Mon père enseigne à l'université}{type=affix§.}
+-;;answer;;;;{?1§{يدرس أبي في الجامعة|يدرس ابي في الجامعة}}{type=affix§.}
++;;answer;;;;{?1§{يدرس أبي في الجامعة|يدرس ابي في الجامعة|أبي يدرس في الجامعة|ابي يدرس في الجامعة}}{type=affix§.}
+ ;2;question;;;;{?1§J'envoie une lettre}{type=affix§.}
+-;;answer;;;;{?1§{أرسل رسالة|ارسل رسالة}}{type=affix§.}
++;;answer;;;;{?1§{أرسل رسالة|ارسل رسالة|أنا أرسل رسالة|انا ارسل رسالة}}{type=affix§.}
+ ;3;question;;;;{?1§Nous voyageons demain}{type=affix§.}
+-;;answer;;;;{?1§نسافر غدا}{type=affix§.}
++;;answer;;;;{?1§{نسافر غدا|سنسافر غدا|سوف نسافر غدا|نحن نسافر غدا|نحن سنسافر غدا|نحن سوف نسافر غدا}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/29-al-awzan-5-10/01-0125-tafaala.md resources/cours/29-al-awzan-5-10/01-0125-tafaala.md
+--- generation/relecture-20261225/avant/cours/29-al-awzan-5-10/01-0125-tafaala.md	2026-11-10 17:15:49
++++ resources/cours/29-al-awzan-5-10/01-0125-tafaala.md	2026-12-25 08:05:17
+@@ -3,7 +3,7 @@
+ ---
+ # Forme V : _tafaʿʿala_
+ 
+-**1** La forme V = *تَـ* + forme II. Elle est le **réfléchi** de la forme II : on fait l'action sur soi-même.
++**1** La forme V = *تَـ* + forme II. Elle est le plus souvent le **réfléchi** de la forme II : l'action revient sur le sujet (on la fait sur soi-même, ou on la subit).
+ 
+ | forme II | forme V |
+ | --- | --- |
+@@ -11,7 +11,7 @@
+ | *كَلَّمَ* (parler à qqn) | *تَكَلَّمَ* (parler) |
+ | *أَخَّرَ* (retarder) | *تَأَخَّرَ* (être en retard) |
+ 
+-**2** Inaccompli : préfixe en _a_, toutes les voyelles en _a_ : *يَتَعَلَّمُ* _yataʿallamu_.
++**2** Inaccompli : préfixe en _a_, toutes les voyelles du radical en _a_ : *يَتَعَلَّمُ* _yataʿallamu_.
+ 
+ > *أَتَعَلَّمُ العَرَبِيَّةَ مُنْذُ سَنَةٍ.*
+ > _ʾataʿallamu l-ʿarabiyyata munḏu sanatin._
+@@ -19,4 +19,6 @@
+ 
+ > *هَلْ تَتَكَلَّمِينَ الفَرَنْسِيَّةَ؟*
+ > _hal tatakallamīna l-faransiyyata?_
+-> Parles-tu français ?
++> Parles-tu français ? (à une femme)
++
++**3** « Être en retard » se dit avec l'accompli, *تَأَخَّرَ القِطَارُ* (le train est en retard, litt. a pris du retard), ou avec le participe (§32.3) : *القِطَارُ مُتَأَخِّرٌ*.
+diff -ruN generation/relecture-20261225/avant/cours/29-al-awzan-5-10/03-0127-infaala.md resources/cours/29-al-awzan-5-10/03-0127-infaala.md
+--- generation/relecture-20261225/avant/cours/29-al-awzan-5-10/03-0127-infaala.md	2026-11-10 17:15:49
++++ resources/cours/29-al-awzan-5-10/03-0127-infaala.md	2026-12-25 08:05:27
+@@ -17,4 +17,4 @@
+ > _inqaṭaʿati l-kahrabāʾu._
+ > L'électricité a été coupée.
+ 
+-**3** On l'emploie souvent à la place du passif (§36.4). Elle n'a jamais de complément d'objet.
++**3** On l'emploie souvent à la place du passif (§36.4). Elle est intransitive : pas de complément d'objet direct.
+diff -ruN generation/relecture-20261225/avant/cours/29-al-awzan-5-10/04-0128-iftaala.md resources/cours/29-al-awzan-5-10/04-0128-iftaala.md
+--- generation/relecture-20261225/avant/cours/29-al-awzan-5-10/04-0128-iftaala.md	2026-11-10 17:15:49
++++ resources/cours/29-al-awzan-5-10/04-0128-iftaala.md	2026-12-25 08:05:27
+@@ -8,12 +8,13 @@
+ | forme I | forme VIII |
+ | --- | --- |
+ | *جَمَعَ* (rassembler) | *اِجْتَمَعَ* (se réunir) |
+-| *سَمِعَ* (entendre) | *اِسْتَمَعَ* (écouter attentivement) |
++| *سَمِعَ* (entendre) | *اِسْتَمَعَ إِلَى* ou *لِـ* (écouter attentivement) |
+ | *نَظَرَ* (regarder) | *اِنْتَظَرَ* (attendre) |
+ 
+ **2** Le _ت_ s'assimile après certaines consonnes :
+-- après _ص ض ط ظ_, il devient _ط_ : *اِصْطَدَمَ* (heurter) ;
+-- après _د ذ ز_, il devient _د_ : *اِزْدَحَمَ* (être encombré).
++- après _ص ض ط ظ_, il devient _ط_ : *اِصْطَدَمَ بِـ* (heurter) ;
++- après _د ز_ (et souvent _ذ_), il devient _د_ : *اِزْدَحَمَ* (être encombré) ;
++- une 1ʳᵉ consonne _و_ se fond avec lui en _تّ_ : *اِتَّصَلَ* (contacter).
+ 
+ **3** Inaccompli : *يَجْتَمِعُ* _yaǧtamiʿu_.
+ 
+diff -ruN generation/relecture-20261225/avant/cours/29-al-awzan-5-10/06-0130-jadwal-al-awzan.md resources/cours/29-al-awzan-5-10/06-0130-jadwal-al-awzan.md
+--- generation/relecture-20261225/avant/cours/29-al-awzan-5-10/06-0130-jadwal-al-awzan.md	2026-11-10 17:15:49
++++ resources/cours/29-al-awzan-5-10/06-0130-jadwal-al-awzan.md	2026-12-25 08:05:27
+@@ -7,7 +7,7 @@
+ 
+ | forme | accompli | inaccompli | nom verbal |
+ | --- | --- | --- | --- |
+-| I | *فَعَلَ* | *يَفْعَلُ* | (variable) (§32.1) |
++| I | *فَعَلَ* | *يَفْعَلُ* / *يَفْعِلُ* / *يَفْعُلُ* | (variable) (§32.1) |
+ | II | *فَعَّلَ* | *يُفَعِّلُ* | *تَفْعِيل* |
+ | III | *فَاعَلَ* | *يُفَاعِلُ* | *مُفَاعَلَة* |
+ | IV | *أَفْعَلَ* | *يُفْعِلُ* | *إِفْعَال* |
+diff -ruN generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/01-0125-tafaala.csv exercises/29-al-awzan-5-10/01-0125-tafaala.csv
+--- generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/01-0125-tafaala.csv	2026-10-11 20:48:31
++++ exercises/29-al-awzan-5-10/01-0125-tafaala.csv	2026-12-25 08:06:46
+@@ -7,12 +7,12 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§J'apprends l'arabe}{type=affix§.}
+-;;answer;;;;{?1§{أتعلم العربية|اتعلم العربية}}{type=affix§.}
+-;2;question;;;;{?1§Parles-tu français ? (à une femme)}
+-;;answer;;;;{?1§هل تتكلمين الفرنسية}{type=affix§؟}
++;;answer;;;;{?1§{أتعلم العربية|اتعلم العربية|أتعلم اللغة العربية|اتعلم اللغة العربية|أنا أتعلم العربية|انا اتعلم العربية|أنا أتعلم اللغة العربية|انا اتعلم اللغة العربية}}{type=affix§.}
++;2;question;;;;{?1§Parles-tu français}{type=affix§?}{type=clue§à une femme}
++;;answer;;;;{?1§{هل تتكلمين الفرنسية|هل تتكلمين اللغة الفرنسية|أتتكلمين الفرنسية|اتتكلمين الفرنسية|أتتكلمين اللغة الفرنسية|اتتكلمين اللغة الفرنسية|هل أنت تتكلمين الفرنسية|هل انت تتكلمين الفرنسية|هل أنت تتكلمين اللغة الفرنسية|هل انت تتكلمين اللغة الفرنسية}}{type=affix§؟}
+ ;3;question;;;;{?1§Le train est en retard}{type=affix§.}
+-;;answer;;;;{?1§{تأخر القطار|تاخر القطار|القطار متأخر|القطار متاخر}}{type=affix§.}
++;;answer;;;;{?1§{تأخر القطار|تاخر القطار|القطار تأخر|القطار تاخر|القطار متأخر|القطار متاخر}}{type=affix§.}
+ ;4;question;;;;{?1§Il a appris à nager}{type=affix§.}
+-;;answer;;;;{?1§تعلم السباحة}{type=affix§.}
++;;answer;;;;{?1§{تعلم السباحة|هو تعلم السباحة}}{type=affix§.}
+ ;5;question;;;;{?1§Nous parlons arabe}{type=affix§.}
+-;;answer;;;;{?1§نتكلم العربية}{type=affix§.}
++;;answer;;;;{?1§{نتكلم العربية|نتكلم اللغة العربية|نحن نتكلم العربية|نحن نتكلم اللغة العربية}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/02-0126-tafaala-6.csv exercises/29-al-awzan-5-10/02-0126-tafaala-6.csv
+--- generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/02-0126-tafaala-6.csv	2026-10-11 20:48:31
++++ exercises/29-al-awzan-5-10/02-0126-tafaala-6.csv	2026-12-25 08:06:46
+@@ -7,10 +7,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Les étudiants ont coopéré}{type=affix§.}
+-;;answer;;;;{?1§تعاون الطلاب}{type=affix§.}
++;;answer;;;;{?1§{تعاون الطلاب|الطلاب تعاونوا}}{type=affix§.}
+ ;2;question;;;;{?1§Nous nous sommes rencontrés à la gare}{type=affix§.}
+-;;answer;;;;{?1§تقابلنا في المحطة}{type=affix§.}
++;;answer;;;;{?1§{تقابلنا في المحطة|نحن تقابلنا في المحطة}}{type=affix§.}
+ ;3;question;;;;{?1§Nous déjeunons à une heure}{type=affix§.}
+-;;answer;;;;{?1§نتناول الغداء في الواحدة}{type=affix§.}
++;;answer;;;;{?1§{نتناول الغداء في الواحدة|نتناول الغداء في الساعة الواحدة|نحن نتناول الغداء في الواحدة|نحن نتناول الغداء في الساعة الواحدة}}{type=affix§.}
+ ;4;question;;;;{?1§Ils s'écrivent}{type=affix§.}
+-;;answer;;;;{?1§يتكاتبون}{type=affix§.}
++;;answer;;;;{?1§{يتكاتبون|هم يتكاتبون}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/03-0127-infaala.csv exercises/29-al-awzan-5-10/03-0127-infaala.csv
+--- generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/03-0127-infaala.csv	2026-10-11 20:48:31
++++ exercises/29-al-awzan-5-10/03-0127-infaala.csv	2026-12-25 08:06:46
+@@ -7,8 +7,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Le verre s'est cassé}{type=affix§.}
+-;;answer;;;;{?1§{انكسرت الكأس|انكسرت الكاس}}{type=affix§.}
++;;answer;;;;{?1§{انكسرت الكأس|انكسرت الكاس|الكأس انكسرت|الكاس انكسرت}}{type=affix§.}
+ ;2;question;;;;{?1§La porte s'est ouverte}{type=affix§.}
+-;;answer;;;;{?1§انفتح الباب}{type=affix§.}
++;;answer;;;;{?1§{انفتح الباب|الباب انفتح}}{type=affix§.}
+ ;3;question;;;;{?1§L'électricité a été coupée}{type=affix§.}
+-;;answer;;;;{?1§انقطعت الكهرباء}{type=affix§.}
++;;answer;;;;{?1§{انقطعت الكهرباء|الكهرباء انقطعت}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/04-0128-iftaala.csv exercises/29-al-awzan-5-10/04-0128-iftaala.csv
+--- generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/04-0128-iftaala.csv	2026-10-11 20:48:31
++++ exercises/29-al-awzan-5-10/04-0128-iftaala.csv	2026-12-25 08:06:46
+@@ -7,10 +7,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Les ministres se sont réunis hier}{type=affix§.}
+-;;answer;;;;{?1§{اجتمع الوزراء أمس|اجتمع الوزراء امس}}{type=affix§.}
++;;answer;;;;{?1§{اجتمع الوزراء أمس|اجتمع الوزراء امس|الوزراء اجتمعوا أمس|الوزراء اجتمعوا امس}}{type=affix§.}
+ ;2;question;;;;{?1§J'écoute la radio}{type=affix§.}
+-;;answer;;;;{?1§{أستمع إلى الراديو|استمع الى الراديو|أستمع إلى المذياع|استمع الى المذياع}}{type=affix§.}
++;;answer;;;;{?1§{أستمع إلى الراديو|استمع الى الراديو|أستمع إلى المذياع|استمع الى المذياع|أستمع للراديو|استمع للراديو|أستمع للمذياع|استمع للمذياع|أنا أستمع إلى الراديو|انا استمع الى الراديو|أنا أستمع إلى المذياع|انا استمع الى المذياع|أنا أستمع للراديو|انا استمع للراديو|أنا أستمع للمذياع|انا استمع للمذياع}}{type=affix§.}
+ ;3;question;;;;{?1§La rue est encombrée}{type=affix§.}
+ ;;answer;;;;{?1§الشارع مزدحم}{type=affix§.}
+ ;4;question;;;;{?1§La voiture a heurté un arbre}{type=affix§.}
+-;;answer;;;;{?1§اصطدمت السيارة بشجرة}{type=affix§.}
++;;answer;;;;{?1§{اصطدمت السيارة بشجرة|السيارة اصطدمت بشجرة}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/05-0129-istafala.csv exercises/29-al-awzan-5-10/05-0129-istafala.csv
+--- generation/relecture-20261225/avant/exercises/29-al-awzan-5-10/05-0129-istafala.csv	2026-10-11 20:48:31
++++ exercises/29-al-awzan-5-10/05-0129-istafala.csv	2026-12-25 08:06:46
+@@ -7,8 +7,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Nous utilisons l'ordinateur}{type=affix§.}
+-;;answer;;;;{?1§{نستعمل الحاسوب|نستخدم الحاسوب}}{type=affix§.}
++;;answer;;;;{?1§{نستعمل الحاسوب|نستخدم الحاسوب|نستعمل الكمبيوتر|نستخدم الكمبيوتر|نحن نستعمل الحاسوب|نحن نستخدم الحاسوب|نحن نستعمل الكمبيوتر|نحن نستخدم الكمبيوتر}}{type=affix§.}
+ ;2;question;;;;{?1§Il a accueilli les invités}{type=affix§.}
+-;;answer;;;;{?1§استقبل الضيوف}{type=affix§.}
++;;answer;;;;{?1§{استقبل الضيوف|هو استقبل الضيوف}}{type=affix§.}
+ ;3;question;;;;{?1§J'utilise un stylo}{type=affix§.}
+-;;answer;;;;{?1§{أستعمل قلما|استعمل قلما|أستخدم قلما|استخدم قلما}}{type=affix§.}
++;;answer;;;;{?1§{أستعمل قلما|استعمل قلما|أستخدم قلما|استخدم قلما|أنا أستعمل قلما|انا استعمل قلما|أنا أستخدم قلما|انا استخدم قلما}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/30-al-afal-al-mutalla-1/01-0131-al-mithal.md resources/cours/30-al-afal-al-mutalla-1/01-0131-al-mithal.md
+--- generation/relecture-20261225/avant/cours/30-al-afal-al-mutalla-1/01-0131-al-mithal.md	2026-11-10 17:15:49
++++ resources/cours/30-al-afal-al-mutalla-1/01-0131-al-mithal.md	2026-12-25 08:05:47
+@@ -3,7 +3,7 @@
+ ---
+ # Les verbes assimilés (1ʳᵉ consonne _و_)
+ 
+-**1** Une racine contenant _و_ ou _ي_ est dite **faible** : ces lettres se transforment ou disparaissent. Quand la **1ʳᵉ** consonne est _و_, elle **tombe à l'inaccompli** :
++**1** Une racine contenant _و_ ou _ي_ est dite **faible** : ces lettres peuvent se transformer ou disparaître. Quand la **1ʳᵉ** consonne est _و_, elle **tombe à l'inaccompli** de la forme I — toujours quand le radical est en _i_ (*يَصِلُ*), souvent quand il est en _a_ (*يَضَعُ*), avec quelques exceptions (*وَجِلَ يَوْجَلُ*, avoir peur) :
+ 
+ | accompli | inaccompli | impératif |
+ | --- | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/30-al-afal-al-mutalla-1/02-0132-al-ajwaf-al-madi.md resources/cours/30-al-afal-al-mutalla-1/02-0132-al-ajwaf-al-madi.md
+--- generation/relecture-20261225/avant/cours/30-al-afal-al-mutalla-1/02-0132-al-ajwaf-al-madi.md	2026-11-10 17:15:49
++++ resources/cours/30-al-afal-al-mutalla-1/02-0132-al-ajwaf-al-madi.md	2026-12-25 08:05:47
+@@ -3,7 +3,7 @@
+ ---
+ # Les verbes concaves : l'accompli
+ 
+-**1** Quand la consonne **médiane** est _و_ ou _ي_, elle devient _ā_ à la 3ᵉ personne : *قَالَ* (dire, racine _q-w-l_), *بَاعَ* (vendre, _b-y-ʿ_), *نَامَ* (dormir, _n-w-m_).
++**1** Quand la consonne **médiane** est _و_ ou _ي_, elle devient _ā_ à la 3ᵉ personne (sauf au féminin pluriel, *قُلْنَ*) : *قَالَ* (dire, racine _q-w-l_), *بَاعَ* (vendre, _b-y-ʿ_), *نَامَ* (dormir, _n-w-m_).
+ 
+ **2** Devant un suffixe consonantique (_-tu_, _-ta_, _-nā_…), le _ā_ devient voyelle **brève** :
+ - _u_ pour les racines en _و_ : *قُلْتُ* (j'ai dit), *زُرْتُ* (j'ai visité) ;
+diff -ruN generation/relecture-20261225/avant/cours/30-al-afal-al-mutalla-1/04-0134-al-ajwaf-al-majzum.md resources/cours/30-al-afal-al-mutalla-1/04-0134-al-ajwaf-al-majzum.md
+--- generation/relecture-20261225/avant/cours/30-al-afal-al-mutalla-1/04-0134-al-ajwaf-al-majzum.md	2026-11-10 17:15:49
++++ resources/cours/30-al-afal-al-mutalla-1/04-0134-al-ajwaf-al-majzum.md	2026-12-25 08:05:47
+@@ -3,7 +3,7 @@
+ ---
+ # Concaves : apocopé et impératif
+ 
+-**1** Quand la dernière consonne prend le _sukūn_, la voyelle longue se **raccourcit** (une syllabe ne peut pas être longue et fermée) :
++**1** Quand la dernière consonne prend le _sukūn_, la voyelle longue se **raccourcit** (l'arabe évite une voyelle longue dans une syllabe fermée) :
+ 
+ | inaccompli | apocopé | impératif |
+ | --- | --- | --- |
+diff -ruN generation/relecture-20261225/avant/exercises/30-al-afal-al-mutalla-1/01-0131-al-mithal.csv exercises/30-al-afal-al-mutalla-1/01-0131-al-mithal.csv
+--- generation/relecture-20261225/avant/exercises/30-al-afal-al-mutalla-1/01-0131-al-mithal.csv	2026-10-15 14:57:43
++++ exercises/30-al-afal-al-mutalla-1/01-0131-al-mithal.csv	2026-12-25 08:06:46
+@@ -25,7 +25,7 @@
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Quand le train arrive-t-il}{type=affix§?}
+ ;;answer;;;;{?1§متى يصل القطار}{type=affix§؟}
+-;2;question;;;;{?1§Pose le livre sur la table}{type=affix§!}
++;2;question;;;;{?1§Pose le livre sur la table}{type=affix§!}{type=clue§à un homme}
+ ;;answer;;;;{?1§ضع الكتاب على الطاولة}{type=affix§!}
+ ;3;question;;;;{?1§Je ne trouve pas la clé}{type=affix§.}
+-;;answer;;;;{?1§{لا أجد المفتاح|لا اجد المفتاح}}{type=affix§.}
++;;answer;;;;{?1§{لا أجد المفتاح|لا اجد المفتاح|أنا لا أجد المفتاح|انا لا اجد المفتاح}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/30-al-afal-al-mutalla-1/04-0134-al-ajwaf-al-majzum.csv exercises/30-al-afal-al-mutalla-1/04-0134-al-ajwaf-al-majzum.csv
+--- generation/relecture-20261225/avant/exercises/30-al-afal-al-mutalla-1/04-0134-al-ajwaf-al-majzum.csv	2026-10-11 20:48:31
++++ exercises/30-al-afal-al-mutalla-1/04-0134-al-ajwaf-al-majzum.csv	2026-12-25 08:06:46
+@@ -6,15 +6,15 @@
+ ;;categories;;;;niv-b1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§Dis ! (à un homme)}
++;1;question;;;;{?1§Dis}{type=affix§!}{type=clue§à un homme}
+ ;;answer;;;;{?1§قل}{type=affix§!}
+-;2;question;;;;{?1§Dis ! (à une femme)}
++;2;question;;;;{?1§Dis}{type=affix§!}{type=clue§à une femme}
+ ;;answer;;;;{?1§قولي}{type=affix§!}
+-;3;question;;;;{?1§Il n'a pas dit}{type=affix§.}
+-;;answer;;;;{?1§لم يقل}{type=affix§.}
++;3;question;;;;{?1§Il n'a pas dit cela}{type=affix§.}
++;;answer;;;;{?1§{لم يقل ذلك|لم يقل هذا|هو لم يقل ذلك|هو لم يقل هذا}}{type=affix§.}
+ ;4;question;;;;{?1§Il n'était pas à la maison}{type=affix§.}
+-;;answer;;;;{?1§لم يكن في البيت}{type=affix§.}
+-;5;question;;;;{?1§Dors ! (à un homme)}
++;;answer;;;;{?1§{لم يكن في البيت|هو لم يكن في البيت}}{type=affix§.}
++;5;question;;;;{?1§Dors}{type=affix§!}{type=clue§à un homme}
+ ;;answer;;;;{?1§نم}{type=affix§!}
+ ;6;question;;;;{?1§Ils n'ont pas vendu la maison}{type=affix§.}
+-;;answer;;;;{?1§لم يبيعوا البيت}{type=affix§.}
++;;answer;;;;{?1§{لم يبيعوا البيت|هم لم يبيعوا البيت}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/31-al-afal-al-mutalla-2/02-0136-an-naqis-al-mudari.csv exercises/31-al-afal-al-mutalla-2/02-0136-an-naqis-al-mudari.csv
+--- generation/relecture-20261225/avant/exercises/31-al-afal-al-mutalla-2/02-0136-an-naqis-al-mudari.csv	2026-10-11 20:48:31
++++ exercises/31-al-afal-al-mutalla-2/02-0136-an-naqis-al-mudari.csv	2026-12-25 08:06:46
+@@ -7,14 +7,14 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§J'achète le pain}{type=affix§.}
+-;;answer;;;;{?1§{أشتري الخبز|اشتري الخبز}}{type=affix§.}
++;;answer;;;;{?1§{أشتري الخبز|اشتري الخبز|أنا أشتري الخبز|انا اشتري الخبز}}{type=affix§.}
+ ;2;question;;;;{?1§Il marche}{type=affix§.}
+-;;answer;;;;{?1§يمشي}{type=affix§.}
++;;answer;;;;{?1§{يمشي|هو يمشي}}{type=affix§.}
+ ;3;question;;;;{?1§Il n'a pas oublié}{type=affix§.}
+-;;answer;;;;{?1§لم ينس}{type=affix§.}
++;;answer;;;;{?1§{لم ينس|هو لم ينس}}{type=affix§.}
+ ;4;question;;;;{?1§Il n'a pas marché}{type=affix§.}
+-;;answer;;;;{?1§لم يمش}{type=affix§.}
+-;5;question;;;;{?1§Marche ! (à un homme)}
++;;answer;;;;{?1§{لم يمش|هو لم يمش}}{type=affix§.}
++;5;question;;;;{?1§Marche}{type=affix§!}{type=clue§à un homme}
+ ;;answer;;;;{?1§امش}{type=affix§!}
+-;6;question;;;;{?1§N'oublie pas ! (à un homme)}
++;6;question;;;;{?1§N'oublie pas}{type=affix§!}{type=clue§à un homme}
+ ;;answer;;;;{?1§لا تنس}{type=affix§!}
+diff -ruN generation/relecture-20261225/avant/exercises/31-al-afal-al-mutalla-2/04-0138-al-mahmuz.csv exercises/31-al-afal-al-mutalla-2/04-0138-al-mahmuz.csv
+--- generation/relecture-20261225/avant/exercises/31-al-afal-al-mutalla-2/04-0138-al-mahmuz.csv	2026-10-11 20:48:31
++++ exercises/31-al-afal-al-mutalla-2/04-0138-al-mahmuz.csv	2026-12-25 08:06:46
+@@ -7,14 +7,14 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§J'ai lu le livre}{type=affix§.}
+-;;answer;;;;{?1§{قرأت الكتاب|قرات الكتاب}}{type=affix§.}
++;;answer;;;;{?1§{قرأت الكتاب|قرات الكتاب|أنا قرأت الكتاب|انا قرات الكتاب}}{type=affix§.}
+ ;2;question;;;;{?1§Il lit le journal}{type=affix§.}
+-;;answer;;;;{?1§{يقرأ الجريدة|يقرا الجريدة}}{type=affix§.}
++;;answer;;;;{?1§{يقرأ الجريدة|يقرا الجريدة|هو يقرأ الجريدة|هو يقرا الجريدة}}{type=affix§.}
+ ;3;question;;;;{?1§Je mange}{type=affix§.}
+-;;answer;;;;{?1§{آكل|اكل}}{type=affix§.}
+-;4;question;;;;{?1§Lis ! (à un homme)}
++;;answer;;;;{?1§{آكل|اكل|أنا آكل|انا اكل}}{type=affix§.}
++;4;question;;;;{?1§Lis}{type=affix§!}{type=clue§à un homme}
+ ;;answer;;;;{?1§{اقرأ|اقرا}}{type=affix§!}
+ ;5;question;;;;{?1§Elle a posé une question}{type=affix§.}
+-;;answer;;;;{?1§{سألت سؤالا|سالت سؤالا}}{type=affix§.}
++;;answer;;;;{?1§{سألت سؤالا|سالت سؤالا|هي سألت سؤالا|هي سالت سؤالا}}{type=affix§.}
+ ;6;question;;;;{?1§Ils lisent}{type=affix§.}
+-;;answer;;;;{?1§{يقرؤون|يقرأون|يقراون}}{type=affix§.}
++;;answer;;;;{?1§{يقرؤون|يقرأون|يقراون|هم يقرؤون}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/31-al-afal-al-mutalla-2/05-0139-al-lafif.csv exercises/31-al-afal-al-mutalla-2/05-0139-al-lafif.csv
+--- generation/relecture-20261225/avant/exercises/31-al-afal-al-mutalla-2/05-0139-al-lafif.csv	2026-10-11 20:48:31
++++ exercises/31-al-afal-al-mutalla-2/05-0139-al-lafif.csv	2026-12-25 08:06:46
+@@ -7,12 +7,12 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je l'ai vu hier}{type=affix§.}
+-;;answer;;;;{?1§{رأيته أمس|رايته امس}}{type=affix§.}
++;;answer;;;;{?1§{رأيته أمس|رايته امس|أنا رأيته أمس|انا رايته امس}}{type=affix§.}
+ ;2;question;;;;{?1§Je vois la mer}{type=affix§.}
+-;;answer;;;;{?1§{أرى البحر|ارى البحر}}{type=affix§.}
++;;answer;;;;{?1§{أرى البحر|ارى البحر|أنا أرى البحر|انا ارى البحر}}{type=affix§.}
+ ;3;question;;;;{?1§Je suis venu}{type=affix§.}
+-;;answer;;;;{?1§جئت}{type=affix§.}
++;;answer;;;;{?1§{جئت|أتيت|اتيت|أنا جئت|انا جئت|أنا أتيت|انا اتيت}}{type=affix§.}
+ ;4;question;;;;{?1§Il n'est pas encore venu}{type=affix§.}
+-;;answer;;;;{?1§{لم يأت بعد|لم يات بعد}}{type=affix§.}
++;;answer;;;;{?1§{لم يأت بعد|لم يات بعد|لم يجئ بعد|لما يأت|لما يات|لما يجئ|هو لم يأت بعد|هو لم يات بعد|هو لم يجئ بعد}}{type=affix§.}
+ ;5;question;;;;{?1§Il viendra demain}{type=affix§.}
+-;;answer;;;;{?1§{سيأتي غدا|سياتي غدا|سيجيء غدا}}{type=affix§.}
++;;answer;;;;{?1§{سيأتي غدا|سياتي غدا|سيجيء غدا|سوف يأتي غدا|سوف ياتي غدا|سوف يجيء غدا|هو سيأتي غدا|هو سياتي غدا|هو سيجيء غدا|هو سوف يأتي غدا|هو سوف ياتي غدا|هو سوف يجيء غدا}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/32-al-masdar-wal-ism-al-fail/01-0140-masdar-1.md resources/cours/32-al-masdar-wal-ism-al-fail/01-0140-masdar-1.md
+--- generation/relecture-20261225/avant/cours/32-al-masdar-wal-ism-al-fail/01-0140-masdar-1.md	2026-11-10 17:15:49
++++ resources/cours/32-al-masdar-wal-ism-al-fail/01-0140-masdar-1.md	2026-12-25 08:05:47
+@@ -5,13 +5,13 @@
+ 
+ **1** Le **nom verbal** (_maṣdar_) désigne l'action elle-même : « l'écriture, le fait d'écrire ». Il sert d'infinitif nominal.
+ 
+-**2** En forme I, il n'est **pas prévisible** et s'apprend avec le verbe :
++**2** En forme I, il n'est **pas prévisible** et s'apprend avec le verbe ; un verbe peut en avoir plusieurs (*دَرَسَ* → *دِرَاسَة*, mais aussi *دَرْس*, qui a pris le sens de « leçon ») :
+ 
+ | verbe | nom verbal |
+ | --- | --- |
+ | *كَتَبَ* | *كِتَابَة* (écriture) |
+ | *دَرَسَ* | *دِرَاسَة* (études) |
+-| *شَرِبَ* | *شُرْب* (boisson, fait de boire) |
++| *شَرِبَ* | *شُرْب* (le fait de boire) |
+ | *خَرَجَ* | *خُرُوج* (sortie) |
+ | *دَخَلَ* | *دُخُول* (entrée) |
+ | *عَمِلَ* | *عَمَل* (travail) |
+diff -ruN generation/relecture-20261225/avant/cours/32-al-masdar-wal-ism-al-fail/02-0141-masdar-mazid.md resources/cours/32-al-masdar-wal-ism-al-fail/02-0141-masdar-mazid.md
+--- generation/relecture-20261225/avant/cours/32-al-masdar-wal-ism-al-fail/02-0141-masdar-mazid.md	2026-11-10 17:15:49
++++ resources/cours/32-al-masdar-wal-ism-al-fail/02-0141-masdar-mazid.md	2026-12-25 08:05:48
+@@ -3,7 +3,7 @@
+ ---
+ # Le nom verbal des formes dérivées
+ 
+-**1** Pour les formes II à X, le nom verbal est **régulier** (§29.6) :
++**1** Pour les formes II à X, le nom verbal est **régulier** (§29.6), à quelques variantes près (forme III : aussi *فِعَال*, *قِتَال* combat ; forme II : parfois *تَفْعِلَة*, *تَجْرِبَة* expérience) :
+ 
+ | forme | verbe | nom verbal |
+ | --- | --- | --- |
+@@ -19,5 +19,5 @@
+ **2** Le nom verbal de la forme IV commence par *إِ* (avec _hamza_), celui des formes VII, VIII et X par *اِ* (sans _hamza_).
+ 
+ > *عِنْدِي اجْتِمَاعٌ فِي العَاشِرَةِ.*
+-> _ʿindī jtimāʿun fī l-ʿāširati._
++> _ʿindī ǧtimāʿun fī l-ʿāširati._
+ > J'ai une réunion à dix heures.
+diff -ruN generation/relecture-20261225/avant/cours/32-al-masdar-wal-ism-al-fail/03-0142-ism-al-fail.md resources/cours/32-al-masdar-wal-ism-al-fail/03-0142-ism-al-fail.md
+--- generation/relecture-20261225/avant/cours/32-al-masdar-wal-ism-al-fail/03-0142-ism-al-fail.md	2026-11-10 17:15:49
++++ resources/cours/32-al-masdar-wal-ism-al-fail/03-0142-ism-al-fail.md	2026-12-25 08:05:48
+@@ -5,7 +5,7 @@
+ 
+ **1** Le participe actif (_ism al-fāʿil_) désigne **celui qui fait** l'action ; il sert de nom et d'adjectif.
+ - Forme I : schème *فَاعِل* : *كَاتِب* (écrivant, écrivain), *سَاكِن* (habitant).
+-- Formes dérivées : préfixe *مُـ* + radical de l'inaccompli en _i_ : *مُدَرِّس* (II, professeur), *مُسَاعِد* (III, assistant), *مُسْتَعْمِل* (X, utilisateur).
++- Formes dérivées : préfixe *مُـ* + radical de l'inaccompli, avec _i_ devant la dernière consonne (même aux formes V et VI : *مُتَعَلِّم*, *مُتَأَخِّر* en retard) : *مُدَرِّس* (II, professeur), *مُسَاعِد* (III, assistant), *مُسْتَعْمِل* (X, utilisateur).
+ 
+ **2** Il exprime souvent un **état présent** ou un futur proche, là où le français met un verbe :
+ 
+diff -ruN generation/relecture-20261225/avant/cours/32-al-masdar-wal-ism-al-fail/05-0144-ism-al-makan-wal-ala.md resources/cours/32-al-masdar-wal-ism-al-fail/05-0144-ism-al-makan-wal-ala.md
+--- generation/relecture-20261225/avant/cours/32-al-masdar-wal-ism-al-fail/05-0144-ism-al-makan-wal-ala.md	2026-11-10 17:15:49
++++ resources/cours/32-al-masdar-wal-ism-al-fail/05-0144-ism-al-makan-wal-ala.md	2026-12-25 08:05:48
+@@ -3,7 +3,7 @@
+ ---
+ # Noms de lieu et d'instrument
+ 
+-**1** Le **nom de lieu** (_ism al-makān_) se forme sur *مَفْعَل* / *مَفْعِل* / *مَفْعَلَة* :
++**1** Le **nom de lieu** (_ism al-makān_) se forme sur *مَفْعَل* / *مَفْعِل* / *مَفْعَلَة* : *مَفْعِل* quand l'inaccompli est en _i_ (*يَجْلِسُ* → *مَجْلِس*), *مَفْعَل* quand il est en _a_ ou en _u_ (*يَلْعَبُ* → *مَلْعَب*, *يَكْتُبُ* → *مَكْتَب*), avec quelques exceptions (*مَسْجِد*, de *يَسْجُدُ*) :
+ 
+ | racine | lieu |
+ | --- | --- |
+diff -ruN generation/relecture-20261225/avant/exercises/32-al-masdar-wal-ism-al-fail/01-0140-masdar-1.csv exercises/32-al-masdar-wal-ism-al-fail/01-0140-masdar-1.csv
+--- generation/relecture-20261225/avant/exercises/32-al-masdar-wal-ism-al-fail/01-0140-masdar-1.csv	2026-10-11 20:48:31
++++ exercises/32-al-masdar-wal-ism-al-fail/01-0140-masdar-1.csv	2026-12-25 08:06:46
+@@ -9,7 +9,7 @@
+ ;1;question;;;;{?1§كتب}
+ ;;answer;;;;{?1§كتابة}
+ ;2;question;;;;{?1§درس}
+-;;answer;;;;{?1§دراسة}
++;;answer;;;;{?1§{دراسة|درس}}
+ ;3;question;;;;{?1§خرج}
+ ;;answer;;;;{?1§خروج}
+ ;4;question;;;;{?1§دخل}
+diff -ruN generation/relecture-20261225/avant/exercises/32-al-masdar-wal-ism-al-fail/03-0142-ism-al-fail.csv exercises/32-al-masdar-wal-ism-al-fail/03-0142-ism-al-fail.csv
+--- generation/relecture-20261225/avant/exercises/32-al-masdar-wal-ism-al-fail/03-0142-ism-al-fail.csv	2026-10-11 20:48:31
++++ exercises/32-al-masdar-wal-ism-al-fail/03-0142-ism-al-fail.csv	2026-12-25 08:06:46
+@@ -21,13 +21,13 @@
+ 0142-2;_;title;;;fr-FR;Participe en phrase
+ ;;;;;ar-SA;اسم الفاعل في جملة
+ ;;wording;;;fr-FR;Traduisez avec un participe
+-;;;;;ar-SA;ترجم
++;;;;;ar-SA;ترجم باستعمال اسم الفاعل
+ ;;categories;;;;niv-b1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§Je vais au marché. (homme)}
++;1;question;;;;{?1§Je vais au marché}{type=affix§.}{type=clue§un homme parle}
+ ;;answer;;;;{?1§{أنا ذاهب إلى السوق|انا ذاهب الى السوق}}{type=affix§.}
+-;2;question;;;;{?1§Je vais au marché. (femme)}
++;2;question;;;;{?1§Je vais au marché}{type=affix§.}{type=clue§une femme parle}
+ ;;answer;;;;{?1§{أنا ذاهبة إلى السوق|انا ذاهبة الى السوق}}{type=affix§.}
+-;3;question;;;;{?1§Tu as compris ? (à un homme)}
+-;;answer;;;;{?1§{هل أنت فاهم|هل انت فاهم|أنت فاهم|انت فاهم}}{type=affix§؟}
++;3;question;;;;{?1§Tu as compris}{type=affix§?}{type=clue§à un homme}
++;;answer;;;;{?1§{هل أنت فاهم|هل انت فاهم|أنت فاهم|انت فاهم|أأنت فاهم|اانت فاهم}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/32-al-masdar-wal-ism-al-fail/04-0143-ism-al-maful.csv exercises/32-al-masdar-wal-ism-al-fail/04-0143-ism-al-maful.csv
+--- generation/relecture-20261225/avant/exercises/32-al-masdar-wal-ism-al-fail/04-0143-ism-al-maful.csv	2026-10-11 20:48:31
++++ exercises/32-al-masdar-wal-ism-al-fail/04-0143-ism-al-maful.csv	2026-12-25 08:06:46
+@@ -17,7 +17,7 @@
+ ;5;question;;;;{?1§كسر}
+ ;;answer;;;;{?1§مكسور}
+ 0143-2;_;title;;;fr-FR;Participe passif en phrase
+-;;;;;ar-SA;اسم المفعول
++;;;;;ar-SA;اسم المفعول في جملة
+ ;;wording;;;fr-FR;Traduisez
+ ;;;;;ar-SA;ترجم
+ ;;categories;;;;niv-b1

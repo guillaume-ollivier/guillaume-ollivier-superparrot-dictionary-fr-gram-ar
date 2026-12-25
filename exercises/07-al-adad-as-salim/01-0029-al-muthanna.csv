@@ -18,8 +18,8 @@
 ;;answer;;;;{?1§يومان}
 ;6;question;;;;{?1§سيارة}
 ;;answer;;;;{?1§سيارتان}
-0029-2;_;title;;;fr-FR;Duel après préposition
-;;;;;ar-SA;المثنى المجرور
+0029-2;_;title;;;fr-FR;Le duel dans la phrase
+;;;;;ar-SA;المثنى في الجملة
 ;;wording;;;fr-FR;Traduisez
 ;;;;;ar-SA;ترجم
 ;;categories;;;;niv-a1
@@ -28,6 +28,6 @@
 ;1;question;;;;{?1§dans deux écoles}
 ;;answer;;;;{?1§في مدرستين}
 ;2;question;;;;{?1§J'ai deux sœurs}{type=affix§.}
-;;answer;;;;{?1§{عندي أختان|عندي اختان}}{type=affix§.}
+;;answer;;;;{?1§{عندي أختان|عندي اختان|لي أختان|لي اختان}}{type=affix§.}
 ;3;question;;;;{?1§J'ai deux frères}{type=affix§.}
-;;answer;;;;{?1§{عندي أخوان|عندي اخوان}}{type=affix§.}
+;;answer;;;;{?1§{عندي أخوان|عندي اخوان|لي أخوان|لي اخوان}}{type=affix§.}

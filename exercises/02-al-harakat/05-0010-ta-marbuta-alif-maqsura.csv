@@ -7,15 +7,15 @@
 ;;answer_media;;;;touch
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§madrasa (école)}
+;1;question;;;;{?1§madrasa}{type=clue§école}
 ;;answer;;;;{?1§مدرسة}
-;2;question;;;;{?1§sayyāra (voiture)}
+;2;question;;;;{?1§sayyāra}{type=clue§voiture}
 ;;answer;;;;{?1§سيارة}
-;3;question;;;;{?1§ʿalā (sur)}
+;3;question;;;;{?1§ʿalā}{type=clue§sur}
 ;;answer;;;;{?1§على}
-;4;question;;;;{?1§mustašfā (hôpital)}
+;4;question;;;;{?1§mustašfā}{type=clue§hôpital}
 ;;answer;;;;{?1§مستشفى}
-;5;question;;;;{?1§ṭāwila (table)}
+;5;question;;;;{?1§ṭāwila}{type=clue§table}
 ;;answer;;;;{?1§طاولة}
-;6;question;;;;{?1§maʿnā (sens)}
+;6;question;;;;{?1§maʿnā}{type=clue§sens}
 ;;answer;;;;{?1§معنى}

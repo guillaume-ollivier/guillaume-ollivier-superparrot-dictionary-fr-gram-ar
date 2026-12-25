@@ -1,0 +1,22 @@
+topic;item;attribute;section;index;locale;value
+0054-1;_;title;;;fr-FR;Préposition + suffixe
+;;;;;ar-SA;حرف الجر والضمير
+;;wording;;;fr-FR;Ajoutez le suffixe
+;;;;;ar-SA;أضف الضمير
+;;categories;;;;niv-a2
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§مع + ي}
+;;answer;;;;???
+;2;question;;;;{?1§على + ه}
+;;answer;;;;???
+;3;question;;;;{?1§إلى + ك}
+;;answer;;;;???
+;4;question;;;;{?1§من + ي}
+;;answer;;;;???
+;5;question;;;;{?1§ل + ه}
+;;answer;;;;???
+;6;question;;;;{?1§في + ها}
+;;answer;;;;???
+;7;question;;;;{?1§عن + نا}
+;;answer;;;;???

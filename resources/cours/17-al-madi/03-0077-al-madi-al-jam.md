@@ -15,6 +15,10 @@ lang: ar
 
 **2** *كَتَبْنَا* (nous) et *كَتَبْنَ* (elles) se distinguent par le _ا_ final.
 
-> *ذَهَبْنَا إِلَى البَحْرِ وَشَرِبُوا القَهْوَةَ.*
-> _ḏahabnā ʾilā l-baḥri wa-šaribū l-qahwata._
-> Nous sommes allés à la mer et ils ont bu le café.
+> *ذَهَبْنَا إِلَى البَحْرِ.*
+> _ḏahabnā ʾilā l-baḥri._
+> Nous sommes allés à la mer.
+
+> *شَرِبُوا القَهْوَةَ.*
+> _šaribū l-qahwata._
+> Ils ont bu le café.

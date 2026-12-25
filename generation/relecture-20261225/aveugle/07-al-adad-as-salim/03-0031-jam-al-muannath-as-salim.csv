@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0031-1;_;title;;;fr-FR;Pluriel féminin sain
+;;;;;ar-SA;جمع المؤنث السالم
+;;wording;;;fr-FR;Donnez le pluriel
+;;;;;ar-SA;اكتب الجمع
+;;categories;;;;niv-a1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§مهندسة}
+;;answer;;;;???
+;2;question;;;;{?1§سيارة}
+;;answer;;;;???
+;3;question;;;;{?1§طاولة}
+;;answer;;;;???
+;4;question;;;;{?1§مطار}
+;;answer;;;;???
+;5;question;;;;{?1§امتحان}
+;;answer;;;;???
+;6;question;;;;{?1§طالبة}
+;;answer;;;;???

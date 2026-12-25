@@ -15,4 +15,4 @@ lang: ar
 
 **2** Tous les termes après le premier sont au génitif (_-i_).
 
-**3** Au-delà de trois termes, on préfère *لِـ* (pour, de) (§13.2) : *مُدِيرٌ لِمَدْرَسَةِ البَنَاتِ* (un directeur de l'école de filles).
+**3** L'annexion ne peut pas dire « **un** … de **la** … » : le premier nom prend la définition du dernier. Pour un premier nom indéfini devant un complément défini, on passe par *لِـ* (pour, de) (§13.2) : *مُدِيرٌ لِمَدْرَسَةِ البَنَاتِ* (un directeur de l'école de filles).

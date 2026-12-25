@@ -3,6 +3,8 @@ lang: ar
 ---
 # Les pronoms suffixes : pluriel et duel
 
+**1** Au pluriel et au duel, les suffixes possessifs sont :
+
 | suffixe | exemple | sens |
 | --- | --- | --- |
 | *ـنَا* _-nā_ | *بَيْتُنَا* _baytunā_ | notre maison |
@@ -13,7 +15,7 @@ lang: ar
 | *ـكُمَا* _-kumā_ | *بَيْتُكُمَا* | votre maison (à vous deux) |
 | *ـهُمَا* _-humā_ | *بَيْتُهُمَا* | leur maison (à eux deux) |
 
-**2** Ces suffixes servent aussi de **compléments** (§12.4, 12.5) : _-nā_ = « nous », _-hum_ = « les »…
+**2** Ces suffixes servent aussi de **compléments** (§12.4, §12.5) : _-nā_ = « nous », _-hum_ = « les »…
 
 > *مَدْرَسَتُنَا قَرِيبَةٌ مِنْ بَيْتِكُمْ.*
 > _madrasatunā qarībatun min baytikum._

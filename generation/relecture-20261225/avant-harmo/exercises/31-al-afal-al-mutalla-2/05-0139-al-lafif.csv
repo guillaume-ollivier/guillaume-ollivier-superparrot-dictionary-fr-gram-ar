@@ -1,0 +1,18 @@
+﻿topic;item;attribute;section;index;locale;value
+0139-1;_;title;;;fr-FR;Voir et venir
+;;;;;ar-SA;رأى وجاء
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je l'ai vu hier}{type=affix§.}
+;;answer;;;;{?1§{رأيته أمس|رايته امس|أنا رأيته أمس|انا رايته امس}}{type=affix§.}
+;2;question;;;;{?1§Je vois la mer}{type=affix§.}
+;;answer;;;;{?1§{أرى البحر|ارى البحر|أنا أرى البحر|انا ارى البحر}}{type=affix§.}
+;3;question;;;;{?1§Je suis venu}{type=affix§.}
+;;answer;;;;{?1§{جئت|أتيت|اتيت|أنا جئت|انا جئت|أنا أتيت|انا اتيت}}{type=affix§.}
+;4;question;;;;{?1§Il n'est pas encore venu}{type=affix§.}
+;;answer;;;;{?1§{لم يأت بعد|لم يات بعد|لم يجئ بعد|لما يأت|لما يات|لما يجئ|هو لم يأت بعد|هو لم يات بعد|هو لم يجئ بعد|هو لما يأت|هو لما يات|هو لما يجئ}}{type=affix§.}
+;5;question;;;;{?1§Il viendra demain}{type=affix§.}
+;;answer;;;;{?1§{سيأتي غدا|سياتي غدا|سيجيء غدا|سوف يأتي غدا|سوف ياتي غدا|سوف يجيء غدا|هو سيأتي غدا|هو سياتي غدا|هو سيجيء غدا|هو سوف يأتي غدا|هو سوف ياتي غدا|هو سوف يجيء غدا}}{type=affix§.}

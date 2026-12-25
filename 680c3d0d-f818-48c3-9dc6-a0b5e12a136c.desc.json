@@ -9,23 +9,23 @@
   "languages": ["ar", "ar-SA", "fr-FR"],
   "audience": "fr",
   "version": "1",
-  "updated": "2026-12-13",
-  "counts": {"meanings": 654, "words": {"ar": 1326, "fr-FR": 778}, "exercises": 1021, "chapters": 40, "lessons": 182},
+  "updated": "2026-12-25",
+  "counts": {"meanings": 657, "words": {"ar": 1344, "fr-FR": 782}, "exercises": 1027, "chapters": 40, "lessons": 182},
   "package": {
     "uris": ["fr_gram_ar.parrot"],
     "file_name": "fr_gram_ar.parrot",
     "format": "parrot",
-    "size": 363396,
-    "sha256": "a4117294f193eaf6f6c84f170776516a6640b1a1a845757fe8017e91e4081ea9"
+    "size": 381763,
+    "sha256": "edaa4f381f6c440cb0f287cd2de334a1520ed4561869f4eb9ca7136918c558fe"
   },
   "tags": [
     {
       "label": {"fr": "action", "en": "action", "pt": "ação"},
       "selectable": true,
-      "counts": {"own": {"meanings": 9, "words": {"ar": 20, "fr-FR": 13}}, "total": {"meanings": 9, "words": {"ar": 20, "fr-FR": 13}}}
+      "counts": {"own": {"meanings": 9, "words": {"ar": 22, "fr-FR": 13}}, "total": {"meanings": 9, "words": {"ar": 22, "fr-FR": 13}}}
     },
     {
-      "label": {"fr": "alimentation", "en": "food and drink", "pt": "alimentação"},
+      "label": {"fr": "alimentation", "en": "food", "pt": "alimentação"},
       "selectable": true,
       "counts": {"total": {"meanings": 24, "words": {"ar": 48, "fr-FR": 25}}},
       "children": [
@@ -49,12 +49,12 @@
     {
       "label": {"fr": "argent", "en": "money", "pt": "dinheiro"},
       "selectable": true,
-      "counts": {"own": {"meanings": 8, "words": {"ar": 16, "fr-FR": 8}}, "total": {"meanings": 8, "words": {"ar": 16, "fr-FR": 8}}}
+      "counts": {"own": {"meanings": 9, "words": {"ar": 18, "fr-FR": 10}}, "total": {"meanings": 9, "words": {"ar": 18, "fr-FR": 10}}}
     },
     {
       "label": {"fr": "communication", "en": "communication", "pt": "comunicação"},
       "selectable": true,
-      "counts": {"own": {"meanings": 15, "words": {"ar": 30, "fr-FR": 21}}, "total": {"meanings": 52, "words": {"ar": 104, "fr-FR": 64}}},
+      "counts": {"own": {"meanings": 15, "words": {"ar": 30, "fr-FR": 21}}, "total": {"meanings": 53, "words": {"ar": 110, "fr-FR": 65}}},
       "children": [
         {
           "label": {"fr": "langue", "en": "language", "pt": "língua"},
@@ -64,7 +64,7 @@
         {
           "label": {"fr": "média", "en": "media", "pt": "meios de comunicação"},
           "selectable": true,
-          "counts": {"own": {"meanings": 6, "words": {"ar": 12, "fr-FR": 6}}, "total": {"meanings": 6, "words": {"ar": 12, "fr-FR": 6}}}
+          "counts": {"own": {"meanings": 7, "words": {"ar": 18, "fr-FR": 7}}, "total": {"meanings": 7, "words": {"ar": 18, "fr-FR": 7}}}
         },
         {
           "label": {"fr": "parole", "en": "speech", "pt": "fala"},
@@ -126,12 +126,12 @@
     {
       "label": {"fr": "habitation", "en": "housing", "pt": "habitação"},
       "selectable": true,
-      "counts": {"own": {"meanings": 6, "words": {"ar": 12, "fr-FR": 6}}, "total": {"meanings": 19, "words": {"ar": 38, "fr-FR": 21}}},
+      "counts": {"own": {"meanings": 6, "words": {"ar": 12, "fr-FR": 6}}, "total": {"meanings": 19, "words": {"ar": 40, "fr-FR": 21}}},
       "children": [
         {
           "label": {"fr": "logement", "en": "dwelling", "pt": "alojamento"},
           "selectable": true,
-          "counts": {"own": {"meanings": 4, "words": {"ar": 8, "fr-FR": 4}}, "total": {"meanings": 4, "words": {"ar": 8, "fr-FR": 4}}}
+          "counts": {"own": {"meanings": 4, "words": {"ar": 10, "fr-FR": 4}}, "total": {"meanings": 4, "words": {"ar": 10, "fr-FR": 4}}}
         },
         {
           "label": {"fr": "mobilier", "en": "furniture", "pt": "mobiliário"},
@@ -160,7 +160,7 @@
     {
       "label": {"fr": "lieu", "en": "place", "pt": "lugar"},
       "selectable": true,
-      "counts": {"own": {"meanings": 17, "words": {"ar": 36, "fr-FR": 22}}, "total": {"meanings": 70, "words": {"ar": 142, "fr-FR": 86}}},
+      "counts": {"own": {"meanings": 17, "words": {"ar": 36, "fr-FR": 22}}, "total": {"meanings": 71, "words": {"ar": 144, "fr-FR": 88}}},
       "children": [
         {
           "label": {"fr": "bâtiment public", "en": "public building", "pt": "edifício público"},
@@ -170,7 +170,7 @@
         {
           "label": {"fr": "commerce", "en": "shop", "pt": "comércio"},
           "selectable": true,
-          "counts": {"own": {"meanings": 10, "words": {"ar": 20, "fr-FR": 11}}, "total": {"meanings": 10, "words": {"ar": 20, "fr-FR": 11}}}
+          "counts": {"own": {"meanings": 11, "words": {"ar": 22, "fr-FR": 13}}, "total": {"meanings": 11, "words": {"ar": 22, "fr-FR": 13}}}
         },
         {
           "label": {"fr": "transport", "en": "transport", "pt": "transporte"},
@@ -187,12 +187,12 @@
     {
       "label": {"fr": "loisir", "en": "leisure", "pt": "lazer"},
       "selectable": true,
-      "counts": {"own": {"meanings": 3, "words": {"ar": 6, "fr-FR": 3}}, "total": {"meanings": 17, "words": {"ar": 34, "fr-FR": 21}}},
+      "counts": {"own": {"meanings": 3, "words": {"ar": 6, "fr-FR": 3}}, "total": {"meanings": 17, "words": {"ar": 36, "fr-FR": 21}}},
       "children": [
         {
           "label": {"fr": "art", "en": "art", "pt": "arte"},
           "selectable": true,
-          "counts": {"own": {"meanings": 7, "words": {"ar": 14, "fr-FR": 9}}, "total": {"meanings": 7, "words": {"ar": 14, "fr-FR": 9}}}
+          "counts": {"own": {"meanings": 7, "words": {"ar": 16, "fr-FR": 9}}, "total": {"meanings": 7, "words": {"ar": 16, "fr-FR": 9}}}
         },
         {
           "label": {"fr": "sport", "en": "sport", "pt": "desporto"},
@@ -246,7 +246,7 @@
     {
       "label": {"fr": "objet", "en": "object", "pt": "objeto"},
       "selectable": true,
-      "counts": {"own": {"meanings": 20, "words": {"ar": 42, "fr-FR": 22}}, "total": {"meanings": 20, "words": {"ar": 42, "fr-FR": 22}}}
+      "counts": {"own": {"meanings": 21, "words": {"ar": 46, "fr-FR": 23}}, "total": {"meanings": 21, "words": {"ar": 46, "fr-FR": 23}}}
     },
     {
       "label": {"fr": "pensée", "en": "thought", "pt": "pensamento"},
@@ -261,12 +261,12 @@
     {
       "label": {"fr": "personne", "en": "person", "pt": "pessoa"},
       "selectable": true,
-      "counts": {"own": {"meanings": 28, "words": {"ar": 56, "fr-FR": 40}}, "total": {"meanings": 97, "words": {"ar": 194, "fr-FR": 112}}},
+      "counts": {"own": {"meanings": 28, "words": {"ar": 56, "fr-FR": 40}}, "total": {"meanings": 98, "words": {"ar": 200, "fr-FR": 113}}},
       "children": [
         {
           "label": {"fr": "âge", "en": "age", "pt": "idade"},
           "selectable": true,
-          "counts": {"own": {"meanings": 4, "words": {"ar": 8, "fr-FR": 4}}, "total": {"meanings": 4, "words": {"ar": 8, "fr-FR": 4}}}
+          "counts": {"own": {"meanings": 4, "words": {"ar": 10, "fr-FR": 4}}, "total": {"meanings": 4, "words": {"ar": 10, "fr-FR": 4}}}
         },
         {
           "label": {"fr": "caractère", "en": "personality", "pt": "personalidade"},
@@ -286,12 +286,12 @@
         {
           "label": {"fr": "famille", "en": "family", "pt": "família"},
           "selectable": true,
-          "counts": {"own": {"meanings": 14, "words": {"ar": 28, "fr-FR": 14}}, "total": {"meanings": 14, "words": {"ar": 28, "fr-FR": 14}}}
+          "counts": {"own": {"meanings": 14, "words": {"ar": 30, "fr-FR": 14}}, "total": {"meanings": 14, "words": {"ar": 30, "fr-FR": 14}}}
         },
         {
           "label": {"fr": "relation sociale", "en": "social relation", "pt": "relação social"},
           "selectable": true,
-          "counts": {"own": {"meanings": 15, "words": {"ar": 30, "fr-FR": 16}}, "total": {"meanings": 15, "words": {"ar": 30, "fr-FR": 16}}}
+          "counts": {"own": {"meanings": 16, "words": {"ar": 32, "fr-FR": 17}}, "total": {"meanings": 16, "words": {"ar": 32, "fr-FR": 17}}}
         },
         {
           "label": {"fr": "santé", "en": "health", "pt": "saúde"},
@@ -380,7 +380,7 @@
   ],
   "categories": [
     {
-      "label": {"en": "content type", "fr": "type de contenu", "de": "Inhaltstyp", "es": "tipo de contenido", "it": "tipo di contenuto"},
+      "label": {"fr": "type de contenu", "en": "content type", "de": "Inhaltstyp", "es": "tipo de contenido", "it": "tipo di contenuto"},
       "selectable": false,
       "counts": {"total": {"meanings": 3, "words": {"ar": 2, "fr-FR": 3}}},
       "children": [
@@ -399,12 +399,12 @@
     {
       "label": {"fr": "formation du mot", "en": "word formation", "de": "Wortbildung", "es": "formación de palabras", "it": "formazione delle parole"},
       "selectable": false,
-      "counts": {"total": {"meanings": 34, "words": {"ar": 68}}},
+      "counts": {"total": {"meanings": 35, "words": {"ar": 72}}},
       "children": [
         {
           "label": {"fr": "emprunt", "en": "loanword", "de": "Lehnwort", "es": "préstamo", "it": "prestito linguistico"},
           "selectable": true,
-          "counts": {"own": {"meanings": 9, "words": {"ar": 18}}, "total": {"meanings": 9, "words": {"ar": 18}}}
+          "counts": {"own": {"meanings": 10, "words": {"ar": 22}}, "total": {"meanings": 10, "words": {"ar": 22}}}
         },
         {
           "label": {"fr": "nom verbal (maṣdar)", "en": "verbal noun (masdar)", "de": "Verbalnomen (Masdar)", "es": "nombre verbal (masdar)", "it": "nome verbale (masdar)"},
@@ -421,12 +421,12 @@
     {
       "label": {"fr": "fréquence d'utilisation", "en": "usage frequency", "de": "Gebrauchshäufigkeit", "es": "frecuencia de uso", "it": "frequenza d'uso"},
       "selectable": false,
-      "counts": {"total": {"meanings": 510, "words": {"ar": 1038}}},
+      "counts": {"total": {"meanings": 513, "words": {"ar": 1056}}},
       "children": [
         {
           "label": {"fr": "fréquent", "en": "frequent", "de": "häufig", "es": "frecuente", "it": "frequente"},
           "selectable": true,
-          "counts": {"own": {"meanings": 133, "words": {"ar": 268}}, "total": {"meanings": 133, "words": {"ar": 268}}}
+          "counts": {"own": {"meanings": 135, "words": {"ar": 276}}, "total": {"meanings": 135, "words": {"ar": 276}}}
         },
         {
           "label": {"fr": "peu fréquent", "en": "infrequent", "de": "wenig häufig", "es": "poco frecuente", "it": "poco frequente"},
@@ -436,44 +436,44 @@
         {
           "label": {"fr": "très fréquent", "en": "very frequent", "de": "sehr häufig", "es": "muy frecuente", "it": "molto frequente"},
           "selectable": true,
-          "counts": {"own": {"meanings": 259, "words": {"ar": 532}}, "total": {"meanings": 259, "words": {"ar": 532}}}
+          "counts": {"own": {"meanings": 261, "words": {"ar": 540}}, "total": {"meanings": 261, "words": {"ar": 540}}}
         },
         {
           "label": {"fr": "ultra-fréquent", "en": "ultra-frequent", "de": "ultrahäufig", "es": "ultrafrecuente", "it": "ultrafrequente"},
           "selectable": true,
-          "counts": {"own": {"meanings": 107, "words": {"ar": 216}}, "total": {"meanings": 107, "words": {"ar": 216}}}
+          "counts": {"own": {"meanings": 107, "words": {"ar": 218}}, "total": {"meanings": 107, "words": {"ar": 218}}}
         }
       ]
     },
     {
       "label": {"fr": "grammaire", "en": "grammar", "de": "Grammatik", "es": "gramática", "it": "grammatica"},
       "selectable": false,
-      "counts": {"total": {"meanings": 654, "words": {"ar": 1326, "fr-FR": 778}}},
+      "counts": {"total": {"meanings": 657, "words": {"ar": 1344, "fr-FR": 782}}},
       "children": [
         {
           "label": {"fr": "flexion", "en": "inflection", "de": "Flexion", "es": "flexión", "it": "flessione"},
           "selectable": false,
-          "counts": {"total": {"meanings": 466, "words": {"ar": 734, "fr-FR": 533}}},
+          "counts": {"total": {"meanings": 468, "words": {"ar": 746, "fr-FR": 535}}},
           "children": [
             {
-              "label": {"fr": "genre", "en": "gender", "de": "Genus", "es": "género", "it": "genere"},
+              "label": {"en": "gender", "fr": "genre", "de": "Genus", "es": "género", "it": "genere"},
               "selectable": false,
-              "counts": {"total": {"meanings": 367, "words": {"ar": 730, "fr-FR": 415}}},
+              "counts": {"total": {"meanings": 368, "words": {"ar": 742, "fr-FR": 416}}},
               "children": [
                 {
-                  "label": {"fr": "féminin", "en": "feminine", "de": "feminin", "es": "femenino", "it": "femminile"},
+                  "label": {"en": "feminine", "fr": "féminin", "de": "feminin", "es": "femenino", "it": "femminile"},
                   "selectable": true,
-                  "counts": {"own": {"meanings": 189, "words": {"ar": 236, "fr-FR": 146}}, "total": {"meanings": 189, "words": {"ar": 236, "fr-FR": 146}}}
+                  "counts": {"own": {"meanings": 191, "words": {"ar": 242, "fr-FR": 147}}, "total": {"meanings": 191, "words": {"ar": 242, "fr-FR": 147}}}
                 },
                 {
-                  "label": {"fr": "masculin", "en": "masculine", "de": "maskulin", "es": "masculino", "it": "maschile"},
+                  "label": {"en": "masculine", "fr": "masculin", "de": "maskulin", "es": "masculino", "it": "maschile"},
                   "selectable": true,
-                  "counts": {"own": {"meanings": 305, "words": {"ar": 494, "fr-FR": 269}}, "total": {"meanings": 305, "words": {"ar": 494, "fr-FR": 269}}}
+                  "counts": {"own": {"meanings": 306, "words": {"ar": 504, "fr-FR": 269}}, "total": {"meanings": 306, "words": {"ar": 504, "fr-FR": 269}}}
                 }
               ]
             },
             {
-              "label": {"fr": "cardinalité", "en": "number", "de": "Numerus", "es": "número", "it": "numero"},
+              "label": {"en": "number", "fr": "cardinalité", "de": "Numerus", "es": "número", "it": "numero"},
               "selectable": false,
               "counts": {"total": {"meanings": 148, "words": {"ar": 294, "fr-FR": 167}}},
               "children": [
@@ -483,7 +483,7 @@
                   "counts": {"own": {"meanings": 2, "words": {"ar": 4}}, "total": {"meanings": 2, "words": {"ar": 4}}}
                 },
                 {
-                  "label": {"fr": "pluriel", "en": "plural", "de": "Plural", "es": "plural", "it": "plurale"},
+                  "label": {"en": "plural", "fr": "pluriel", "de": "Plural", "es": "plural", "it": "plurale"},
                   "selectable": true,
                   "counts": {"own": {"meanings": 146, "words": {"ar": 290, "fr-FR": 167}}, "total": {"meanings": 146, "words": {"ar": 290, "fr-FR": 167}}}
                 },
@@ -497,12 +497,12 @@
             {
               "label": {"fr": "temps", "en": "tense", "de": "Zeitform", "es": "tiempo", "it": "tempo"},
               "selectable": false,
-              "counts": {"total": {"meanings": 97, "words": {"fr-FR": 118}}},
+              "counts": {"total": {"meanings": 98, "words": {"fr-FR": 119}}},
               "children": [
                 {
                   "label": {"fr": "infinitif", "en": "infinitive", "de": "Infinitiv", "es": "infinitivo", "it": "infinito"},
                   "selectable": true,
-                  "counts": {"own": {"meanings": 97, "words": {"fr-FR": 118}}, "total": {"meanings": 97, "words": {"fr-FR": 118}}}
+                  "counts": {"own": {"meanings": 98, "words": {"fr-FR": 119}}, "total": {"meanings": 98, "words": {"fr-FR": 119}}}
                 }
               ]
             }
@@ -511,20 +511,20 @@
         {
           "label": {"fr": "nature du mot", "en": "part of speech", "de": "Wortart", "es": "categoría gramatical", "it": "categoria grammaticale"},
           "selectable": false,
-          "counts": {"total": {"meanings": 654, "words": {"ar": 1326, "fr-FR": 778}}},
+          "counts": {"total": {"meanings": 657, "words": {"ar": 1344, "fr-FR": 782}}},
           "children": [
             {
-              "label": {"fr": "adjectif", "en": "adjective", "de": "Adjektiv", "es": "adjetivo", "it": "aggettivo"},
+              "label": {"en": "adjective", "fr": "adjectif", "de": "Adjektiv", "es": "adjetivo", "it": "aggettivo"},
               "selectable": true,
-              "counts": {"own": {"meanings": 60, "words": {"ar": 120, "fr-FR": 72}}, "total": {"meanings": 60, "words": {"ar": 120, "fr-FR": 72}}}
+              "counts": {"own": {"meanings": 61, "words": {"ar": 122, "fr-FR": 74}}, "total": {"meanings": 61, "words": {"ar": 122, "fr-FR": 74}}}
             },
             {
-              "label": {"fr": "adverbe", "en": "adverb", "de": "Adverb", "es": "adverbio", "it": "avverbio"},
+              "label": {"en": "adverb", "fr": "adverbe", "de": "Adverb", "es": "adverbio", "it": "avverbio"},
               "selectable": true,
               "counts": {"own": {"meanings": 22, "words": {"ar": 32, "fr-FR": 22}}, "total": {"meanings": 22, "words": {"ar": 32, "fr-FR": 22}}}
             },
             {
-              "label": {"fr": "conjonction", "en": "conjunction", "de": "Konjunktion", "es": "conjunción", "it": "congiunzione"},
+              "label": {"en": "conjunction", "fr": "conjonction", "de": "Konjunktion", "es": "conjunción", "it": "congiunzione"},
               "selectable": true,
               "counts": {"own": {"meanings": 16, "words": {"ar": 32, "fr-FR": 21}}, "total": {"meanings": 16, "words": {"ar": 32, "fr-FR": 21}}}
             },
@@ -539,17 +539,17 @@
               "counts": {"own": {"meanings": 22, "words": {"ar": 46, "fr-FR": 24}}, "total": {"meanings": 22, "words": {"ar": 46, "fr-FR": 24}}}
             },
             {
-              "label": {"fr": "locution", "en": "locution", "de": "Wortverbindung", "es": "locución", "it": "locuzione"},
+              "label": {"en": "locution", "fr": "locution", "de": "Wortverbindung", "es": "locución", "it": "locuzione"},
               "selectable": true,
               "counts": {"own": {"meanings": 28, "words": {"ar": 48, "fr-FR": 30}}, "total": {"meanings": 28, "words": {"ar": 48, "fr-FR": 30}}}
             },
             {
-              "label": {"fr": "nom", "en": "noun", "de": "Substantiv", "es": "sustantivo", "it": "sostantivo"},
+              "label": {"en": "noun", "fr": "nom", "de": "Substantiv", "es": "sustantivo", "it": "sostantivo"},
               "selectable": true,
-              "counts": {"own": {"meanings": 369, "words": {"ar": 736, "fr-FR": 421}}, "total": {"meanings": 369, "words": {"ar": 738, "fr-FR": 421}}},
+              "counts": {"own": {"meanings": 370, "words": {"ar": 748, "fr-FR": 422}}, "total": {"meanings": 370, "words": {"ar": 750, "fr-FR": 422}}},
               "children": [
                 {
-                  "label": {"fr": "nom propre", "en": "proper noun", "de": "Eigenname", "es": "nombre propio", "it": "nome proprio"},
+                  "label": {"en": "proper noun", "fr": "nom propre", "de": "Eigenname", "es": "nombre propio", "it": "nome proprio"},
                   "selectable": true,
                   "counts": {"own": {"meanings": 12, "words": {"ar": 24}}, "total": {"meanings": 12, "words": {"ar": 24}}}
                 }
@@ -566,39 +566,39 @@
               "counts": {"own": {"meanings": 13, "words": {"ar": 26, "fr-FR": 10}}, "total": {"meanings": 13, "words": {"ar": 26, "fr-FR": 10}}}
             },
             {
-              "label": {"fr": "préposition", "en": "preposition", "de": "Präposition", "es": "preposición", "it": "preposizione"},
+              "label": {"en": "preposition", "fr": "préposition", "de": "Präposition", "es": "preposición", "it": "preposizione"},
               "selectable": true,
               "counts": {"own": {"meanings": 18, "words": {"ar": 38, "fr-FR": 23}}, "total": {"meanings": 18, "words": {"ar": 38, "fr-FR": 23}}}
             },
             {
-              "label": {"fr": "pronom", "en": "pronoun", "de": "Pronomen", "es": "pronombre", "it": "pronome"},
+              "label": {"en": "pronoun", "fr": "pronom", "de": "Pronomen", "es": "pronombre", "it": "pronome"},
               "selectable": true,
               "counts": {"own": {"meanings": 25, "words": {"ar": 50, "fr-FR": 43}}, "total": {"meanings": 25, "words": {"ar": 50, "fr-FR": 43}}}
             },
             {
-              "label": {"fr": "verbe", "en": "verb", "de": "Verb", "es": "verbo", "it": "verbo"},
+              "label": {"en": "verb", "fr": "verbe", "de": "Verb", "es": "verbo", "it": "verbo"},
               "selectable": true,
-              "counts": {"own": {"meanings": 98, "words": {"ar": 202, "fr-FR": 119}}, "total": {"meanings": 98, "words": {"ar": 202, "fr-FR": 119}}},
+              "counts": {"own": {"meanings": 99, "words": {"ar": 206, "fr-FR": 120}}, "total": {"meanings": 99, "words": {"ar": 206, "fr-FR": 120}}},
               "children": [
                 {
                   "label": {"fr": "verbe de forme dérivée (II–X)", "en": "derived verb form", "de": "abgeleiteter Verbstamm", "es": "verbo de forma derivada", "it": "verbo di forma derivata"},
                   "selectable": true,
-                  "counts": {"own": {"meanings": 39, "words": {"ar": 80}}, "total": {"meanings": 39, "words": {"ar": 80}}}
+                  "counts": {"own": {"meanings": 40, "words": {"ar": 84}}, "total": {"meanings": 40, "words": {"ar": 84}}}
                 },
                 {
-                  "label": {"fr": "transitivité", "en": "transitivity", "de": "Transitivität", "es": "transitividad", "it": "transitività"},
+                  "label": {"en": "transitivity", "fr": "transitivité", "de": "Transitivität", "es": "transitividad", "it": "transitività"},
                   "selectable": false,
-                  "counts": {"total": {"meanings": 94, "words": {"ar": 196}}},
+                  "counts": {"total": {"meanings": 95, "words": {"ar": 200}}},
                   "children": [
                     {
-                      "label": {"fr": "intransitif", "en": "intransitive", "de": "intransitiv", "es": "intransitivo", "it": "intransitivo"},
+                      "label": {"en": "intransitive", "fr": "intransitif", "de": "intransitiv", "es": "intransitivo", "it": "intransitivo"},
                       "selectable": true,
                       "counts": {"own": {"meanings": 44, "words": {"ar": 94}}, "total": {"meanings": 44, "words": {"ar": 94}}}
                     },
                     {
-                      "label": {"fr": "transitif", "en": "transitive", "de": "transitiv", "es": "transitivo", "it": "transitivo"},
+                      "label": {"en": "transitive", "fr": "transitif", "de": "transitiv", "es": "transitivo", "it": "transitivo"},
                       "selectable": true,
-                      "counts": {"own": {"meanings": 50, "words": {"ar": 102}}, "total": {"meanings": 50, "words": {"ar": 102}}}
+                      "counts": {"own": {"meanings": 51, "words": {"ar": 106}}, "total": {"meanings": 51, "words": {"ar": 106}}}
                     }
                   ]
                 }
@@ -611,22 +611,22 @@
     {
       "label": {"fr": "niveau de maîtrise", "en": "proficiency level", "de": "Niveaustufe", "es": "nivel de dominio", "it": "livello di padronanza"},
       "selectable": false,
-      "counts": {"total": {"meanings": 654, "words": {"ar": 1326}, "exercises": 1021}},
+      "counts": {"total": {"meanings": 657, "words": {"ar": 1344}, "exercises": 1027}},
       "children": [
         {
           "label": {"fr": "A1", "en": "A1", "de": "A1", "es": "A1", "it": "A1"},
           "selectable": true,
-          "counts": {"own": {"meanings": 408, "words": {"ar": 826}, "exercises": 349}, "total": {"meanings": 408, "words": {"ar": 826}, "exercises": 349}}
+          "counts": {"own": {"meanings": 409, "words": {"ar": 834}, "exercises": 349}, "total": {"meanings": 409, "words": {"ar": 834}, "exercises": 349}}
         },
         {
           "label": {"fr": "A2", "en": "A2", "de": "A2", "es": "A2", "it": "A2"},
           "selectable": true,
-          "counts": {"own": {"meanings": 143, "words": {"ar": 292}, "exercises": 222}, "total": {"meanings": 143, "words": {"ar": 292}, "exercises": 222}}
+          "counts": {"own": {"meanings": 146, "words": {"ar": 298}, "exercises": 222}, "total": {"meanings": 146, "words": {"ar": 298}, "exercises": 222}}
         },
         {
           "label": {"fr": "B1", "en": "B1", "de": "B1", "es": "B1", "it": "B1"},
           "selectable": true,
-          "counts": {"own": {"meanings": 91, "words": {"ar": 184}, "exercises": 333}, "total": {"meanings": 91, "words": {"ar": 184}, "exercises": 333}}
+          "counts": {"own": {"meanings": 92, "words": {"ar": 188}, "exercises": 339}, "total": {"meanings": 92, "words": {"ar": 188}, "exercises": 339}}
         },
         {
           "label": {"fr": "B2", "en": "B2", "de": "B2", "es": "B2", "it": "B2"},
@@ -638,12 +638,12 @@
     {
       "label": {"fr": "registre de langue", "en": "language register", "de": "Sprachregister", "es": "registro lingüístico", "it": "registro linguistico"},
       "selectable": false,
-      "counts": {"total": {"meanings": 654, "words": {"ar": 1326, "fr-FR": 778}}},
+      "counts": {"total": {"meanings": 657, "words": {"ar": 1344, "fr-FR": 782}}},
       "children": [
         {
           "label": {"fr": "courant", "en": "common", "de": "gebräuchlich", "es": "común", "it": "comune"},
           "selectable": true,
-          "counts": {"own": {"meanings": 654, "words": {"ar": 1310, "fr-FR": 778}}, "total": {"meanings": 654, "words": {"ar": 1310, "fr-FR": 778}}}
+          "counts": {"own": {"meanings": 657, "words": {"ar": 1328, "fr-FR": 782}}, "total": {"meanings": 657, "words": {"ar": 1328, "fr-FR": 782}}}
         },
         {
           "label": {"fr": "familier", "en": "colloquial", "de": "umgangssprachlich", "es": "coloquial", "it": "colloquiale"},

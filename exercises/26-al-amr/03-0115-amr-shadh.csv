@@ -1,8 +1,8 @@
 ﻿topic;item;attribute;section;index;locale;value
 0115-1;_;title;;;fr-FR;Impératifs particuliers
 ;;;;;ar-SA;أمر خاص
-;;wording;;;fr-FR;Traduisez (à un homme)
-;;;;;ar-SA;ترجم
+;;wording;;;fr-FR;Traduisez en vous adressant à un homme
+;;;;;ar-SA;ترجم مخاطبًا رجلًا
 ;;categories;;;;niv-b1
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;

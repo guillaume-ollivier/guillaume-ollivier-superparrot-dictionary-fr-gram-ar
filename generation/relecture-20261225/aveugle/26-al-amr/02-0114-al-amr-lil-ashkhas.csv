@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0114-1;_;title;;;fr-FR;L'impératif par personne
+;;;;;ar-SA;الأمر
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Écris ! (à une femme)}
+;;answer;;;;???
+;2;question;;;;{?1§Asseyez-vous ! (à des hommes)}
+;;answer;;;;???
+;3;question;;;;{?1§Ouvrez les livres ! (à des hommes)}
+;;answer;;;;???
+;4;question;;;;{?1§Bois ! (à une femme)}
+;;answer;;;;???
+;5;question;;;;{?1§Sortez ! (à des femmes)}
+;;answer;;;;???
+;6;question;;;;{?1§Écoutez ! (à deux personnes)}
+;;answer;;;;???

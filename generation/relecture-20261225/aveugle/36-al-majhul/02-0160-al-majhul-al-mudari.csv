@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0160-1;_;title;;;fr-FR;Passif à l'inaccompli
+;;;;;ar-SA;المضارع المبني للمجهول
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§On dit qu'il est malade}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Le musée ouvre à neuf heures}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Il y a un problème}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Ce livre est lu partout}{type=affix§.}
+;;answer;;;;???

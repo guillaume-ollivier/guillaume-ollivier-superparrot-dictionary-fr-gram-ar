@@ -7,8 +7,8 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Si j'étais riche, j'achèterais une maison}{type=affix§.}
-;;answer;;;;{?1§لو كنت غنيا لاشتريت بيتا}{type=affix§.}
+;;answer;;;;{?1§{لو كنت غنيا لاشتريت بيتا|لو كنت غنيا، لاشتريت بيتا|لو كنت غنيا اشتريت بيتا|لو كنت غنيا، اشتريت بيتا|لو كنت غنيا لاشتريت منزلا|لو كنت غنيا، لاشتريت منزلا|لو كنت غنيا اشتريت منزلا|لو كنت غنيا، اشتريت منزلا}}{type=affix§.}
 ;2;question;;;;{?1§Si tu avais étudié, tu aurais réussi}{type=affix§.}
-;;answer;;;;{?1§لو درست لنجحت}{type=affix§.}
+;;answer;;;;{?1§{لو درست لنجحت|لو درست، لنجحت|لو كنت قد درست لنجحت|لو كنت قد درست، لنجحت}}{type=affix§.}
 ;3;question;;;;{?1§Si j'avais su, je ne serais pas venu}{type=affix§.}
-;;answer;;;;{?1§لو عرفت لما جئت}{type=affix§.}
+;;answer;;;;{?1§{لو عرفت لما جئت|لو عرفت، لما جئت}}{type=affix§.}

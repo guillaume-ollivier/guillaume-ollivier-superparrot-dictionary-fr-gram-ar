@@ -26,7 +26,7 @@ lang: ar
 | *[ar] ع /ʕajn/* | _ʿayn_ | contraction du fond de la gorge, voisée ; sans équivalent français |
 | *[ar] غ /ɣajn/* | _ġayn_ | r grasseyé parisien |
 
-**4** Les paires à distinguer à l'oreille : _س_ / _ص_, _د_ / _ض_, _ت_ / _ط_, _ذ_ / _ظ_. Le sens change : *[ar] سَيْف /sajf/* _sayf_ (épée), *[ar] صَيْف /sˤajf/* _ṣayf_ (été).
+**4** Les paires à distinguer à l'oreille : *[ar] س /siːn/* / *[ar] ص /sˤaːd/*, *[ar] د /daːl/* / *[ar] ض /dˤaːd/*, *[ar] ت /taːʔ/* / *[ar] ط /tˤaːʔ/*, *[ar] ذ /ðaːl/* / *[ar] ظ /ðˤaːʔ/*. Le sens change : *[ar] سَيْف /sajf/* _sayf_ (épée), *[ar] صَيْف /sˤajf/* _ṣayf_ (été).
 
 > *الصَّيْفُ حَارٌّ.*
 > _aṣ-ṣayfu ḥārrun._

@@ -9,6 +9,6 @@ lang: ar
 > _udrus tanǧaḥ._
 > Étudie, (et) tu réussiras.
 
-**2** La même construction se trouve après une défense ou une question : *لَا تَتَأَخَّرْ تَنْدَمْ* — rare hors de la langue soutenue.
+**2** La même construction se trouve après une question ou une défense — rare hors de la langue soutenue. Après une défense, la conséquence doit découler du fait de **ne pas** agir : *لَا تَكْسَلْ تَنْجَحْ* (ne sois pas paresseux, tu réussiras). Pour une menace (« sinon… »), on dit *وَإِلَّا* : *لَا تَتَأَخَّرْ وَإِلَّا نَدِمْتَ* (ne sois pas en retard, sinon tu le regretteras).
 
 **3** C'est la même logique que la phrase conditionnelle (§37.1) : *إِنْ تَدْرُسْ تَنْجَحْ* (si tu étudies, tu réussiras).

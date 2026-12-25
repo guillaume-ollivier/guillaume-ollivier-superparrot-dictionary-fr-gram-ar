@@ -12,7 +12,7 @@ lang: ar
 | *كَأَنَّ* _kaʾanna_ | comme si | *كَأَنَّ الأَرْضَ بَحْرٌ* |
 | *لَيْتَ* _layta_ | si seulement | *لَيْتَ الشَّبَابَ يَعُودُ* |
 
-**2** *لٰكِنْ* _lākin_ (sans _šadda_) se construit sans changement de cas : *لٰكِنِ الحَدِيقَةُ جَمِيلَةٌ*. Sans voyelles, les deux s'écrivent *لكن* (le premier alif n'est jamais écrit).
+**2** *لٰكِنْ* _lākin_ (sans _šadda_) se construit sans changement de cas : *لٰكِنِ الحَدِيقَةُ جَمِيلَةٌ*. *لٰكِنَّ* veut un nom ou un pronom suffixe après lui (*لٰكِنَّهَا*, §22.4) ; devant un verbe, on emploie *لٰكِنْ* : *لٰكِنْ لَمْ يَأْتِ* (mais il n'est pas venu). Sans voyelles, les deux s'écrivent *لكن* (le premier alif n'est jamais écrit). Tous deux sont très souvent précédés de *وَ* : *وَلٰكِنَّ*, *وَلٰكِنْ* (_ولكن_).
 
 > *لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا.*
 > _layta š-šabāba yaʿūdu yawman._

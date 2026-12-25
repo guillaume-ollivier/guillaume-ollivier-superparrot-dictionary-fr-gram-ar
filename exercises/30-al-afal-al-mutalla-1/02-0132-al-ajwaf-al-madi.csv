@@ -6,15 +6,15 @@
 ;;categories;;;;niv-b1
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§أنا (قال)}
+;1;question;;;;أنا {?1§قال}
 ;;answer;;;;{?1§قلت}
-;2;question;;;;{?1§نحن (زار)}
+;2;question;;;;نحن {?1§زار}
 ;;answer;;;;{?1§زرنا}
-;3;question;;;;{?1§أنا (باع)}
+;3;question;;;;أنا {?1§باع}
 ;;answer;;;;{?1§بعت}
-;4;question;;;;{?1§هي (نام)}
+;4;question;;;;هي {?1§نام}
 ;;answer;;;;{?1§نامت}
-;5;question;;;;{?1§أنا (نام)}
+;5;question;;;;أنا {?1§نام}
 ;;answer;;;;{?1§نمت}
-;6;question;;;;{?1§هم (قال)}
+;6;question;;;;هم {?1§قال}
 ;;answer;;;;{?1§قالوا}

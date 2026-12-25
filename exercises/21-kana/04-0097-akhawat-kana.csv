@@ -7,10 +7,10 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Il est devenu médecin}{type=affix§.}
-;;answer;;;;{?1§{أصبح طبيبا|اصبح طبيبا|صار طبيبا}}{type=affix§.}
+;;answer;;;;{?1§{أصبح طبيبا|اصبح طبيبا|صار طبيبا|هو أصبح طبيبا|هو اصبح طبيبا|هو صار طبيبا}}{type=affix§.}
 ;2;question;;;;{?1§Il est encore petit}{type=affix§.}
-;;answer;;;;{?1§{ما زال صغيرا|لا يزال صغيرا}}{type=affix§.}
-;3;question;;;;{?1§Il fait de plus en plus froid}{type=affix§.}
-;;answer;;;;{?1§صار الجو باردا}{type=affix§.}
+;;answer;;;;{?1§{ما زال صغيرا|لا يزال صغيرا|هو ما زال صغيرا|هو لا يزال صغيرا}}{type=affix§.}
+;3;question;;;;{?1§Le temps est devenu froid}{type=affix§.}
+;;answer;;;;{?1§{صار الجو باردا|أصبح الجو باردا|اصبح الجو باردا|صار الطقس باردا|أصبح الطقس باردا|اصبح الطقس باردا|الجو صار باردا|الجو أصبح باردا|الجو اصبح باردا|الطقس صار باردا|الطقس أصبح باردا|الطقس اصبح باردا}}{type=affix§.}
 ;4;question;;;;{?1§Il travaille toujours à la banque}{type=affix§.}
-;;answer;;;;{?1§{ما زال يعمل في البنك|لا يزال يعمل في البنك}}{type=affix§.}
+;;answer;;;;{?1§{ما زال يعمل في البنك|لا يزال يعمل في البنك|هو ما زال يعمل في البنك|هو لا يزال يعمل في البنك}}{type=affix§.}

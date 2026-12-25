@@ -20,4 +20,4 @@ lang: ar
 | *كِتَابَانِ* | *كِتَابَا الطَّالِبِ* (les deux livres de l'étudiant) |
 | *مُعَلِّمُونَ* | *مُعَلِّمُو المَدْرَسَةِ* (les instituteurs de l'école) |
 
-On tape *معلمو* : pas d'alif après ce _و_, contrairement aux verbes (§17.3).
+On tape *معلمو* : pas d'alif après ce _و_, contrairement aux verbes (§17.3). En fonction de complément, les formes en _-ayni_ / _-īna_ perdent de même leur _n_ : *كِتَابَيِ الطَّالِبِ*, *مُعَلِّمِي المَدْرَسَةِ* (§33.4).

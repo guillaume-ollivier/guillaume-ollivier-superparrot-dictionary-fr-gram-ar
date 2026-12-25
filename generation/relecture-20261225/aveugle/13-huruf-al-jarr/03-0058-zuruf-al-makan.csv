@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0058-1;_;title;;;fr-FR;Localiser
+;;;;;ar-SA;ظروف المكان
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§sous le lit}
+;;answer;;;;???
+;2;question;;;;{?1§au-dessus de la porte}
+;;answer;;;;???
+;3;question;;;;{?1§derrière la maison}
+;;answer;;;;???
+;4;question;;;;{?1§entre la maison et l'école}
+;;answer;;;;???
+;5;question;;;;{?1§à côté de la banque}
+;;answer;;;;???
+;6;question;;;;{?1§La chatte est sous le lit}{type=affix§.}
+;;answer;;;;???

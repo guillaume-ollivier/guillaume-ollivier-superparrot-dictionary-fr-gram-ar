@@ -11,9 +11,9 @@
 ;2;question;;;;{?1§au-dessus de la porte}
 ;;answer;;;;{?1§فوق الباب}
 ;3;question;;;;{?1§derrière la maison}
-;;answer;;;;{?1§{خلف البيت|وراء البيت}}
+;;answer;;;;{?1§{خلف البيت|وراء البيت|خلف المنزل|وراء المنزل}}
 ;4;question;;;;{?1§entre la maison et l'école}
-;;answer;;;;{?1§بين البيت والمدرسة}
+;;answer;;;;{?1§{بين البيت والمدرسة|بين المنزل والمدرسة}}
 ;5;question;;;;{?1§à côté de la banque}
 ;;answer;;;;{?1§بجانب البنك}
 ;6;question;;;;{?1§La chatte est sous le lit}{type=affix§.}

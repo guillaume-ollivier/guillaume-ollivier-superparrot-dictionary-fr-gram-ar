@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0092-1;_;title;;;fr-FR;Phrases avec laysa
+;;;;;ar-SA;جمل بليس
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je ne suis pas médecin}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§La maison n'est pas grande}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Elle n'est pas fatiguée}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Je n'ai pas le temps}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Ils ne sont pas étudiants}{type=affix§.}
+;;answer;;;;???

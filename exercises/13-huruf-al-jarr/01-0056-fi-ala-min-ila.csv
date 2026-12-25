@@ -6,13 +6,13 @@
 ;;categories;;;;niv-a1
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§à la maison}
-;;answer;;;;{?1§في البيت}
+;1;question;;;;{?1§à la maison}{type=clue§où l'on est}
+;;answer;;;;{?1§{في البيت|في المنزل}}
 ;2;question;;;;{?1§sur la table}
 ;;answer;;;;{?1§على الطاولة}
 ;3;question;;;;{?1§de Tunisie}
 ;;answer;;;;{?1§من تونس}
-;4;question;;;;{?1§à l'école}
+;4;question;;;;{?1§à l'école}{type=clue§où l'on va}
 ;;answer;;;;{?1§{إلى المدرسة|الى المدرسة}}
 ;5;question;;;;{?1§du matin au soir}
 ;;answer;;;;{?1§{من الصباح إلى المساء|من الصباح الى المساء}}

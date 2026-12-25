@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0052-1;_;title;;;fr-FR;Possessifs pluriels
+;;;;;ar-SA;الضمائر المتصلة
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§notre maison}
+;;answer;;;;???
+;2;question;;;;{?1§votre maison (à des hommes)}
+;;answer;;;;???
+;3;question;;;;{?1§leur maison (à eux)}
+;;answer;;;;???
+;4;question;;;;{?1§leur maison (à elles)}
+;;answer;;;;???
+;5;question;;;;{?1§leur maison (à eux deux)}
+;;answer;;;;???
+;6;question;;;;{?1§Notre école est proche}{type=affix§.}
+;;answer;;;;???

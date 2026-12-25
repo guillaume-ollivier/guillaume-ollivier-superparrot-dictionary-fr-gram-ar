@@ -1,0 +1,40 @@
+## §28.1  exercises/28-al-awzan-2-4/01-0121-fa-ala.csv
+  0121-1/4  Elle a brisé le verre | كسرت الكأس ⇒ هي كسرت الكاس   الكاس (nulle part)
+
+## §28.3  exercises/28-al-awzan-2-4/03-0123-afala.csv
+  0123-1/2  J'ai envoyé la lettre | أرسلت الرسالة ⇒ انا ارسلت الرسالة   ارسلت (nulle part)
+  0123-1/3  Elle a fermé la porte | أغلقت الباب ⇒ هي اغلقت الباب   اغلقت (nulle part)
+  0123-1/4  Nous avons terminé le travail | أكملنا العمل ⇒ نحن اكملنا العمل   اكملنا (nulle part)
+
+## §28.4  exercises/28-al-awzan-2-4/04-0124-mudari-2-4.csv
+  0124-2/3  Nous voyageons demain | نسافر غدا ⇒ سنسافر غدا   سنسافر (nulle part)
+  0124-2/3  Nous voyageons demain | نسافر غدا ⇒ نحن سنسافر غدا   سنسافر (nulle part)
+
+## §29.2  exercises/29-al-awzan-5-10/02-0126-tafaala-6.csv
+  0126-1/1  Les étudiants ont coopéré | تعاون الطلاب ⇒ الطلاب تعاونوا   تعاونوا (nulle part)
+
+## §29.3  exercises/29-al-awzan-5-10/03-0127-infaala.csv
+  0127-1/1  Le verre s'est cassé | انكسرت الكأس ⇒ الكاس انكسرت   الكاس (nulle part)
+
+## §29.4  exercises/29-al-awzan-5-10/04-0128-iftaala.csv
+  0128-1/1  Les ministres se sont réunis hier | اجتمع الوزراء أمس ⇒ الوزراء اجتمعوا أمس   اجتمعوا (nulle part)
+  0128-1/2  J'écoute la radio | أستمع إلى الراديو ⇒ أستمع إلى المذياع   المذياع (nulle part)
+  0128-1/2  J'écoute la radio | أستمع إلى الراديو ⇒ أستمع للراديو   للراديو (nulle part)
+  0128-1/2  J'écoute la radio | أستمع إلى الراديو ⇒ أستمع للمذياع   للمذياع (nulle part)
+  0128-1/2  J'écoute la radio | أستمع إلى الراديو ⇒ أنا أستمع إلى المذياع   المذياع (nulle part)
+  0128-1/2  J'écoute la radio | أستمع إلى الراديو ⇒ أنا أستمع للراديو   للراديو (nulle part)
+  0128-1/2  J'écoute la radio | أستمع إلى الراديو ⇒ أنا أستمع للمذياع   للمذياع (nulle part)
+
+## §29.5  exercises/29-al-awzan-5-10/05-0129-istafala.csv
+  0129-1/1  Nous utilisons l'ordinateur | نستعمل الحاسوب ⇒ نستخدم الحاسوب   نستخدم (nulle part)
+  0129-1/1  Nous utilisons l'ordinateur | نستعمل الحاسوب ⇒ نستخدم الكمبيوتر   نستخدم (nulle part), الكمبيوتر (nulle part)
+  0129-1/1  Nous utilisons l'ordinateur | نستعمل الحاسوب ⇒ نحن نستخدم الحاسوب   نستخدم (nulle part)
+  0129-1/1  Nous utilisons l'ordinateur | نستعمل الحاسوب ⇒ نحن نستخدم الكمبيوتر   نستخدم (nulle part), الكمبيوتر (nulle part)
+
+## §31.4  exercises/31-al-afal-al-mutalla-2/04-0138-al-mahmuz.csv
+  0138-1/6  Ils lisent | يقرؤون ⇒ يقرأون   يقرأون (nulle part)
+
+## §31.5  exercises/31-al-afal-al-mutalla-2/05-0139-al-lafif.csv
+  0139-1/5  Il viendra demain | سيأتي غدا ⇒ سيجيء غدا   سيجيء (nulle part)
+  0139-1/5  Il viendra demain | سيأتي غدا ⇒ هو سياتي غدا   سياتي (nulle part)
+  0139-1/5  Il viendra demain | سيأتي غدا ⇒ هو سيجيء غدا   سيجيء (nulle part)

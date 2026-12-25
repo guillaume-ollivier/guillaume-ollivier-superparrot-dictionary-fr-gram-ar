@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0018-1;_;title;;;fr-FR;Formules de politesse
+;;;;;ar-SA;عبارات المجاملة
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Merci beaucoup}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§De rien}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§S'il te plaît (à une femme)}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Désolé}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Désolée}{type=affix§.}
+;;answer;;;;???
+;6;question;;;;{?1§Un café, s'il vous plaît}{type=affix§.}
+;;answer;;;;???

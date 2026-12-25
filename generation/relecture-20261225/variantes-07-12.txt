@@ -1,0 +1,18 @@
+## §7.1  exercises/07-al-adad-as-salim/01-0029-al-muthanna.csv
+  0029-2/2  J'ai deux sœurs | عندي أختان ⇒ لي أختان   لي (nulle part)
+  0029-2/3  J'ai deux frères | عندي أخوان ⇒ لي أخوان   لي (nulle part)
+
+## §8.3  exercises/08-jam-at-taksir/03-0036-awzan-2.csv
+  0036-1/4  طالب | طلاب ⇒ طلبة   طلبة (nulle part)
+
+## §8.4  exercises/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.csv
+  0037-1/2  Les hommes sont grands | الرجال كبار ⇒ الرجال طوال   طوال (nulle part)
+  0037-1/2  Les hommes sont grands | الرجال كبار ⇒ الرجال طويلون   طويلون (nulle part)
+  0037-1/3  les nouveaux étudiants | الطلاب الجدد ⇒ الطلبة الجدد   الطلبة (nulle part)
+  0037-1/4  Les filles sont petites | البنات صغيرات ⇒ البنات صغار   صغار (nulle part)
+
+## §10.3  exercises/10-asma-al-ishara/03-0044-haulai-ulaika.csv
+  0044-1/1  Ce sont des étudiants | هؤلاء طلاب ⇒ هؤلاء طلبة   طلبة (nulle part)
+
+## §12.5  exercises/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.csv
+  0055-1/4  Je t'aime | أحبك ⇒ انا احبك   احبك (nulle part)

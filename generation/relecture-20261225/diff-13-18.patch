@@ -1,0 +1,554 @@
+diff -ruN generation/relecture-20261225/avant/cours/13-huruf-al-jarr/03-0058-zuruf-al-makan.md resources/cours/13-huruf-al-jarr/03-0058-zuruf-al-makan.md
+--- generation/relecture-20261225/avant/cours/13-huruf-al-jarr/03-0058-zuruf-al-makan.md	2026-11-10 17:15:49
++++ resources/cours/13-huruf-al-jarr/03-0058-zuruf-al-makan.md	2026-12-25 07:53:50
+@@ -3,7 +3,7 @@
+ ---
+ # Les adverbes de lieu
+ 
+-**1** Ces mots s'emploient comme des prépositions, suivis du **génitif** (ils sont en annexion, et finissent en _-a_) :
++**1** Ces mots s'emploient comme des prépositions, suivis du **génitif** (ils sont en annexion ; presque tous finissent en _-a_, sauf *بِجَانِبِ*) :
+ 
+ | mot | sens |
+ | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/13-huruf-al-jarr/04-0059-hunaka.md resources/cours/13-huruf-al-jarr/04-0059-hunaka.md
+--- generation/relecture-20261225/avant/cours/13-huruf-al-jarr/04-0059-hunaka.md	2026-11-10 17:15:49
++++ resources/cours/13-huruf-al-jarr/04-0059-hunaka.md	2026-12-25 07:50:30
+@@ -9,10 +9,12 @@
+ > _hunāka maṭʿamun qarībun._
+ > Il y a un restaurant proche.
+ 
+-**2** Avec un complément de lieu, on met le **lieu en tête** et le sujet indéfini ensuite (un indéfini ne peut pas commencer une phrase nominale) :
++**2** Avec un complément de lieu, on met le plus souvent le **lieu en tête** et le sujet indéfini ensuite (un nom indéfini seul ne commence pas, en règle générale, une phrase nominale) :
+ 
+ > *فِي الغُرْفَةِ سَرِيرٌ وَطَاوِلَةٌ.*
+ > _fī l-ġurfati sarīrun wa-ṭāwilatun._
+ > Dans la chambre, il y a un lit et une table.
++
++On peut aussi garder *هُنَاكَ* en tête et mettre le lieu à la fin : *هُنَاكَ سَرِيرٌ فِي الغُرْفَةِ*. Notez que *سُوق* (marché) est féminin, parfois masculin : *سُوقٌ كَبِيرَةٌ* ou *سُوقٌ كَبِيرٌ*.
+ 
+ **3** *هُنَا* _hunā_ = ici ; *هُنَاكَ* = là-bas. Négation : *لَيْسَ هُنَاكَ* (il n'y a pas) (§20.2).
+diff -ruN generation/relecture-20261225/avant/cours/13-huruf-al-jarr/05-0060-al-milkiyya.md resources/cours/13-huruf-al-jarr/05-0060-al-milkiyya.md
+--- generation/relecture-20261225/avant/cours/13-huruf-al-jarr/05-0060-al-milkiyya.md	2026-11-10 17:15:49
++++ resources/cours/13-huruf-al-jarr/05-0060-al-milkiyya.md	2026-12-25 07:50:30
+@@ -17,4 +17,6 @@
+ | *لِـ* + suffixe | lien durable, parenté | *لِي أَخٌ* (j'ai un frère) |
+ | *مَعَ* + suffixe | sur soi, en ce moment | *مَعِي قَلَمٌ* (j'ai un stylo sur moi) |
+ 
++*عِنْدَ* est le plus général : il sert aussi pour la parenté (*عِنْدِي أَخٌ*, j'ai un frère).
++
+ **3** Avec un nom possesseur : *عِنْدَ أَحْمَدَ سَيَّارَةٌ* (Ahmed a une voiture). Au passé : *كَانَ عِنْدِي* (§21.1). Négation : *لَيْسَ عِنْدِي* (je n'ai pas) (§20.2).
+diff -ruN generation/relecture-20261225/avant/exercises/13-huruf-al-jarr/01-0056-fi-ala-min-ila.csv exercises/13-huruf-al-jarr/01-0056-fi-ala-min-ila.csv
+--- generation/relecture-20261225/avant/exercises/13-huruf-al-jarr/01-0056-fi-ala-min-ila.csv	2026-10-11 20:48:31
++++ exercises/13-huruf-al-jarr/01-0056-fi-ala-min-ila.csv	2026-12-25 07:52:53
+@@ -6,13 +6,13 @@
+ ;;categories;;;;niv-a1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§à la maison}
++;1;question;;;;{?1§à la maison}{type=clue§où l'on est}
+ ;;answer;;;;{?1§في البيت}
+ ;2;question;;;;{?1§sur la table}
+ ;;answer;;;;{?1§على الطاولة}
+ ;3;question;;;;{?1§de Tunisie}
+ ;;answer;;;;{?1§من تونس}
+-;4;question;;;;{?1§à l'école}
++;4;question;;;;{?1§à l'école}{type=clue§où l'on va}
+ ;;answer;;;;{?1§{إلى المدرسة|الى المدرسة}}
+ ;5;question;;;;{?1§du matin au soir}
+ ;;answer;;;;{?1§{من الصباح إلى المساء|من الصباح الى المساء}}
+diff -ruN generation/relecture-20261225/avant/exercises/13-huruf-al-jarr/04-0059-hunaka.csv exercises/13-huruf-al-jarr/04-0059-hunaka.csv
+--- generation/relecture-20261225/avant/exercises/13-huruf-al-jarr/04-0059-hunaka.csv	2026-10-11 20:48:31
++++ exercises/13-huruf-al-jarr/04-0059-hunaka.csv	2026-12-25 07:52:53
+@@ -9,10 +9,10 @@
+ ;1;question;;;;{?1§Il y a un restaurant proche}{type=affix§.}
+ ;;answer;;;;{?1§هناك مطعم قريب}{type=affix§.}
+ ;2;question;;;;{?1§Dans la chambre, il y a un lit}{type=affix§.}
+-;;answer;;;;{?1§في الغرفة سرير}{type=affix§.}
++;;answer;;;;{?1§{في الغرفة سرير|هناك سرير في الغرفة}}{type=affix§.}
+ ;3;question;;;;{?1§Il y a un problème}{type=affix§.}
+ ;;answer;;;;{?1§هناك مشكلة}{type=affix§.}
+ ;4;question;;;;{?1§ici}
+ ;;answer;;;;{?1§هنا}
+ ;5;question;;;;{?1§Dans la ville, il y a un grand marché}{type=affix§.}
+-;;answer;;;;{?1§في المدينة سوق كبير}{type=affix§.}
++;;answer;;;;{?1§{في المدينة سوق كبيرة|في المدينة سوق كبير|هناك سوق كبيرة في المدينة|هناك سوق كبير في المدينة}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/14-al-istifham/01-0061-hal.md resources/cours/14-al-istifham/01-0061-hal.md
+--- generation/relecture-20261225/avant/cours/14-al-istifham/01-0061-hal.md	2026-11-10 17:15:49
++++ resources/cours/14-al-istifham/01-0061-hal.md	2026-12-25 07:50:40
+@@ -9,7 +9,7 @@
+ > _hal ʾanta ṭālibun?_
+ > Es-tu étudiant ?
+ 
+-**2** *أَ* _ʾa-_, collé au premier mot, a le même sens, plus littéraire : *أَأَنْتَ طَالِبٌ؟*
++**2** *أَ* _ʾa-_, collé au premier mot, a le même sens, plus littéraire : *أَأَنْتَ طَالِبٌ؟* Devant une négation, seul *أَ* s'emploie (*هَلْ* ne se met pas devant une négation) : *أَلَيْسَ كَذٰلِكَ؟* _ʾa-laysa kaḏālika?_ (n'est-ce pas ?).
+ 
+ **3** Réponses : *نَعَمْ* _naʿam_ (oui), *لَا* _lā_ (non). Pour répondre « si » à une question négative : *بَلَى* _balā_.
+ 
+diff -ruN generation/relecture-20261225/avant/cours/14-al-istifham/02-0062-man-ma-madha.md resources/cours/14-al-istifham/02-0062-man-ma-madha.md
+--- generation/relecture-20261225/avant/cours/14-al-istifham/02-0062-man-ma-madha.md	2026-11-10 17:15:49
++++ resources/cours/14-al-istifham/02-0062-man-ma-madha.md	2026-12-25 07:50:50
+@@ -16,4 +16,6 @@
+ | *مَا* _mā_ | devant un nom | *مَا هٰذَا؟* (qu'est-ce que c'est ?), *مَا اسْمُكَ؟* |
+ | *مَاذَا* _māḏā_ | devant un verbe | *مَاذَا تَدْرُسُ؟* (qu'étudies-tu ?) |
+ 
+-**3** *مَا* est aussi la négation du passé (§18.1) : le contexte tranche.
++**3** *مَا* est aussi la négation du passé (§19.1) : le contexte tranche.
++
++**4** Devant un nom défini, on intercale volontiers le pronom de 3ᵉ personne : *مَنْ هُوَ المُدِيرُ؟* (qui est le directeur ?), à côté de *مَنِ المُدِيرُ؟*.
+diff -ruN generation/relecture-20261225/avant/cours/14-al-istifham/03-0063-ayna-mata-kayfa.md resources/cours/14-al-istifham/03-0063-ayna-mata-kayfa.md
+--- generation/relecture-20261225/avant/cours/14-al-istifham/03-0063-ayna-mata-kayfa.md	2026-11-10 17:15:49
++++ resources/cours/14-al-istifham/03-0063-ayna-mata-kayfa.md	2026-12-25 08:02:52
+@@ -8,11 +8,13 @@
+ | *أَيْنَ* _ʾayna_ | où | *أَيْنَ المَحَطَّةُ؟* (où est la gare ?) |
+ | *مِنْ أَيْنَ* | d'où | *مِنْ أَيْنَ أَنْتِ؟* |
+ | *إِلَى أَيْنَ* | où (direction) | *إِلَى أَيْنَ تَذْهَبُ؟* (où vas-tu ?) |
+-| *مَتَى* _matā_ | quand | *مَتَى الامْتِحَانُ؟* (quand est l'examen ?) |
++| *مَتَى* _matā_ | quand | *مَتَى الاِمْتِحَانُ؟* (quand est l'examen ?) |
+ | *كَيْفَ* _kayfa_ | comment | *كَيْفَ حَالُكَ؟* |
+ 
+ > *مَتَى تَبْدَأُ الحِصَّةُ؟*
+ > _matā tabdaʾu l-ḥiṣṣatu?_
+ > Quand le cours commence-t-il ?
+ 
+-L'interrogatif est **toujours en tête**, sans inversion du sujet.
++L'interrogatif se place **en tête** de la phrase, avec sa préposition s'il en a une (*مِنْ أَيْنَ*, *إِلَى أَيْنَ*) ; le reste garde son ordre, sans l'inversion du sujet que fait le français.
++
++Pour la direction, *أَيْنَ* seul se dit aussi : *أَيْنَ تَذْهَبُ؟* Devant un nom défini, on intercale volontiers le pronom (§14.2) : *كَيْفَ هِيَ المَدِينَةُ؟* (comment est la ville ?), à côté de *كَيْفَ المَدِينَةُ؟*.
+diff -ruN generation/relecture-20261225/avant/cours/14-al-istifham/04-0064-kam.md resources/cours/14-al-istifham/04-0064-kam.md
+--- generation/relecture-20261225/avant/cours/14-al-istifham/04-0064-kam.md	2026-11-10 17:15:49
++++ resources/cours/14-al-istifham/04-0064-kam.md	2026-12-25 07:53:50
+@@ -15,4 +15,4 @@
+ 
+ Attention : singulier (*طَالِبًا*), jamais pluriel. Sans voyelles, on écrit l'alif du _tanwīn_ : *طالبا*.
+ 
+-**2** Le prix : *بِكَمْ هٰذَا؟* _bi-kam hāḏā?_ (combien ça coûte ?). L'heure : *كَمِ السَّاعَةُ؟* (quelle heure est-il ?) (§16.5).
++**2** Le prix : *بِكَمْ هٰذَا؟* _bi-kam hāḏā?_ (combien ça coûte ?). Après *بِكَمْ*, le nom peut aussi être au génitif : *بِكَمْ دُولَارًا؟* ou *بِكَمْ دُولَارٍ؟* (pour combien de dollars ?). L'heure : *كَمِ السَّاعَةُ؟* (quelle heure est-il ?) (§16.5).
+diff -ruN generation/relecture-20261225/avant/cours/14-al-istifham/05-0065-limadha-ayy.md resources/cours/14-al-istifham/05-0065-limadha-ayy.md
+--- generation/relecture-20261225/avant/cours/14-al-istifham/05-0065-limadha-ayy.md	2026-11-10 17:15:49
++++ resources/cours/14-al-istifham/05-0065-limadha-ayy.md	2026-12-25 07:51:01
+@@ -9,10 +9,10 @@
+ > _limāḏā ʾanta hunā? — li-ʾanna ʿindī darsan._
+ > Pourquoi es-tu ici ? — Parce que j'ai un cours.
+ 
+-**2** *أَيّ* _ʾayy_ = quel, quelle : il est suivi d'un nom au génitif, en annexion.
++**2** *أَيّ* _ʾayy_ = quel, quelle : il est suivi d'un nom au génitif, en annexion. *أَيّ* lui-même prend le cas de sa fonction : ici complément d'objet, donc accusatif (_ʾayya_).
+ 
+-> *أَيُّ كِتَابٍ تُرِيدُ؟*
+-> _ʾayyu kitābin turīdu?_
++> *أَيَّ كِتَابٍ تُرِيدُ؟*
++> _ʾayya kitābin turīdu?_
+ > Quel livre veux-tu ?
+ 
+ **3** *أَيَّة* est la forme féminine, facultative : *أَيُّ سَيَّارَةٍ* ou *أَيَّةُ سَيَّارَةٍ*.
+diff -ruN generation/relecture-20261225/avant/exercises/14-al-istifham/01-0061-hal.csv exercises/14-al-istifham/01-0061-hal.csv
+--- generation/relecture-20261225/avant/exercises/14-al-istifham/01-0061-hal.csv	2026-10-11 20:48:31
++++ exercises/14-al-istifham/01-0061-hal.csv	2026-12-25 07:52:53
+@@ -7,12 +7,12 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Es-tu étudiant}{type=affix§?}
+-;;answer;;;;{?1§{هل أنت طالب|هل انت طالب}}{type=affix§؟}
++;;answer;;;;{?1§{هل أنت طالب|هل انت طالب|أأنت طالب|اانت طالب}}{type=affix§؟}
+ ;2;question;;;;{?1§Est-ce que la maison est grande}{type=affix§?}
+ ;;answer;;;;{?1§هل البيت كبير}{type=affix§؟}
+ ;3;question;;;;{?1§As-tu une voiture}{type=affix§?}
+-;;answer;;;;{?1§هل عندك سيارة}{type=affix§؟}
++;;answer;;;;{?1§{هل عندك سيارة|أعندك سيارة|اعندك سيارة}}{type=affix§؟}
+ ;4;question;;;;{?1§Y a-t-il un restaurant ici}{type=affix§?}
+-;;answer;;;;{?1§هل هناك مطعم هنا}{type=affix§؟}
++;;answer;;;;{?1§{هل هناك مطعم هنا|أهناك مطعم هنا|اهناك مطعم هنا}}{type=affix§؟}
+ ;5;question;;;;{?1§Est-elle égyptienne}{type=affix§?}
+-;;answer;;;;{?1§هل هي مصرية}{type=affix§؟}
++;;answer;;;;{?1§{هل هي مصرية|أهي مصرية|اهي مصرية}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/14-al-istifham/02-0062-man-ma-madha.csv exercises/14-al-istifham/02-0062-man-ma-madha.csv
+--- generation/relecture-20261225/avant/exercises/14-al-istifham/02-0062-man-ma-madha.csv	2026-10-11 20:48:31
++++ exercises/14-al-istifham/02-0062-man-ma-madha.csv	2026-12-25 07:52:53
+@@ -12,7 +12,7 @@
+ ;;answer;;;;{?1§ما هذا}{type=affix§؟}
+ ;3;question;;;;{?1§Quel est ton nom}{type=affix§?}
+ ;;answer;;;;{?1§ما اسمك}{type=affix§؟}
+-;4;question;;;;{?1§Qu'étudies-tu}{type=affix§?}
++;4;question;;;;{?1§Qu'étudies-tu}{type=affix§?}{type=clue§à un homme}
+ ;;answer;;;;{?1§ماذا تدرس}{type=affix§؟}
+ ;5;question;;;;{?1§Qui est le directeur}{type=affix§?}
+-;;answer;;;;{?1§من المدير}{type=affix§؟}
++;;answer;;;;{?1§{من المدير|من هو المدير}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/14-al-istifham/03-0063-ayna-mata-kayfa.csv exercises/14-al-istifham/03-0063-ayna-mata-kayfa.csv
+--- generation/relecture-20261225/avant/exercises/14-al-istifham/03-0063-ayna-mata-kayfa.csv	2026-10-11 20:48:31
++++ exercises/14-al-istifham/03-0063-ayna-mata-kayfa.csv	2026-12-25 07:52:53
+@@ -13,6 +13,6 @@
+ ;3;question;;;;{?1§Quand est l'examen}{type=affix§?}
+ ;;answer;;;;{?1§متى الامتحان}{type=affix§؟}
+ ;4;question;;;;{?1§Comment est la ville}{type=affix§?}
+-;;answer;;;;{?1§كيف المدينة}{type=affix§؟}
+-;5;question;;;;{?1§Où vas-tu}{type=affix§?}
+-;;answer;;;;{?1§{إلى أين تذهب|الى اين تذهب}}{type=affix§؟}
++;;answer;;;;{?1§{كيف المدينة|كيف هي المدينة}}{type=affix§؟}
++;5;question;;;;{?1§Où vas-tu}{type=affix§?}{type=clue§à un homme}
++;;answer;;;;{?1§{إلى أين تذهب|الى اين تذهب|أين تذهب|اين تذهب}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/14-al-istifham/05-0065-limadha-ayy.csv exercises/14-al-istifham/05-0065-limadha-ayy.csv
+--- generation/relecture-20261225/avant/exercises/14-al-istifham/05-0065-limadha-ayy.csv	2026-10-11 20:48:31
++++ exercises/14-al-istifham/05-0065-limadha-ayy.csv	2026-12-25 07:52:53
+@@ -8,9 +8,9 @@
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Pourquoi es-tu ici}{type=affix§?}
+ ;;answer;;;;{?1§{لماذا أنت هنا|لماذا انت هنا}}{type=affix§؟}
+-;2;question;;;;{?1§Quel livre veux-tu}{type=affix§?}
++;2;question;;;;{?1§Quel livre veux-tu}{type=affix§?}{type=clue§à un homme}
+ ;;answer;;;;{?1§{أي كتاب تريد|اي كتاب تريد}}{type=affix§؟}
+ ;3;question;;;;{?1§Quelle voiture}{type=affix§?}
+ ;;answer;;;;{?1§{أي سيارة|اي سيارة|أية سيارة|اية سيارة}}{type=affix§؟}
+ ;4;question;;;;{?1§Dans quelle ville}{type=affix§?}
+-;;answer;;;;{?1§{في أي مدينة|في اي مدينة}}{type=affix§؟}
++;;answer;;;;{?1§{في أي مدينة|في اي مدينة|في أية مدينة|في اية مدينة}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/15-al-adad-1/01-0066-al-adad-1-10.csv exercises/15-al-adad-1/01-0066-al-adad-1-10.csv
+--- generation/relecture-20261225/avant/exercises/15-al-adad-1/01-0066-al-adad-1-10.csv	2026-11-20 09:50:38
++++ exercises/15-al-adad-1/01-0066-al-adad-1-10.csv	2026-12-25 07:52:53
+@@ -2,7 +2,7 @@
+ 0066-1;_;title;;;fr-FR;Les nombres de 0 à 10
+ ;;;;;ar-SA;الأعداد
+ ;;wording;;;fr-FR;Écrivez le nombre en lettres
+-;;;;;ar-SA;اكتب العدد
++;;;;;ar-SA;اكتب العدد بالحروف
+ ;;categories;;;;niv-a1
+ ;;question_media;;;;visual
+ ;;answer_media;;;;touch
+diff -ruN generation/relecture-20261225/avant/exercises/15-al-adad-1/02-0067-wahid-ithnan.csv exercises/15-al-adad-1/02-0067-wahid-ithnan.csv
+--- generation/relecture-20261225/avant/exercises/15-al-adad-1/02-0067-wahid-ithnan.csv	2026-10-11 20:48:31
++++ exercises/15-al-adad-1/02-0067-wahid-ithnan.csv	2026-12-25 07:52:53
+@@ -11,8 +11,8 @@
+ ;2;question;;;;{?1§une seule voiture}
+ ;;answer;;;;{?1§سيارة واحدة}
+ ;3;question;;;;{?1§deux livres}
+-;;answer;;;;{?1§كتابان}
++;;answer;;;;{?1§{كتابان|كتابان اثنان}}
+ ;4;question;;;;{?1§deux voitures}
+-;;answer;;;;{?1§سيارتان}
++;;answer;;;;{?1§{سيارتان|سيارتان اثنتان}}
+ ;5;question;;;;{?1§deux jours}
+-;;answer;;;;{?1§يومان}
++;;answer;;;;{?1§{يومان|يومان اثنان}}
+diff -ruN generation/relecture-20261225/avant/exercises/15-al-adad-1/04-0069-al-arqam.csv exercises/15-al-adad-1/04-0069-al-arqam.csv
+--- generation/relecture-20261225/avant/exercises/15-al-adad-1/04-0069-al-arqam.csv	2026-11-20 09:50:38
++++ exercises/15-al-adad-1/04-0069-al-arqam.csv	2026-12-25 07:52:53
+@@ -2,7 +2,7 @@
+ 0069-1;_;title;;;fr-FR;Lire les chiffres
+ ;;;;;ar-SA;الأرقام
+ ;;wording;;;fr-FR;Écrivez le nombre en lettres
+-;;;;;ar-SA;اكتب العدد
++;;;;;ar-SA;اكتب العدد بالحروف
+ ;;categories;;;;niv-a1
+ ;;question_media;;;;visual
+ ;;answer_media;;;;touch
+diff -ruN generation/relecture-20261225/avant/cours/16-al-adad-2/01-0070-11-19.md resources/cours/16-al-adad-2/01-0070-11-19.md
+--- generation/relecture-20261225/avant/cours/16-al-adad-2/01-0070-11-19.md	2026-11-10 17:15:49
++++ resources/cours/16-al-adad-2/01-0070-11-19.md	2026-12-25 07:51:12
+@@ -3,7 +3,7 @@
+ ---
+ # De 11 à 19
+ 
+-**1** Les nombres de 11 à 19 sont composés de deux mots, invariables (toujours en _-a_), suivis d'un nom **singulier à l'accusatif** :
++**1** Les nombres de 11 à 19 sont composés de deux mots, invariables (toujours en _-a_) sauf 12, suivis d'un nom **singulier à l'accusatif**. Le premier élément de 12 se décline comme un duel : *اِثْنَا عَشَرَ* (sujet) / *اِثْنَيْ عَشَرَ* (complément), fém. *اِثْنَتَا عَشْرَةَ* / *اِثْنَتَيْ عَشْرَةَ* — et cela se voit sans voyelles (_اثنا_ / _اثني_).
+ 
+ | avec un nom masculin | avec un nom féminin |
+ | --- | --- |
+@@ -17,4 +17,4 @@
+ > _fī ṣ-ṣaffi ḫamsata ʿašara ṭāliban._
+ > Dans la classe, il y a quinze étudiants.
+ 
+-**3** À l'oral, on simplifie beaucoup (_ḫamasṭāšar_ en Égypte) ; l'écrit garde ces formes.
++**3** À l'oral, on simplifie beaucoup (_ḫamastāšar_ en Égypte) ; l'écrit garde ces formes.
+diff -ruN generation/relecture-20261225/avant/cours/16-al-adad-2/02-0071-al-uqud.md resources/cours/16-al-adad-2/02-0071-al-uqud.md
+--- generation/relecture-20261225/avant/cours/16-al-adad-2/02-0071-al-uqud.md	2026-11-10 17:15:49
++++ resources/cours/16-al-adad-2/02-0071-al-uqud.md	2026-12-25 07:51:12
+@@ -11,7 +11,9 @@
+ | 50 *خَمْسُونَ* | 60 *سِتُّونَ* | 70 *سَبْعُونَ* |
+ | 80 *ثَمَانُونَ* | 90 *تِسْعُونَ* | |
+ 
+-**2** L'**unité vient d'abord**, reliée par *وَ*, comme dans « quatre-vingt » à l'envers : 25 = *خَمْسَةٌ وَعِشْرُونَ* (« cinq et vingt »).
++**2** L'**unité vient d'abord**, reliée par *وَ*, à l'inverse du français (comme en allemand _fünfundzwanzig_) : 25 = *خَمْسَةٌ وَعِشْرُونَ* (« cinq et vingt »).
++
++L'unité suit les règles de 1 à 10 : *وَاحِد* et *اِثْنَان* s'accordent avec le nom (fém. *وَاحِدَةٌ وَعِشْرُونَ*, *اِثْنَتَانِ وَعِشْرُونَ*), 3 à 9 gardent la polarité (§15.3) : *خَمْسَةٌ وَعِشْرُونَ طَالِبًا*, mais *خَمْسٌ وَعِشْرُونَ سَيَّارَةً*. Les dizaines, elles, ne changent pas de genre.
+ 
+ **3** Le nom compté est au **singulier accusatif** :
+ 
+diff -ruN generation/relecture-20261225/avant/cours/16-al-adad-2/04-0073-at-tartib-wal-ayyam.md resources/cours/16-al-adad-2/04-0073-at-tartib-wal-ayyam.md
+--- generation/relecture-20261225/avant/cours/16-al-adad-2/04-0073-at-tartib-wal-ayyam.md	2026-11-10 17:15:49
++++ resources/cours/16-al-adad-2/04-0073-at-tartib-wal-ayyam.md	2026-12-25 07:51:41
+@@ -14,12 +14,16 @@
+ | *خَامِس* | *خَامِسَة* | cinquième |
+ | *عَاشِر* | *عَاشِرَة* | dixième |
+ 
++De 6 à 9 : *سَادِس* (sixième, sur une racine ancienne _s-d-s_), *سَابِع*, *ثَامِن* (*الثَّامِن*), *تَاسِع*.
++
+ > *الدَّرْسُ الأَوَّلُ وَالحِصَّةُ الثَّانِيَةُ*
+ > _ad-darsu l-ʾawwalu wa-l-ḥiṣṣatu ṯ-ṯāniyatu_
+ > la première leçon et le deuxième cours
+ 
+-**2** Les jours de la semaine sont, pour la plupart, des ordinaux : la semaine commence le dimanche.
++*أَوَّل* se place aussi **devant** un nom indéfini, en annexion : *أَوَّلُ مَرَّةٍ* (la première fois), à côté de *المَرَّةُ الأُولَى*.
+ 
++**2** Les jours de la semaine sont, pour la plupart, formés sur les nombres, en comptant à partir du dimanche.
++
+ | jour | sens littéral |
+ | --- | --- |
+ | *الأَحَد* (dimanche) | le un |
+@@ -30,4 +34,4 @@
+ | *الجُمُعَة* (vendredi) | le jour du rassemblement |
+ | *السَّبْت* (samedi) | le sabbat |
+ 
+-« Le dimanche » se dit *يَوْمَ الأَحَدِ*.
++On dit aussi *يَوْمُ الأَحَدِ* (« le jour de dimanche ») ; comme complément de temps (« dimanche, je… ») : *يَوْمَ الأَحَدِ*.
+diff -ruN generation/relecture-20261225/avant/exercises/16-al-adad-2/02-0071-al-uqud.csv exercises/16-al-adad-2/02-0071-al-uqud.csv
+--- generation/relecture-20261225/avant/exercises/16-al-adad-2/02-0071-al-uqud.csv	2026-11-20 09:50:38
++++ exercises/16-al-adad-2/02-0071-al-uqud.csv	2026-12-25 07:52:53
+@@ -2,7 +2,7 @@
+ 0071-1;_;title;;;fr-FR;Les dizaines
+ ;;;;;ar-SA;العقود
+ ;;wording;;;fr-FR;Écrivez le nombre en lettres (forme sujet)
+-;;;;;ar-SA;اكتب العدد
++;;;;;ar-SA;اكتب العدد بالحروف مرفوعًا
+ ;;categories;;;;niv-a2
+ ;;question_media;;;;visual
+ ;;answer_media;;;;touch
+diff -ruN generation/relecture-20261225/avant/exercises/16-al-adad-2/04-0073-at-tartib-wal-ayyam.csv exercises/16-al-adad-2/04-0073-at-tartib-wal-ayyam.csv
+--- generation/relecture-20261225/avant/exercises/16-al-adad-2/04-0073-at-tartib-wal-ayyam.csv	2026-10-11 20:48:31
++++ exercises/16-al-adad-2/04-0073-at-tartib-wal-ayyam.csv	2026-12-25 07:52:53
+@@ -13,7 +13,7 @@
+ ;3;question;;;;{?1§la troisième année}
+ ;;answer;;;;{?1§السنة الثالثة}
+ ;4;question;;;;{?1§la première fois}
+-;;answer;;;;{?1§{المرة الأولى|المرة الاولى}}
++;;answer;;;;{?1§{المرة الأولى|المرة الاولى|أول مرة|اول مرة}}
+ 0073-2;_;title;;;fr-FR;Jours de la semaine
+ ;;;;;ar-SA;أيام الأسبوع
+ ;;wording;;;fr-FR;Traduisez
+@@ -22,16 +22,16 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§dimanche}
+-;;answer;;;;{?1§{الأحد|الاحد}}
++;;answer;;;;{?1§{الأحد|الاحد|يوم الأحد|يوم الاحد}}
+ ;2;question;;;;{?1§lundi}
+-;;answer;;;;{?1§الاثنين}
++;;answer;;;;{?1§{الاثنين|يوم الاثنين}}
+ ;3;question;;;;{?1§mardi}
+-;;answer;;;;{?1§الثلاثاء}
++;;answer;;;;{?1§{الثلاثاء|يوم الثلاثاء}}
+ ;4;question;;;;{?1§mercredi}
+-;;answer;;;;{?1§{الأربعاء|الاربعاء}}
++;;answer;;;;{?1§{الأربعاء|الاربعاء|يوم الأربعاء|يوم الاربعاء}}
+ ;5;question;;;;{?1§jeudi}
+-;;answer;;;;{?1§الخميس}
++;;answer;;;;{?1§{الخميس|يوم الخميس}}
+ ;6;question;;;;{?1§vendredi}
+-;;answer;;;;{?1§الجمعة}
++;;answer;;;;{?1§{الجمعة|يوم الجمعة}}
+ ;7;question;;;;{?1§samedi}
+-;;answer;;;;{?1§السبت}
++;;answer;;;;{?1§{السبت|يوم السبت}}
+diff -ruN generation/relecture-20261225/avant/cours/17-al-madi/03-0077-al-madi-al-jam.md resources/cours/17-al-madi/03-0077-al-madi-al-jam.md
+--- generation/relecture-20261225/avant/cours/17-al-madi/03-0077-al-madi-al-jam.md	2026-11-10 17:15:49
++++ resources/cours/17-al-madi/03-0077-al-madi-al-jam.md	2026-12-25 07:51:25
+@@ -15,6 +15,10 @@
+ 
+ **2** *كَتَبْنَا* (nous) et *كَتَبْنَ* (elles) se distinguent par le _ا_ final.
+ 
+-> *ذَهَبْنَا إِلَى البَحْرِ وَشَرِبُوا القَهْوَةَ.*
+-> _ḏahabnā ʾilā l-baḥri wa-šaribū l-qahwata._
+-> Nous sommes allés à la mer et ils ont bu le café.
++> *ذَهَبْنَا إِلَى البَحْرِ.*
++> _ḏahabnā ʾilā l-baḥri._
++> Nous sommes allés à la mer.
++
++> *شَرِبُوا القَهْوَةَ.*
++> _šaribū l-qahwata._
++> Ils ont bu le café.
+diff -ruN generation/relecture-20261225/avant/cours/17-al-madi/04-0078-al-madi-al-muthanna.md resources/cours/17-al-madi/04-0078-al-madi-al-muthanna.md
+--- generation/relecture-20261225/avant/cours/17-al-madi/04-0078-al-madi-al-muthanna.md	2026-11-10 17:15:49
++++ resources/cours/17-al-madi/04-0078-al-madi-al-muthanna.md	2026-12-25 07:51:25
+@@ -5,7 +5,7 @@
+ 
+ | pronom | forme | translittération |
+ | --- | --- | --- |
+-| *أَنْتُمَا* | *كَتَبْتُمَا* | _katabtumā_ |
++| *أَنْتُمَا* (masc. et fém.) | *كَتَبْتُمَا* | _katabtumā_ |
+ | *هُمَا* (masc.) | *كَتَبَا* | _katabā_ |
+ | *هُمَا* (fém.) | *كَتَبَتَا* | _katabatā_ |
+ 
+diff -ruN generation/relecture-20261225/avant/cours/17-al-madi/06-0080-qad.md resources/cours/17-al-madi/06-0080-qad.md
+--- generation/relecture-20261225/avant/cours/17-al-madi/06-0080-qad.md	2026-11-10 17:15:49
++++ resources/cours/17-al-madi/06-0080-qad.md	2026-12-25 07:51:25
+@@ -13,6 +13,6 @@
+ 
+ > *لَقَدْ تَعِبْتُ كَثِيرًا.*
+ > _laqad taʿibtu kaṯīran._
+-> Je me suis vraiment beaucoup fatigué.
++> Je suis vraiment très fatigué.
+ 
+ **3** Devant l'**inaccompli**, *قَدْ* signifie au contraire « il se peut que, parfois » (§18.6).
+diff -ruN generation/relecture-20261225/avant/exercises/17-al-madi/02-0076-al-madi-al-mufrad.csv exercises/17-al-madi/02-0076-al-madi-al-mufrad.csv
+--- generation/relecture-20261225/avant/exercises/17-al-madi/02-0076-al-madi-al-mufrad.csv	2026-10-11 20:48:31
++++ exercises/17-al-madi/02-0076-al-madi-al-mufrad.csv	2026-12-25 07:52:53
+@@ -26,10 +26,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§J'ai étudié l'arabe}{type=affix§.}
+-;;answer;;;;{?1§درست العربية}{type=affix§.}
++;;answer;;;;{?1§{درست العربية|درست اللغة العربية|أنا درست العربية|انا درست العربية|أنا درست اللغة العربية|انا درست اللغة العربية}}{type=affix§.}
+ ;2;question;;;;{?1§Elle est sortie}{type=affix§.}
+-;;answer;;;;{?1§خرجت}{type=affix§.}
++;;answer;;;;{?1§{خرجت|هي خرجت}}{type=affix§.}
+ ;3;question;;;;{?1§Il a bu le café}{type=affix§.}
+-;;answer;;;;{?1§شرب القهوة}{type=affix§.}
++;;answer;;;;{?1§{شرب القهوة|هو شرب القهوة}}{type=affix§.}
+ ;4;question;;;;{?1§Tu es allé au marché}{type=affix§?}
+-;;answer;;;;{?1§{هل ذهبت إلى السوق|هل ذهبت الى السوق|ذهبت إلى السوق|ذهبت الى السوق}}{type=affix§؟}
++;;answer;;;;{?1§{هل ذهبت إلى السوق|هل ذهبت الى السوق|ذهبت إلى السوق|ذهبت الى السوق|أذهبت إلى السوق|اذهبت الى السوق}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/17-al-madi/05-0079-al-jumla-al-filiyya.csv exercises/17-al-madi/05-0079-al-jumla-al-filiyya.csv
+--- generation/relecture-20261225/avant/exercises/17-al-madi/05-0079-al-jumla-al-filiyya.csv	2026-10-11 20:48:31
++++ exercises/17-al-madi/05-0079-al-jumla-al-filiyya.csv	2026-12-25 07:52:53
+@@ -2,7 +2,7 @@
+ 0079-1;_;title;;;fr-FR;Verbe en tête
+ ;;;;;ar-SA;الجملة الفعلية
+ ;;wording;;;fr-FR;Traduisez en commençant par le verbe
+-;;;;;ar-SA;ترجم
++;;;;;ar-SA;ترجم مبتدئًا بالفعل
+ ;;categories;;;;niv-a2
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+diff -ruN generation/relecture-20261225/avant/exercises/17-al-madi/06-0080-qad.csv exercises/17-al-madi/06-0080-qad.csv
+--- generation/relecture-20261225/avant/exercises/17-al-madi/06-0080-qad.csv	2026-10-15 14:57:43
++++ exercises/17-al-madi/06-0080-qad.csv	2026-12-25 07:52:53
+@@ -2,15 +2,15 @@
+ 0080-1;_;title;;;fr-FR;Qad
+ ;;;;;ar-SA;قد
+ ;;wording;;;fr-FR;Traduisez avec {lang=ar-SA§قد}
+-;;;;;ar-SA;ترجم
++;;;;;ar-SA;ترجم مستعملًا «قد»
+ ;;categories;;;;niv-b1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Le train est déjà arrivé}{type=affix§.}
+-;;answer;;;;{?1§قد وصل القطار}{type=affix§.}
++;;answer;;;;{?1§{قد وصل القطار|لقد وصل القطار|القطار قد وصل}}{type=affix§.}
+ ;2;question;;;;{?1§Il est déjà sorti}{type=affix§.}
+-;;answer;;;;{?1§قد خرج}{type=affix§.}
++;;answer;;;;{?1§{قد خرج|لقد خرج}}{type=affix§.}
+ ;3;question;;;;{?1§Nous sommes déjà allés au marché}{type=affix§.}
+-;;answer;;;;{?1§{قد ذهبنا إلى السوق|قد ذهبنا الى السوق}}{type=affix§.}
++;;answer;;;;{?1§{قد ذهبنا إلى السوق|قد ذهبنا الى السوق|لقد ذهبنا إلى السوق|لقد ذهبنا الى السوق}}{type=affix§.}
+ ;4;question;;;;{?1§J'ai déjà bu le café}{type=affix§.}
+-;;answer;;;;{?1§قد شربت القهوة}{type=affix§.}
++;;answer;;;;{?1§{قد شربت القهوة|لقد شربت القهوة}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/18-al-mudari/01-0081-mabda-al-mudari.md resources/cours/18-al-mudari/01-0081-mabda-al-mudari.md
+--- generation/relecture-20261225/avant/cours/18-al-mudari/01-0081-mabda-al-mudari.md	2026-11-10 17:15:49
++++ resources/cours/18-al-mudari/01-0081-mabda-al-mudari.md	2026-12-25 07:53:56
+@@ -3,7 +3,7 @@
+ ---
+ # L'inaccompli : principe
+ 
+-**1** L'inaccompli (_al-muḍāriʿ_) exprime le **présent** (et, avec une particule, le futur) (§23.1). Il se forme avec des **préfixes** (et des suffixes au pluriel) autour d'un radical :
++**1** L'inaccompli (_al-muḍāriʿ_) exprime le **présent** (et, avec une particule, le futur) (§23.1). Il se forme avec des **préfixes**, et à certaines personnes des suffixes, autour d'un radical :
+ 
+ > *يَكْتُبُ*
+ > _yaktubu_
+diff -ruN generation/relecture-20261225/avant/cours/18-al-mudari/03-0083-al-mudari-al-jam.md resources/cours/18-al-mudari/03-0083-al-mudari-al-jam.md
+--- generation/relecture-20261225/avant/cours/18-al-mudari/03-0083-al-mudari-al-jam.md	2026-11-10 17:15:49
++++ resources/cours/18-al-mudari/03-0083-al-mudari-al-jam.md	2026-12-25 07:51:32
+@@ -11,7 +11,7 @@
+ | *هُمْ* | *يَكْتُبُونَ* | _yaktubūna_ |
+ | *هُنَّ* | *يَكْتُبْنَ* | _yaktubna_ |
+ 
+-**1** Les formes en *ـُونَ* (et *ـِينَ* de *أَنْتِ*) perdent leur _n_ au subjonctif et à l'apocopé (§24.1) (§25.1) : retenez-les comme les « formes à _n_ ».
++**1** Les formes en *ـُونَ* (et *ـِينَ* de *أَنْتِ*) perdent leur _n_ au subjonctif et à l'apocopé (§24.1, §25.1) : retenez-les comme les « formes à _n_ ». Le _-na_ du féminin pluriel (*تَكْتُبْنَ*, *يَكْتُبْنَ*), lui, ne tombe jamais.
+ 
+ > *يَدْرُسُونَ فِي الجَامِعَةِ.*
+ > _yadrusūna fī l-ǧāmiʿati._
+diff -ruN generation/relecture-20261225/avant/cours/18-al-mudari/06-0086-maani-al-mudari.md resources/cours/18-al-mudari/06-0086-maani-al-mudari.md
+--- generation/relecture-20261225/avant/cours/18-al-mudari/06-0086-maani-al-mudari.md	2026-11-10 17:15:49
++++ resources/cours/18-al-mudari/06-0086-maani-al-mudari.md	2026-12-25 07:51:32
+@@ -17,4 +17,6 @@
+ > _daḫala yaḍḥaku._
+ > Il est entré en riant.
+ 
++On dit aussi *دَخَلَ وَهُوَ يَضْحَكُ* ou *دَخَلَ ضَاحِكًا* (§38.1).
++
+ **4** *قَدْ* + inaccompli = « il arrive que, peut-être » : *قَدْ يَتَأَخَّرُ القِطَارُ* (il se peut que le train soit en retard).
+diff -ruN generation/relecture-20261225/avant/exercises/18-al-mudari/01-0081-mabda-al-mudari.csv exercises/18-al-mudari/01-0081-mabda-al-mudari.csv
+--- generation/relecture-20261225/avant/exercises/18-al-mudari/01-0081-mabda-al-mudari.csv	2026-10-11 20:48:31
++++ exercises/18-al-mudari/01-0081-mabda-al-mudari.csv	2026-12-25 07:52:53
+@@ -1,6 +1,6 @@
+ ﻿topic;item;attribute;section;index;locale;value
+-0081-1;_;title;;;fr-FR;Il au présent
+-;;;;;ar-SA;هو في المضارع
++0081-1;_;title;;;fr-FR;Les préfixes de l'inaccompli
++;;;;;ar-SA;حروف المضارعة
+ ;;wording;;;fr-FR;Conjuguez à l'inaccompli
+ ;;;;;ar-SA;صرّف في المضارع
+ ;;categories;;;;niv-a1
+diff -ruN generation/relecture-20261225/avant/exercises/18-al-mudari/02-0082-al-mudari-al-mufrad.csv exercises/18-al-mudari/02-0082-al-mudari-al-mufrad.csv
+--- generation/relecture-20261225/avant/exercises/18-al-mudari/02-0082-al-mudari-al-mufrad.csv	2026-10-11 20:48:31
++++ exercises/18-al-mudari/02-0082-al-mudari-al-mufrad.csv	2026-12-25 07:52:53
+@@ -26,10 +26,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§J'écris une lettre}{type=affix§.}
+-;;answer;;;;{?1§{أكتب رسالة|اكتب رسالة}}{type=affix§.}
+-;2;question;;;;{?1§Bois-tu du café ? (à une femme)}
+-;;answer;;;;{?1§هل تشربين القهوة}{type=affix§؟}
++;;answer;;;;{?1§{أكتب رسالة|اكتب رسالة|أنا أكتب رسالة|انا اكتب رسالة}}{type=affix§.}
++;2;question;;;;{?1§Bois-tu du café}{type=affix§?}{type=clue§à une femme}
++;;answer;;;;{?1§{هل تشربين القهوة|أتشربين القهوة|اتشربين القهوة}}{type=affix§؟}
+ ;3;question;;;;{?1§Elle va à l'école}{type=affix§.}
+-;;answer;;;;{?1§{تذهب إلى المدرسة|تذهب الى المدرسة}}{type=affix§.}
++;;answer;;;;{?1§{تذهب إلى المدرسة|تذهب الى المدرسة|هي تذهب إلى المدرسة|هي تذهب الى المدرسة}}{type=affix§.}
+ ;4;question;;;;{?1§Il sort}{type=affix§.}
+-;;answer;;;;{?1§يخرج}{type=affix§.}
++;;answer;;;;{?1§{يخرج|هو يخرج}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/18-al-mudari/03-0083-al-mudari-al-jam.csv exercises/18-al-mudari/03-0083-al-mudari-al-jam.csv
+--- generation/relecture-20261225/avant/exercises/18-al-mudari/03-0083-al-mudari-al-jam.csv	2026-10-11 20:48:31
++++ exercises/18-al-mudari/03-0083-al-mudari-al-jam.csv	2026-12-25 07:52:53
+@@ -26,8 +26,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Ils étudient à l'université}{type=affix§.}
+-;;answer;;;;{?1§يدرسون في الجامعة}{type=affix§.}
++;;answer;;;;{?1§{يدرسون في الجامعة|هم يدرسون في الجامعة}}{type=affix§.}
+ ;2;question;;;;{?1§Nous buvons du thé}{type=affix§.}
+-;;answer;;;;{?1§نشرب الشاي}{type=affix§.}
+-;3;question;;;;{?1§Vous sortez ? (à des hommes)}
+-;;answer;;;;{?1§{هل تخرجون|تخرجون}}{type=affix§؟}
++;;answer;;;;{?1§{نشرب الشاي|نحن نشرب الشاي}}{type=affix§.}
++;3;question;;;;{?1§Vous sortez}{type=affix§?}{type=clue§à des hommes}
++;;answer;;;;{?1§{هل تخرجون|تخرجون|أتخرجون|اتخرجون}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/18-al-mudari/04-0084-harakat-al-ayn.csv exercises/18-al-mudari/04-0084-harakat-al-ayn.csv
+--- generation/relecture-20261225/avant/exercises/18-al-mudari/04-0084-harakat-al-ayn.csv	2026-10-15 14:57:43
++++ exercises/18-al-mudari/04-0084-harakat-al-ayn.csv	2026-12-25 07:52:53
+@@ -2,7 +2,7 @@
+ 0084-1;_;title;;;fr-FR;Inaccompli de verbes variés
+ ;;;;;ar-SA;المضارع
+ ;;wording;;;fr-FR;Conjuguez à l'inaccompli ({lang=ar-SA§هو})
+-;;;;;ar-SA;صرّف في المضارع
++;;;;;ar-SA;صرّف في المضارع مع «هو»
+ ;;categories;;;;niv-a2
+ ;;question;1;;ar-SA;
+ ;;answer;1;;ar-SA;
+diff -ruN generation/relecture-20261225/avant/exercises/18-al-mudari/06-0086-maani-al-mudari.csv exercises/18-al-mudari/06-0086-maani-al-mudari.csv
+--- generation/relecture-20261225/avant/exercises/18-al-mudari/06-0086-maani-al-mudari.csv	2026-10-11 20:48:31
++++ exercises/18-al-mudari/06-0086-maani-al-mudari.csv	2026-12-25 08:03:02
+@@ -7,10 +7,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je bois du café tous les matins}{type=affix§.}
+-;;answer;;;;{?1§{أشرب القهوة كل صباح|اشرب القهوة كل صباح}}{type=affix§.}
++;;answer;;;;{?1§{أشرب القهوة كل صباح|اشرب القهوة كل صباح|أنا أشرب القهوة كل صباح|انا اشرب القهوة كل صباح}}{type=affix§.}
+ ;2;question;;;;{?1§Il va à l'école tous les jours}{type=affix§.}
+-;;answer;;;;{?1§{يذهب إلى المدرسة كل يوم|يذهب الى المدرسة كل يوم}}{type=affix§.}
++;;answer;;;;{?1§{يذهب إلى المدرسة كل يوم|يذهب الى المدرسة كل يوم|هو يذهب إلى المدرسة كل يوم|هو يذهب الى المدرسة كل يوم}}{type=affix§.}
+ ;3;question;;;;{?1§Il est entré en riant}{type=affix§.}
+-;;answer;;;;{?1§دخل يضحك}{type=affix§.}
++;;answer;;;;{?1§{دخل يضحك|دخل وهو يضحك|دخل ضاحكا|هو دخل يضحك|هو دخل ضاحكا}}{type=affix§.}
+ ;4;question;;;;{?1§Nous jouons tous les vendredis}{type=affix§.}
+-;;answer;;;;{?1§{نلعب كل جمعة|نلعب كل يوم جمعة}}{type=affix§.}
++;;answer;;;;{?1§{نلعب كل جمعة|نلعب كل يوم جمعة|نحن نلعب كل جمعة|نحن نلعب كل يوم جمعة}}{type=affix§.}

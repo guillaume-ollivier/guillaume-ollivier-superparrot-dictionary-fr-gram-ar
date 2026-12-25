@@ -10,7 +10,7 @@ lang: ar
 | *سَيَّارَةٌ* | *سَيَّارَتِي* _sayyāratī_ (ma voiture) |
 | *مَدْرَسَةٌ* | *مَدْرَسَتُهُمْ* _madrasatuhum_ (leur école) |
 
-**2** Après _i_ ou _ī_, les suffixes _-hu_, _-hum_, _-hunna_, _-humā_ deviennent _-hi_, _-him_, _-hinna_, _-himā_ :
+**2** Après _i_, _ī_ ou _ay_, les suffixes _-hu_, _-hum_, _-hunna_, _-humā_ deviennent _-hi_, _-him_, _-hinna_, _-himā_ :
 
 > *فِي بَيْتِهِ*
 > _fī baytihi_

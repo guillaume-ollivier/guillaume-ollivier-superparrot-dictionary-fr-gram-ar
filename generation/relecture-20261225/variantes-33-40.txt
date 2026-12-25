@@ -1,0 +1,60 @@
+## §33.3  exercises/33-al-irab/03-0147-al-asma-al-khamsa.csv
+  0147-1/1  Son père est médecin | أبوه طبيب ⇒ أبوها طبيب   أبوها (nulle part)
+  0147-1/3  J'ai vu son père | رأيت أباه ⇒ رأيت أباها   أباها (nulle part)
+  0147-1/3  J'ai vu son père | رأيت أباه ⇒ انا رايت اباه   رايت (nulle part), اباه (nulle part)
+  0147-1/3  J'ai vu son père | رأيت أباه ⇒ أنا رأيت أباها   أباها (nulle part)
+
+## §35.3  exercises/35-at-tafdil/03-0156-akthar-tamyiz.csv
+  0156-1/4  Je l'aime davantage | أحبه أكثر ⇒ أحبها أكثر   أحبها (nulle part)
+  0156-1/4  Je l'aime davantage | أحبه أكثر ⇒ أنا أحبها أكثر   أحبها (nulle part)
+
+## §36.1  exercises/36-al-majhul/01-0159-al-majhul-al-madi.csv
+  0159-1/3  La lettre a été envoyée | أرسلت الرسالة ⇒ الرسالة ارسلت   ارسلت (nulle part)
+
+## §36.3  exercises/36-al-majhul/03-0161-majhul-al-mazid.csv
+  0161-1/1  La lettre est envoyée demain | ترسل الرسالة غدا ⇒ سترسل الرسالة غدا   سترسل (nulle part)
+  0161-1/1  La lettre est envoyée demain | ترسل الرسالة غدا ⇒ الرسالة سترسل غدا   سترسل (nulle part)
+
+## §36.4  exercises/36-al-majhul/04-0162-badail-al-majhul.csv
+  0162-1/2  Un nouveau pont sera construit | سيتم بناء جسر جديد ⇒ سوف يتم بناء جسر جديد   سوف (nulle part), يتم (nulle part)
+
+## §37.1  exercises/37-ash-shart/01-0163-in-ash-shartiyya.csv
+  0163-1/3  Si tu cherches, tu trouveras | إن تبحث تجد ⇒ إن بحثت وجدت   بحثت (nulle part), وجدت (nulle part)
+
+## §37.4  exercises/37-ash-shart/04-0166-fa-al-jawab.csv
+  0166-1/3  Si tu viens, je t'attendrai | إن جئت فسأنتظرك ⇒ إن جئت فسوف أنتظرك   فسوف (nulle part), أنتظرك (nulle part)
+  0166-1/3  Si tu viens, je t'attendrai | إن جئت فسأنتظرك ⇒ إذا جئت فسوف أنتظرك   إذا (nulle part), فسوف (nulle part), أنتظرك (nulle part)
+
+## §38.1  exercises/38-al-mansubat/01-0168-al-hal.csv
+  0168-1/2  Elle est rentrée fatiguée | رجعت متعبة ⇒ عادت متعبة   عادت (nulle part)
+  0168-1/2  Elle est rentrée fatiguée | رجعت متعبة ⇒ هي عادت متعبة   عادت (nulle part)
+  0168-1/4  Ils sont revenus heureux | عادوا سعداء ⇒ رجعوا سعداء   رجعوا (nulle part)
+  0168-1/4  Ils sont revenus heureux | عادوا سعداء ⇒ هم رجعوا سعداء   رجعوا (nulle part)
+
+## §38.2  exercises/38-al-mansubat/02-0169-at-tamyiz.csv
+  0169-1/2  Le verre s'est rempli d'eau | امتلأت الكأس ماء ⇒ امتلأ الكأس ماء   امتلأ (nulle part)
+
+## §38.5  exercises/38-al-mansubat/05-0172-al-istithna.csv
+  0172-1/2  Les étudiants sont venus, sauf Ahmed | حضر الطلاب إلا أحمد ⇒ الطلاب حضروا إلا أحمد   حضروا (nulle part)
+  0172-1/2  Les étudiants sont venus, sauf Ahmed | حضر الطلاب إلا أحمد ⇒ الطلاب حضروا غير أحمد   حضروا (nulle part), غير (nulle part)
+  0172-1/2  Les étudiants sont venus, sauf Ahmed | حضر الطلاب إلا أحمد ⇒ الطلاب حضروا سوى أحمد   حضروا (nulle part), سوى (nulle part)
+
+## §39.1  exercises/39-tarkib-al-jumla/01-0173-mutabaqat-al-fil.csv
+  0173-1/2  Les voyageuses sont arrivées | وصلت المسافرات ⇒ المسافرات وصلن   وصلن (nulle part)
+
+## §39.3  exercises/39-tarkib-al-jumla/03-0175-adawat-ar-rabt.csv
+  0175-1/5  Je veux mais je ne peux pas | أريد لكن لا أستطيع ⇒ أريد لكني لا أستطيع   لكني (nulle part)
+  0175-1/5  Je veux mais je ne peux pas | أريد لكن لا أستطيع ⇒ أريد ولكني لا أستطيع   ولكني (nulle part)
+  0175-1/5  Je veux mais je ne peux pas | أريد لكن لا أستطيع ⇒ أنا أريد لكني لا أستطيع   لكني (nulle part)
+  0175-1/5  Je veux mais je ne peux pas | أريد لكن لا أستطيع ⇒ أنا أريد ولكني لا أستطيع   ولكني (nulle part)
+
+## §39.4  exercises/39-tarkib-al-jumla/04-0176-al-kalam-al-manqul.csv
+  0176-1/4  Le ministère a annoncé que les écoles seraien | أعلنت الوزارة أن المدارس ستغلق ⇒ أعلنت الوزارة أن المدارس سوف تغلق   سوف (nulle part), تغلق (nulle part)
+  0176-1/4  Le ministère a annoncé que les écoles seraien | أعلنت الوزارة أن المدارس ستغلق ⇒ الوزارة أعلنت أن المدارس سوف تغلق   سوف (nulle part), تغلق (nulle part)
+
+## §40.1  exercises/40-al-arabiyya-wa-lahajatuha/01-0178-al-fusha-wal-ammiyya.csv
+  0178-1/2  le dialecte | العامية ⇒ اللهجة   اللهجة (nulle part)
+
+## §40.5  exercises/40-al-arabiyya-wa-lahajatuha/05-0182-ibarat-yawmiyya.csv
+
+769 candidats ; mots : 1017 nulle part, 14 plus loin, 93 avant.

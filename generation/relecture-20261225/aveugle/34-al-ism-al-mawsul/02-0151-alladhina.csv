@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0151-1;_;title;;;fr-FR;Relatifs pluriels
+;;;;;ar-SA;الموصول الجمع
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§les étudiants qui ont réussi}
+;;answer;;;;???
+;2;question;;;;{?1§les hommes qui travaillent ici}
+;;answer;;;;???
+;3;question;;;;{?1§les femmes qui travaillent ici}
+;;answer;;;;???
+;4;question;;;;{?1§les deux garçons qui jouent}
+;;answer;;;;???

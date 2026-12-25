@@ -1,0 +1,19 @@
+topic;item;attribute;section;index;locale;value
+0014-1;_;title;;;fr-FR;Transcrire en arabe
+;;;;;ar-SA;النسخ
+;;wording;;;fr-FR;Écrivez en arabe
+;;;;;ar-SA;اكتب بالعربية
+;;categories;;;;niv-a1
+;;answer_media;;;;touch
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§al-madīna (la ville)}
+;;answer;;;;???
+;2;question;;;;{?1§aš-šāriʿ (la rue)}
+;;answer;;;;???
+;3;question;;;;{?1§as-sūq al-kabīr (le grand marché)}
+;;answer;;;;???
+;4;question;;;;{?1§al-bint aṣ-ṣaġīra (la petite fille)}
+;;answer;;;;???
+;5;question;;;;{?1§ad-dār al-ǧamīla (la belle demeure)}
+;;answer;;;;???

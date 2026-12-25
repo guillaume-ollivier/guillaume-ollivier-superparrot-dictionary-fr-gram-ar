@@ -16,7 +16,7 @@ lang: ar
 | *مِنْ فَضْلِكَ* _min faḍlika_ | *مِنْ فَضْلِكِ* _min faḍliki_ | *مِنْ فَضْلِكُمْ* _min faḍlikum_ |
 | *لَوْ سَمَحْتَ* _law samaḥta_ | *لَوْ سَمَحْتِ* _law samaḥti_ | *لَوْ سَمَحْتُمْ* _law samaḥtum_ |
 
-**3** S'excuser : *آسِفٌ* _ʾāsifun_ (désolé), *آسِفَةٌ* _ʾāsifatun_ (désolée). *عَفْوًا* sert aussi à attirer l'attention : « pardon… ».
+**3** S'excuser : *آسِفٌ* _ʾāsifun_ (désolé), *آسِفَةٌ* _ʾāsifatun_ (désolée), ou en phrase complète *أَنَا آسِفٌ* _ʾanā ʾāsifun_ (je suis désolé), *أَنَا آسِفَةٌ* _ʾanā ʾāsifatun_. *عَفْوًا* sert aussi à attirer l'attention : « pardon… ».
 
 > *قَهْوَةً، مِنْ فَضْلِكَ.*
 > _qahwatan, min faḍlika._

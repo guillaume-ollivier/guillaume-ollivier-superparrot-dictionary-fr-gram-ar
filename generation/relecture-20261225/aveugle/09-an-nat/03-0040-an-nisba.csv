@@ -1,0 +1,33 @@
+topic;item;attribute;section;index;locale;value
+0040-1;_;title;;;fr-FR;Former la nisba
+;;;;;ar-SA;النسبة
+;;wording;;;fr-FR;Donnez l'adjectif masculin
+;;;;;ar-SA;اكتب النسبة
+;;categories;;;;niv-a2
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§مصر}
+;;answer;;;;???
+;2;question;;;;{?1§لبنان}
+;;answer;;;;???
+;3;question;;;;{?1§المغرب}
+;;answer;;;;???
+;4;question;;;;{?1§تاريخ}
+;;answer;;;;???
+;5;question;;;;{?1§سوريا}
+;;answer;;;;???
+0040-2;_;title;;;fr-FR;Nationalités
+;;;;;ar-SA;الجنسيات
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je suis marocaine}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§la langue arabe}
+;;answer;;;;???
+;3;question;;;;{?1§Il est libanais}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Elles sont égyptiennes}{type=affix§.}
+;;answer;;;;???

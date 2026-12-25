@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0056-1;_;title;;;fr-FR;Prépositions de base
+;;;;;ar-SA;حروف الجر
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§à la maison}
+;;answer;;;;???
+;2;question;;;;{?1§sur la table}
+;;answer;;;;???
+;3;question;;;;{?1§de Tunisie}
+;;answer;;;;???
+;4;question;;;;{?1§à l'école}
+;;answer;;;;???
+;5;question;;;;{?1§du matin au soir}
+;;answer;;;;???
+;6;question;;;;{?1§Le livre est dans le sac}{type=affix§.}
+;;answer;;;;???

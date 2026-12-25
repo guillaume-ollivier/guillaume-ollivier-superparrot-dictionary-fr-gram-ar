@@ -12,7 +12,7 @@ lang: ar
 | *مَعَ* _maʿa_ | avec (accompagnement) | *مَعَ صَدِيقِي* (avec mon ami) |
 | *عَنْ* _ʿan_ | au sujet de | *عَنِ الدَّرْسِ* (au sujet de la leçon) |
 
-**2** Règle d'écriture : *لِـ* + *الـ* perd l'alif → *لِلْـ* : *لِلطَّالِبِ* _li-ṭ-ṭālibi_ (pour l'étudiant). On tape *للطالب*.
+**2** Règle d'écriture : *لِـ* + *الـ* perd l'alif → *لِلْـ* : *لِلطَّالِبِ* _liṭ-ṭālibi_ (pour l'étudiant). On tape *للطالب*.
 
 **3** *بِـ* (instrument) ≠ *مَعَ* (compagnie) : *أَكْتُبُ بِالقَلَمِ* (j'écris au stylo), *أَدْرُسُ مَعَ صَدِيقِي* (j'étudie avec mon ami).
 

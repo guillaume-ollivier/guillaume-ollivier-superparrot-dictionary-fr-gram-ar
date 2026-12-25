@@ -1,0 +1,33 @@
+topic;item;attribute;section;index;locale;value
+0088-1;_;title;;;fr-FR;De mā à lam
+;;;;;ar-SA;من ما إلى لم
+;;wording;;;fr-FR;Reformulez avec {lang=ar-SA§لم}
+;;;;;ar-SA;انفِ بلم
+;;categories;;;;niv-a2
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§ما ذهبت (أنا)}
+;;answer;;;;???
+;2;question;;;;{?1§ما كتب (هو)}
+;;answer;;;;???
+;3;question;;;;{?1§ما فهمنا (نحن)}
+;;answer;;;;???
+;4;question;;;;{?1§ما خرجوا (هم)}
+;;answer;;;;???
+;5;question;;;;{?1§ما شربت (أنتِ)}
+;;answer;;;;???
+;6;question;;;;{?1§ما درستم (أنتم)}
+;;answer;;;;???
+0088-2;_;title;;;fr-FR;Nier le passé
+;;;;;ar-SA;نفي الماضي
+;;wording;;;fr-FR;Traduisez avec {lang=ar-SA§لم}
+;;;;;ar-SA;ترجم بلم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je n'ai pas compris}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Il n'est pas sorti}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Ils ne sont pas allés au marché}{type=affix§.}
+;;answer;;;;???

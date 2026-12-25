@@ -17,4 +17,4 @@ lang: ar
 > _inqaṭaʿati l-kahrabāʾu._
 > L'électricité a été coupée.
 
-**3** On l'emploie souvent à la place du passif (§36.4). Elle n'a jamais de complément d'objet.
+**3** On l'emploie souvent à la place du passif (§36.4). Elle est intransitive : pas de complément d'objet direct.

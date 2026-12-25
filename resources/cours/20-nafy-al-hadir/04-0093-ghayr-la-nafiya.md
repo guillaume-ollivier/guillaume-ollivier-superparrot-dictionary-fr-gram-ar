@@ -11,7 +11,7 @@ lang: ar
 | *غَيْرُ صَحِيحٍ* | inexact |
 | *غَيْرُ عَرَبِيٍّ* | non arabe |
 
-**2** *لَا* + nom **sans _tanwīn_**, à l'accusatif = « aucun, pas de » (négation absolue) :
+**2** *لَا* + nom indéfini **sans _tanwīn_**, à l'accusatif = « aucun, pas de » (négation absolue) :
 
 > *لَا شَكَّ فِي ذٰلِكَ.*
 > _lā šakka fī ḏālika._

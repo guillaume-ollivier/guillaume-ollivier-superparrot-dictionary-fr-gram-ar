@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0168-1;_;title;;;fr-FR;Le ḥāl
+;;;;;ar-SA;الحال
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Il est venu en se dépêchant}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Elle est rentrée fatiguée}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Il est entré en riant}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Ils sont revenus heureux}{type=affix§.}
+;;answer;;;;???

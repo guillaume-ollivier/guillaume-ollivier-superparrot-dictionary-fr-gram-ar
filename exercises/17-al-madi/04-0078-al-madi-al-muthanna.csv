@@ -6,13 +6,13 @@
 ;;categories;;;;niv-b1
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§هما، مذكر (كتب)}
+;1;question;;;;هما {?1§كتب}{type=clue§lang=fr-FR§masculin}
 ;;answer;;;;{?1§كتبا}
-;2;question;;;;{?1§هما، مؤنث (كتب)}
+;2;question;;;;هما {?1§كتب}{type=clue§lang=fr-FR§féminin}
 ;;answer;;;;{?1§كتبتا}
-;3;question;;;;{?1§أنتما (ذهب)}
+;3;question;;;;أنتما {?1§ذهب}
 ;;answer;;;;{?1§ذهبتما}
-;4;question;;;;{?1§هما، مذكر (خرج)}
+;4;question;;;;هما {?1§خرج}{type=clue§lang=fr-FR§masculin}
 ;;answer;;;;{?1§خرجا}
-;5;question;;;;{?1§هما، مؤنث (جلس)}
+;5;question;;;;هما {?1§جلس}{type=clue§lang=fr-FR§féminin}
 ;;answer;;;;{?1§جلستا}

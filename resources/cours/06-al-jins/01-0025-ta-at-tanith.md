@@ -11,9 +11,9 @@ lang: ar
 | *كَبِيرٌ* _kabīrun_ (grand) | *كَبِيرَةٌ* _kabīratun_ (grande) |
 | *جَدِيدٌ* _ǧadīdun_ (neuf) | *جَدِيدَةٌ* _ǧadīdatun_ (neuve) |
 
-**2** Un nom en _ة_ est féminin, même s'il désigne une chose : *سَيَّارَةٌ* (voiture), *مَدِينَةٌ* (ville), *غُرْفَةٌ* (chambre).
+**2** Un nom en _ة_ est féminin, même s'il désigne une chose : *سَيَّارَةٌ* (voiture), *مَدِينَةٌ* (ville), *غُرْفَةٌ* (chambre). Seuls quelques noms d'hommes en _ة_ restent masculins (§6.4).
 
-**3** L'adjectif s'accorde en genre avec le nom :
+**3** L'adjectif s'accorde en genre avec le nom (*سُوقٌ*, marché, admet les deux genres, §6.3) :
 
 > *الغُرْفَةُ صَغِيرَةٌ.*
 > _al-ġurfatu ṣaġīratun._

@@ -7,10 +7,10 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§J'ai vu des écoles}{type=affix§.}
-;;answer;;;;{?1§{رأيت مدارس|رايت مدارس}}{type=affix§.}
+;;answer;;;;{?1§{رأيت مدارس|رايت مدارس|أنا رأيت مدارس|انا رايت مدارس}}{type=affix§.}
 ;2;question;;;;{?1§J'ai visité des mosquées}{type=affix§.}
-;;answer;;;;{?1§زرت مساجد}{type=affix§.}
+;;answer;;;;{?1§{زرت مساجد|أنا زرت مساجد|انا زرت مساجد}}{type=affix§.}
 ;3;question;;;;{?1§J'ai rencontré des amis}{type=affix§.}
-;;answer;;;;{?1§{قابلت أصدقاء|قابلت اصدقاء}}{type=affix§.}
+;;answer;;;;{?1§{قابلت أصدقاء|قابلت اصدقاء|أنا قابلت أصدقاء|انا قابلت اصدقاء}}{type=affix§.}
 ;4;question;;;;{?1§J'ai vu Ahmed}{type=affix§.}
-;;answer;;;;{?1§{رأيت أحمد|رايت احمد}}{type=affix§.}
+;;answer;;;;{?1§{رأيت أحمد|رايت احمد|أنا رأيت أحمد|انا رايت احمد}}{type=affix§.}

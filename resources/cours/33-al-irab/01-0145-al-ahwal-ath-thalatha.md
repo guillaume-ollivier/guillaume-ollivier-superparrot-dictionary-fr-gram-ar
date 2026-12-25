@@ -17,4 +17,4 @@ lang: ar
 
 Ici *الطَّالِبُ* est sujet (_-u_), *كِتَابًا* complément (_-an_), *المَكْتَبَةِ* après préposition (_-i_).
 
-**2** Sans voyelles, seul l'accusatif indéfini se voit, par son alif (*كتابا*). Les cas s'entendent à la lecture soignée, au journal télévisé, dans les discours ; ils ont disparu des dialectes.
+**2** Sans voyelles, les désinences casuelles disparaissent : seul l'accusatif indéfini se voit, par son alif (*كتابا*). Cet alif ne s'écrit pas après _ة_ (*قَهْوَةً* → *قهوة*, *رِسَالَةً* → *رسالة*) ni après _اء_ (*مَاءً* → *ماء*), et les diptotes n'en ont pas (§33.2). Le cas se voit aussi dans les « cinq noms » (§33.3), au duel et au pluriel masculin sain (§33.4). Les cas s'entendent à la lecture soignée, au journal télévisé, dans les discours ; ils ont disparu des dialectes.

@@ -13,6 +13,6 @@
 ;3;question;;;;{?1§le plus beau jour}
 ;;answer;;;;{?1§{أجمل يوم|اجمل يوم}}
 ;4;question;;;;{?1§le plus âgé d'entre eux}
-;;answer;;;;{?1§{أكبرهم|اكبرهم}}
+;;answer;;;;{?1§{أكبرهم|اكبرهم|أكبرهم سنا|اكبرهم سنا}}
 ;5;question;;;;{?1§l'étudiante la plus intelligente}
 ;;answer;;;;{?1§{أذكى طالبة|اذكى طالبة}}

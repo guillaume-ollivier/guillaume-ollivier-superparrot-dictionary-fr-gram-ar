@@ -1,9 +1,9 @@
 ---
 lang: ar
 ---
-# Noms en _-in_ et en *-ā*
+# Noms en _-in_ et en _-ā_
 
-**1** Les noms terminés par _-ī_ après consonne simple (participes de verbes défectueux) perdent leur _ي_ à l'indéfini (nominatif et génitif) : ce sont les **_manqūṣ_**.
+**1** Les noms terminés par _-ī_ après consonne simple (surtout des participes actifs de verbes défectueux) perdent leur _ي_ à l'indéfini (nominatif et génitif) : ce sont les **_manqūṣ_**.
 
 | indéfini | défini |
 | --- | --- |

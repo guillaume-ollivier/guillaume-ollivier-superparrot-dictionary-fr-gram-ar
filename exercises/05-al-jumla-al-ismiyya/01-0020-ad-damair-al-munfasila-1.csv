@@ -8,9 +8,9 @@
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§je}
 ;;answer;;;;{?1§{أنا|انا}}
-;2;question;;;;{?1§tu (à un homme)}
+;2;question;;;;{?1§tu}{type=clue§à un homme}
 ;;answer;;;;{?1§{أنت|انت}}
-;3;question;;;;{?1§tu (à une femme)}
+;3;question;;;;{?1§tu}{type=clue§à une femme}
 ;;answer;;;;{?1§{أنت|انت}}
 ;4;question;;;;{?1§il}
 ;;answer;;;;{?1§هو}

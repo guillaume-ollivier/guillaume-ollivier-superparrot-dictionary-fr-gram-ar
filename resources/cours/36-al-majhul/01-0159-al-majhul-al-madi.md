@@ -17,4 +17,4 @@ lang: ar
 > _kutiba hāḏā l-kitābu fī l-qarni l-ʿāširi._
 > Ce livre a été écrit au Xᵉ siècle.
 
-**3** Sans voyelles, *كتب* = actif ou passif : le contexte (et la presse) tranche. D'où l'importance du passif dans la lecture.
+**3** Sans voyelles, *كتب* = actif ou passif : c'est le contexte qui tranche (on ajoute parfois une voyelle pour lever le doute : *كُتب*). D'où l'importance du passif dans la lecture.

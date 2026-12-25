@@ -3,7 +3,7 @@ lang: ar
 ---
 # Noms de lieu et d'instrument
 
-**1** Le **nom de lieu** (_ism al-makān_) se forme sur *مَفْعَل* / *مَفْعِل* / *مَفْعَلَة* :
+**1** Le **nom de lieu** (_ism al-makān_) se forme sur *مَفْعَل* / *مَفْعِل* / *مَفْعَلَة* : *مَفْعِل* quand l'inaccompli est en _i_ (*يَجْلِسُ* → *مَجْلِس*), *مَفْعَل* quand il est en _a_ ou en _u_ (*يَلْعَبُ* → *مَلْعَب*, *يَكْتُبُ* → *مَكْتَب*), avec quelques exceptions (*مَسْجِد*, de *يَسْجُدُ*) :
 
 | racine | lieu |
 | --- | --- |

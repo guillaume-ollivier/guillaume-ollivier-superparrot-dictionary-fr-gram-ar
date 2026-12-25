@@ -17,4 +17,4 @@ lang: ar
 > _al-baytu l-ǧadīdu kabīrun._
 > La maison neuve est grande.
 
-**3** Quand l'attribut est lui-même défini, on insère le pronom de séparation (_ḍamīr al-faṣl_) : *هَذَا هُوَ الطَّرِيقُ* « c'est le chemin ».
+**3** Quand l'attribut est lui-même défini, on insère le pronom de séparation (_ḍamīr al-faṣl_) : *هٰذَا هُوَ الطَّرِيقُ* « c'est le chemin » ; sans *هُوَ*, *هٰذَا الطَّرِيقُ* se lirait « ce chemin » (§10.4).

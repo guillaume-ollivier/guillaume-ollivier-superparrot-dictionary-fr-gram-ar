@@ -21,4 +21,6 @@ lang: ar
 
 **3** Le contraste **défini / indéfini** distingue la phrase du groupe : *البَيْتُ كَبِيرٌ* « la maison est grande » / *البَيْتُ الكَبِيرُ* « la grande maison » (§9.2).
 
-**4** Au passé et au futur, le verbe « être » réapparaît (*كَانَ*) (§21.1).
+**4** L'attribut adjectif s'accorde en genre avec le sujet (§6.1) : *المَدْرَسَةُ صَغِيرَةٌ* _al-madrasatu ṣaġīratun_ (l'école est petite). *سُوقٌ* (marché) admet les deux genres : *السُّوقُ كَبِيرٌ* _as-sūqu kabīrun_ ou *كَبِيرَةٌ* _kabīratun_ (le marché est grand) (§6.3).
+
+**5** Au passé et au futur, le verbe « être » réapparaît (*كَانَ*) (§21.1).

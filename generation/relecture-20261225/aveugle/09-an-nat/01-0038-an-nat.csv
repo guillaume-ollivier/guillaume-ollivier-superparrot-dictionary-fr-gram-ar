@@ -1,0 +1,22 @@
+topic;item;attribute;section;index;locale;value
+0038-1;_;title;;;fr-FR;Nom et adjectif
+;;;;;ar-SA;الصفة والموصوف
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§une grande maison}
+;;answer;;;;???
+;2;question;;;;{?1§la grande maison}
+;;answer;;;;???
+;3;question;;;;{?1§une voiture neuve}
+;;answer;;;;???
+;4;question;;;;{?1§la voiture neuve}
+;;answer;;;;???
+;5;question;;;;{?1§la belle ville}
+;;answer;;;;???
+;6;question;;;;{?1§un long chemin}
+;;answer;;;;???
+;7;question;;;;{?1§le petit garçon}
+;;answer;;;;???

@@ -17,4 +17,4 @@
 ;5;question;;;;{?1§Il est quatre heures et quart}{type=affix§.}
 ;;answer;;;;{?1§الساعة الرابعة والربع}{type=affix§.}
 ;6;question;;;;{?1§Il est dix heures moins le quart}{type=affix§.}
-;;answer;;;;{?1§{الساعة العاشرة إلا ربعا|الساعة العاشرة الا ربعا}}{type=affix§.}
+;;answer;;;;{?1§{الساعة العاشرة إلا ربعا|الساعة العاشرة الا ربعا|الساعة العاشرة إلا الربع|الساعة العاشرة الا الربع}}{type=affix§.}

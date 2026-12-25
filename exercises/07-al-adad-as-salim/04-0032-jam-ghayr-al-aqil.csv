@@ -13,6 +13,6 @@
 ;3;question;;;;{?1§Les examens sont faciles}{type=affix§.}
 ;;answer;;;;{?1§الامتحانات سهلة}{type=affix§.}
 ;4;question;;;;{?1§Les maisons sont grandes}{type=affix§.}
-;;answer;;;;{?1§البيوت كبيرة}{type=affix§.}
+;;answer;;;;{?1§{البيوت كبيرة|المنازل كبيرة}}{type=affix§.}
 ;5;question;;;;{?1§Les ingénieurs sont fatigués}{type=affix§.}
 ;;answer;;;;{?1§المهندسون متعبون}{type=affix§.}

@@ -1,0 +1,707 @@
+diff -ruN generation/relecture-20261225/avant/cours/01-al-abjadiyya/01-0001-alif-ba-ta-tha.md resources/cours/01-al-abjadiyya/01-0001-alif-ba-ta-tha.md
+--- generation/relecture-20261225/avant/cours/01-al-abjadiyya/01-0001-alif-ba-ta-tha.md	2026-11-10 17:15:49
++++ resources/cours/01-al-abjadiyya/01-0001-alif-ba-ta-tha.md	2026-12-25 00:53:19
+@@ -15,7 +15,7 @@
+ | *[ar] ت /taːʔ/* | _tāʾ_ | t | ت | تـ | ـتـ | ـت |
+ | *[ar] ث /θaːʔ/* | _ṯāʾ_ | th anglais de *[en] think /θɪŋk/* | ث | ثـ | ـثـ | ـث |
+ 
+-**4** L'**alif** _ا_ (_ʾalif_) est un trait vertical. Au milieu d'un mot, il note le **a long** (_ā_) : *[ar] بَاب /baːb/* _bāb_ (porte).
++**4** L'**alif** *[ar] ا /ʔalif/* (_ʾalif_) est un trait vertical. Après une consonne, au milieu ou en fin de mot, il note le **a long** (_ā_) : *[ar] بَاب /baːb/* _bāb_ (porte). En tête de mot, il sert de support à la _hamza_ (§2.4).
+ 
+ > *بَابٌ*
+ > _bābun_
+diff -ruN generation/relecture-20261225/avant/cours/01-al-abjadiyya/02-0002-jim-ha-kha-dal-ra.md resources/cours/01-al-abjadiyya/02-0002-jim-ha-kha-dal-ra.md
+--- generation/relecture-20261225/avant/cours/01-al-abjadiyya/02-0002-jim-ha-kha-dal-ra.md	2026-11-10 17:15:49
++++ resources/cours/01-al-abjadiyya/02-0002-jim-ha-kha-dal-ra.md	2026-12-25 00:56:35
+@@ -9,7 +9,7 @@
+ | --- | --- | --- |
+ | *[ar] ج /d͡ʒiːm/* | _ǧīm_ | dj de *[fr] djinn /dʒin/* (j de *[fr] jour /ʒuʁ/* au Maghreb et au Levant) |
+ | *[ar] ح /ħaːʔ/* | _ḥāʾ_ | h fort soufflé du fond de la gorge, sans raclement |
+-| *[ar] خ /xaːʔ/* | _ḫāʾ_ | j espagnol de *[es] jota /ˈxota/*, r raclé |
++| *[ar] خ /xaːʔ/* | _ḫāʾ_ | j espagnol de *[es] jota /ˈxota/*, ch allemand de *[de] Bach /bax/* : un r raclé, mais sans vibration de la voix (avec la voix, on obtient _غ_, §1.3) |
+ 
+ **2** Deux paires se distinguent elles aussi par un point :
+ 
+@@ -30,4 +30,4 @@
+ > _ḏahabun_
+ > de l'or
+ 
+-**4** Ne confondez pas _ح_ et _ه_ (§1.4) : le premier est un souffle serré venu de la gorge (_ḥ_), le second un h aspiré léger (_h_).
++**4** Ne confondez pas *[ar] ح /ħaːʔ/* et *[ar] ه /haːʔ/* (§1.4) : le premier est un souffle serré venu de la gorge (_ḥ_), le second un simple souffle léger (_h_), celui de l'anglais *[en] house /haʊs/*.
+diff -ruN generation/relecture-20261225/avant/cours/01-al-abjadiyya/03-0003-sin-ila-ghayn.md resources/cours/01-al-abjadiyya/03-0003-sin-ila-ghayn.md
+--- generation/relecture-20261225/avant/cours/01-al-abjadiyya/03-0003-sin-ila-ghayn.md	2026-11-10 17:15:49
++++ resources/cours/01-al-abjadiyya/03-0003-sin-ila-ghayn.md	2026-12-25 00:56:35
+@@ -26,7 +26,7 @@
+ | *[ar] ع /ʕajn/* | _ʿayn_ | contraction du fond de la gorge, voisée ; sans équivalent français |
+ | *[ar] غ /ɣajn/* | _ġayn_ | r grasseyé parisien |
+ 
+-**4** Les paires à distinguer à l'oreille : _س_ / _ص_, _د_ / _ض_, _ت_ / _ط_, _ذ_ / _ظ_. Le sens change : *[ar] سَيْف /sajf/* _sayf_ (épée), *[ar] صَيْف /sˤajf/* _ṣayf_ (été).
++**4** Les paires à distinguer à l'oreille : *[ar] س /siːn/* / *[ar] ص /sˤaːd/*, *[ar] د /daːl/* / *[ar] ض /dˤaːd/*, *[ar] ت /taːʔ/* / *[ar] ط /tˤaːʔ/*, *[ar] ذ /ðaːl/* / *[ar] ظ /ðˤaːʔ/*. Le sens change : *[ar] سَيْف /sajf/* _sayf_ (épée), *[ar] صَيْف /sˤajf/* _ṣayf_ (été).
+ 
+ > *الصَّيْفُ حَارٌّ.*
+ > _aṣ-ṣayfu ḥārrun._
+diff -ruN generation/relecture-20261225/avant/cours/01-al-abjadiyya/04-0004-fa-ila-ya.md resources/cours/01-al-abjadiyya/04-0004-fa-ila-ya.md
+--- generation/relecture-20261225/avant/cours/01-al-abjadiyya/04-0004-fa-ila-ya.md	2026-11-10 17:15:49
++++ resources/cours/01-al-abjadiyya/04-0004-fa-ila-ya.md	2026-12-25 00:56:35
+@@ -13,16 +13,16 @@
+ | *[ar] ل /laːm/* | _lām_ | l |
+ | *[ar] م /miːm/* | _mīm_ | m |
+ | *[ar] ن /nuːn/* | _nūn_ | n |
+-| *[ar] ه /haːʔ/* | _hāʾ_ | h aspiré |
++| *[ar] ه /haːʔ/* | _hāʾ_ | h soufflé, comme en anglais *[en] house /haʊs/* (le « h aspiré » du français, lui, ne se prononce pas) |
+ | *[ar] و /waːw/* | _wāw_ | w ; aussi _ū_ long |
+ | *[ar] ي /jaːʔ/* | _yāʾ_ | y ; aussi _ī_ long |
+ 
+ **2** _ه_ change beaucoup de forme : isolée _ه_, initiale _هـ_, médiane _ـهـ_, finale _ـه_.
+ 
+-**3** _ك_ et _ق_ : le premier se prononce comme le k français, le second beaucoup plus en arrière. *[ar] كَلْب /kalb/* _kalb_ (chien), *[ar] قَلْب /qalb/* _qalb_ (cœur).
++**3** *[ar] ك /kaːf/* et *[ar] ق /qaːf/* : le premier se prononce comme le k français, le second beaucoup plus en arrière. *[ar] كَلْب /kalb/* _kalb_ (chien), *[ar] قَلْب /qalb/* _qalb_ (cœur).
+ 
+ > *قَلْبِي مَعَكَ.*
+ > _qalbī maʿaka._
+ > Mon cœur est avec toi.
+ 
+-**4** Vous connaissez maintenant les 28 lettres. L'ordre traditionnel de l'alphabet (_ʾabǧadiyya_ moderne) : _ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي_.
++**4** Vous connaissez maintenant les 28 lettres. L'ordre usuel de l'alphabet, celui des dictionnaires (ordre _hiǧāʾī_ ; l'ancien ordre _ʾabǧadī_ ne sert plus qu'à numéroter) : _ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي_.
+diff -ruN generation/relecture-20261225/avant/cours/01-al-abjadiyya/05-0005-al-wasl.md resources/cours/01-al-abjadiyya/05-0005-al-wasl.md
+--- generation/relecture-20261225/avant/cours/01-al-abjadiyya/05-0005-al-wasl.md	2026-11-10 17:15:49
++++ resources/cours/01-al-abjadiyya/05-0005-al-wasl.md	2026-12-25 00:53:20
+@@ -9,7 +9,7 @@
+ > _wardatun_
+ > une rose
+ 
+-Ici _و_, _ر_ et _د_ ne se lient pas à gauche : le mot paraît en trois morceaux.
++Ici _و_, _ر_ et _د_ ne se lient pas à gauche : le mot paraît en quatre morceaux, و ر د ة (le _ة_ final reste isolé après _د_).
+ 
+ **2** Toutes les autres lettres se lient des deux côtés.
+ 
+@@ -19,6 +19,6 @@
+ > _lā, šukran._
+ > Non, merci.
+ 
+-**4** La tête de _ع_ / _غ_ s'ouvre au milieu d'un mot (_ـعـ_) ; _ي_ final s'écrit avec une boucle (_ـي_), _ي_ initial ou médian n'a que ses deux points.
++**4** La tête de _ع_ / _غ_ est ouverte quand la lettre est isolée ou initiale (_عـ_), fermée au milieu et en fin de mot (_ـعـ_, _ـع_) ; _ي_ final s'écrit avec une boucle (_ـي_), _ي_ initial ou médian n'est qu'une dent avec ses deux points (_يـ_, _ـيـ_).
+ 
+ **5** La lettre isolée et finale porte une « queue » ; pour lire, repérez d'abord les **points**, ils distinguent la plupart des lettres.
+diff -ruN generation/relecture-20261225/avant/cours/02-al-harakat/01-0006-fatha-damma-kasra-sukun.md resources/cours/02-al-harakat/01-0006-fatha-damma-kasra-sukun.md
+--- generation/relecture-20261225/avant/cours/02-al-harakat/01-0006-fatha-damma-kasra-sukun.md	2026-11-10 17:15:49
++++ resources/cours/02-al-harakat/01-0006-fatha-damma-kasra-sukun.md	2026-12-25 00:53:33
+@@ -18,6 +18,6 @@
+ > _kataba l-waladu darsan._
+ > Le garçon a écrit une leçon.
+ 
+-**3** Dans les journaux et les livres pour adultes, les voyelles brèves **ne sont pas écrites**. On les trouve dans le Coran, les livres d'enfants, les manuels — et dans ce cours.
++**3** Dans les journaux et les livres pour adultes, les voyelles brèves **ne sont pas écrites** (sauf, ponctuellement, pour lever une ambiguïté). On les trouve dans le Coran, les livres d'enfants, les manuels — et dans ce cours.
+ 
+ **4** On tape donc _كتب_ : les exercices n'attendent jamais de voyelles brèves.
+diff -ruN generation/relecture-20261225/avant/cours/02-al-harakat/02-0007-al-mudud.md resources/cours/02-al-harakat/02-0007-al-mudud.md
+--- generation/relecture-20261225/avant/cours/02-al-harakat/02-0007-al-mudud.md	2026-11-10 17:15:49
++++ resources/cours/02-al-harakat/02-0007-al-mudud.md	2026-12-25 00:53:33
+@@ -3,7 +3,7 @@
+ ---
+ # Les voyelles longues
+ 
+-**1** Les voyelles longues, elles, **s'écrivent toujours**, avec trois lettres :
++**1** Les voyelles longues, elles, **s'écrivent** dans le texte courant, avec trois lettres (exceptions : le _ā_ final noté _ى_, §2.5, et quelques mots très courants où l'alif n'est pas écrit, comme *هٰذَا* _hāḏā_, ceci, §10.1) :
+ 
+ | voyelle | lettre | exemple |
+ | --- | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/02-al-harakat/03-0008-shadda-tanwin.md resources/cours/02-al-harakat/03-0008-shadda-tanwin.md
+--- generation/relecture-20261225/avant/cours/02-al-harakat/03-0008-shadda-tanwin.md	2026-11-10 17:15:49
++++ resources/cours/02-al-harakat/03-0008-shadda-tanwin.md	2026-12-25 00:53:33
+@@ -5,7 +5,7 @@
+ 
+ **1** La **_šadda_** _ّ_ double la consonne : *[ar] دَرَسَ /darasa/* _darasa_ (il a étudié) / *[ar] دَرَّسَ /darrasa/* _darrasa_ (il a enseigné). On prononce réellement deux consonnes, comme dans « il l'a ».
+ 
+-**2** Le **_tanwīn_** ajoute un _n_ final sur un nom **indéfini** — c'est en quelque sorte l'article « un » :
++**2** Le **_tanwīn_** ajoute un _n_ final sur un nom **indéfini** — c'est en quelque sorte l'article « un » (quelques noms, les diptotes, n'en prennent jamais, §33.2) :
+ 
+ | signe | son | exemple |
+ | --- | --- | --- |
+@@ -13,10 +13,10 @@
+ | ـٍ | _-in_ | *[ar] فِي بَيْتٍ /fiː bajtin/* _fī baytin_ (dans une maison) |
+ | ـً | _-an_ | *[ar] كِتَابًا /kitaːban/* _kitāban_ (un livre, complément) |
+ 
+-**3** Le _tanwīn_ _-an_ s'écrit avec un **alif** supplémentaire (_ـًا_), sauf après _ة_ : *شُكْرًا* _šukran_ (merci), mais *مَدْرَسَةً* _madrasatan_.
++**3** Le _tanwīn_ _-an_ s'écrit avec un **alif** supplémentaire (_ـًا_), sauf après _ة_ et après _ـاء_ : *شُكْرًا* _šukran_ (merci), mais *مَدْرَسَةً* _madrasatan_, *مَاءً* _māʾan_ (de l'eau, complément).
+ 
+ > *شُكْرًا جَزِيلًا.*
+ > _šukran ǧazīlan._
+ > Merci beaucoup.
+ 
+-**4** Ces terminaisons marquent le **cas** (§33.1). À la pause, en fin de phrase, on ne les prononce pas : _kitāb_. L'alif de _-an_ s'écrit même sans voyelles : on tape *شكرا*.
++**4** Ces terminaisons marquent le **cas** (§33.1). À la pause, en fin de phrase, _-un_ et _-in_ ne se prononcent pas (_kitāb_) et _-an_ se réduit à _-ā_ (_kitābā_) ; les formules usuelles gardent souvent _-an_ (_šukran_). L'alif de _-an_ s'écrit même sans voyelles : on tape *شكرا*.
+diff -ruN generation/relecture-20261225/avant/cours/02-al-harakat/04-0009-al-hamza.md resources/cours/02-al-harakat/04-0009-al-hamza.md
+--- generation/relecture-20261225/avant/cours/02-al-harakat/04-0009-al-hamza.md	2026-11-10 17:15:49
++++ resources/cours/02-al-harakat/04-0009-al-hamza.md	2026-12-25 00:53:49
+@@ -3,19 +3,21 @@
+ ---
+ # La _hamza_ et ses supports
+ 
+-**1** La **_hamza_** _ء_ note un coup de glotte (la petite pause de « la | ananas »). Translittérée _ʾ_. Elle se pose le plus souvent sur un **support** :
++**1** La **_hamza_** _ء_ note un coup de glotte (la petite coupure de « oh ! oh ! », ou de « la | hache » quand on détache bien les deux mots). Translittérée _ʾ_. Elle se pose le plus souvent sur un **support** :
+ 
+ | support | quand | exemple |
+ | --- | --- | --- |
+ | _أ_ | voyelle _a_ ou _u_ en début de mot | *[ar] أَب /ʔab/* _ʾab_ (père), *[ar] أُمّ /ʔumm/* _ʾumm_ (mère) |
+-| _إ_ | voyelle _i_ en début de mot | *[ar] إِسْلَام /ʔislaːm/* _ʾislām_ |
++| _إ_ | voyelle _i_ en début de mot | *[ar] إِسْلَام /ʔislaːm/* _ʾislām_ (islam) |
+ | _ؤ_ | après ou avec _u_ au milieu | *[ar] سُؤَال /suʔaːl/* _suʾāl_ (question) |
+ | _ئ_ | après ou avec _i_ au milieu | *[ar] رَئِيس /raʔiːs/* _raʾīs_ (président) |
+ | _ء_ | seule, souvent en fin de mot après voyelle longue | *[ar] مَاء /maːʔ/* _māʾ_ (eau) |
+ 
++Au milieu du mot, le support dépend en règle générale de la voyelle de la _hamza_ et de celle qui la précède : _i_ l'emporte (_ئ_), puis _u_ (_ؤ_), puis _a_ (_أ_ : *سَأَلَ* _saʾala_, il a demandé).
++
+ **2** _آ_ (_ʾalif madda_) = _hamza_ + _ā_ : *آخِر* _ʾāḫir_ (dernier).
+ 
+-**3** Au clavier, on tape la _hamza_ sur son support : _أ_ est une touche à part. Dans les exercices, _ا_ nu est toléré à l'initiale (_اب_ pour _أب_), comme dans beaucoup de textes courants.
++**3** Au clavier, on tape la _hamza_ sur son support : _أ_ est une touche à part. Dans les exercices, _ا_ nu est toléré à la place de _أ_, _إ_ ou _آ_ (_اب_ pour _أب_, _اخر_ pour _آخر_), comme dans beaucoup de textes courants ; _ؤ_, _ئ_ et _ء_ doivent être tapées.
+ 
+ > *أَيْنَ المَاءُ؟*
+ > _ʾayna l-māʾu?_
+diff -ruN generation/relecture-20261225/avant/cours/02-al-harakat/05-0010-ta-marbuta-alif-maqsura.md resources/cours/02-al-harakat/05-0010-ta-marbuta-alif-maqsura.md
+--- generation/relecture-20261225/avant/cours/02-al-harakat/05-0010-ta-marbuta-alif-maqsura.md	2026-11-10 17:15:49
++++ resources/cours/02-al-harakat/05-0010-ta-marbuta-alif-maqsura.md	2026-12-25 00:53:49
+@@ -16,4 +16,4 @@
+ > _al-madrasatu ʿalā l-yamīni._
+ > L'école est à droite.
+ 
+-**3** Ne confondez pas _ـى_ (_ā_) et _ـي_ (_ī_) : *[ar] عَلَى /ʕalaː/* _ʿalā_ (sur), *[ar] عَلِي /ʕaliː/* _ʿalī_ (Ali). En Égypte, on écrit souvent _ي_ final sans points : lisez d'après le sens.
++**3** Ne confondez pas _ـى_ (_ā_) et _ـي_ (_ī_) : *[ar] عَلَى /ʕalaː/* _ʿalā_ (sur), *[ar] عَلِيّ /ʕaliː/* _ʿAlī_ (Ali). En Égypte, on écrit souvent _ي_ final sans points : lisez d'après le sens.
+diff -ruN generation/relecture-20261225/avant/exercises/02-al-harakat/01-0006-fatha-damma-kasra-sukun.csv exercises/02-al-harakat/01-0006-fatha-damma-kasra-sukun.csv
+--- generation/relecture-20261225/avant/exercises/02-al-harakat/01-0006-fatha-damma-kasra-sukun.csv	2026-11-20 09:50:38
++++ exercises/02-al-harakat/01-0006-fatha-damma-kasra-sukun.csv	2026-12-25 00:52:50
+@@ -7,15 +7,15 @@
+ ;;answer_media;;;;touch
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§kataba (il a écrit)}
++;1;question;;;;{?1§kataba}{type=clue§il a écrit}
+ ;;answer;;;;{?1§كتب}
+-;2;question;;;;{?1§kutub (des livres)}
++;2;question;;;;{?1§kutub}{type=clue§des livres}
+ ;;answer;;;;{?1§كتب}
+-;3;question;;;;{?1§bint (une fille)}
++;3;question;;;;{?1§bint}{type=clue§une fille}
+ ;;answer;;;;{?1§بنت}
+-;4;question;;;;{?1§walad (un garçon)}
++;4;question;;;;{?1§walad}{type=clue§un garçon}
+ ;;answer;;;;{?1§ولد}
+-;5;question;;;;{?1§qalam (un stylo)}
++;5;question;;;;{?1§qalam}{type=clue§un stylo}
+ ;;answer;;;;{?1§قلم}
+-;6;question;;;;{?1§ǧamal (un chameau)}
++;6;question;;;;{?1§ǧamal}{type=clue§un chameau}
+ ;;answer;;;;{?1§جمل}
+diff -ruN generation/relecture-20261225/avant/exercises/02-al-harakat/02-0007-al-mudud.csv exercises/02-al-harakat/02-0007-al-mudud.csv
+--- generation/relecture-20261225/avant/exercises/02-al-harakat/02-0007-al-mudud.csv	2026-11-20 09:50:38
++++ exercises/02-al-harakat/02-0007-al-mudud.csv	2026-12-25 00:52:50
+@@ -7,17 +7,17 @@
+ ;;answer_media;;;;touch
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§kātib (écrivain)}
++;1;question;;;;{?1§kātib}{type=clue§écrivain}
+ ;;answer;;;;{?1§كاتب}
+-;2;question;;;;{?1§kabīr (grand)}
++;2;question;;;;{?1§kabīr}{type=clue§grand}
+ ;;answer;;;;{?1§كبير}
+-;3;question;;;;{?1§ṣaġīr (petit)}
++;3;question;;;;{?1§ṣaġīr}{type=clue§petit}
+ ;;answer;;;;{?1§صغير}
+-;4;question;;;;{?1§sūq (marché)}
++;4;question;;;;{?1§sūq}{type=clue§marché}
+ ;;answer;;;;{?1§سوق}
+-;5;question;;;;{?1§ǧamīl (beau)}
++;5;question;;;;{?1§ǧamīl}{type=clue§beau}
+ ;;answer;;;;{?1§جميل}
+-;6;question;;;;{?1§bayt (maison)}
++;6;question;;;;{?1§bayt}{type=clue§maison}
+ ;;answer;;;;{?1§بيت}
+-;7;question;;;;{?1§nūr (lumière)}
++;7;question;;;;{?1§nūr}{type=clue§lumière}
+ ;;answer;;;;{?1§نور}
+diff -ruN generation/relecture-20261225/avant/exercises/02-al-harakat/03-0008-shadda-tanwin.csv exercises/02-al-harakat/03-0008-shadda-tanwin.csv
+--- generation/relecture-20261225/avant/exercises/02-al-harakat/03-0008-shadda-tanwin.csv	2026-11-20 09:50:38
++++ exercises/02-al-harakat/03-0008-shadda-tanwin.csv	2026-12-25 00:52:50
+@@ -7,15 +7,15 @@
+ ;;answer_media;;;;touch
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§šukran (merci)}
++;1;question;;;;{?1§šukran}{type=clue§merci}
+ ;;answer;;;;{?1§شكرا}
+-;2;question;;;;{?1§ǧiddan (très)}
++;2;question;;;;{?1§ǧiddan}{type=clue§très}
+ ;;answer;;;;{?1§جدا}
+-;3;question;;;;{?1§ahlan (bienvenue)}
+-;;answer;;;;{?1§{اهلا|أهلا}}
+-;4;question;;;;{?1§darrasa (il a enseigné)}
++;3;question;;;;{?1§ahlan}{type=clue§bienvenue}
++;;answer;;;;{?1§{أهلا|اهلا}}
++;4;question;;;;{?1§darrasa}{type=clue§il a enseigné}
+ ;;answer;;;;{?1§درس}
+-;5;question;;;;{?1§kitābun (un livre)}
++;5;question;;;;{?1§kitābun}{type=clue§un livre}
+ ;;answer;;;;{?1§كتاب}
+-;6;question;;;;{?1§ʿafwan (de rien)}
++;6;question;;;;{?1§ʿafwan}{type=clue§de rien}
+ ;;answer;;;;{?1§عفوا}
+diff -ruN generation/relecture-20261225/avant/exercises/02-al-harakat/04-0009-al-hamza.csv exercises/02-al-harakat/04-0009-al-hamza.csv
+--- generation/relecture-20261225/avant/exercises/02-al-harakat/04-0009-al-hamza.csv	2026-11-20 09:50:38
++++ exercises/02-al-harakat/04-0009-al-hamza.csv	2026-12-25 00:52:50
+@@ -7,17 +7,17 @@
+ ;;answer_media;;;;touch
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§ʾab (père)}
++;1;question;;;;{?1§ʾab}{type=clue§père}
+ ;;answer;;;;{?1§{أب|اب}}
+-;2;question;;;;{?1§ʾumm (mère)}
++;2;question;;;;{?1§ʾumm}{type=clue§mère}
+ ;;answer;;;;{?1§{أم|ام}}
+-;3;question;;;;{?1§suʾāl (question)}
++;3;question;;;;{?1§suʾāl}{type=clue§question}
+ ;;answer;;;;{?1§سؤال}
+-;4;question;;;;{?1§raʾīs (président)}
++;4;question;;;;{?1§raʾīs}{type=clue§président}
+ ;;answer;;;;{?1§رئيس}
+-;5;question;;;;{?1§māʾ (eau)}
++;5;question;;;;{?1§māʾ}{type=clue§eau}
+ ;;answer;;;;{?1§ماء}
+-;6;question;;;;{?1§samāʾ (ciel)}
++;6;question;;;;{?1§samāʾ}{type=clue§ciel}
+ ;;answer;;;;{?1§سماء}
+-;7;question;;;;{?1§ʾāḫir (dernier)}
++;7;question;;;;{?1§ʾāḫir}{type=clue§dernier}
+ ;;answer;;;;{?1§{آخر|اخر}}
+diff -ruN generation/relecture-20261225/avant/exercises/02-al-harakat/05-0010-ta-marbuta-alif-maqsura.csv exercises/02-al-harakat/05-0010-ta-marbuta-alif-maqsura.csv
+--- generation/relecture-20261225/avant/exercises/02-al-harakat/05-0010-ta-marbuta-alif-maqsura.csv	2026-11-20 09:50:38
++++ exercises/02-al-harakat/05-0010-ta-marbuta-alif-maqsura.csv	2026-12-25 00:52:50
+@@ -7,15 +7,15 @@
+ ;;answer_media;;;;touch
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§madrasa (école)}
++;1;question;;;;{?1§madrasa}{type=clue§école}
+ ;;answer;;;;{?1§مدرسة}
+-;2;question;;;;{?1§sayyāra (voiture)}
++;2;question;;;;{?1§sayyāra}{type=clue§voiture}
+ ;;answer;;;;{?1§سيارة}
+-;3;question;;;;{?1§ʿalā (sur)}
++;3;question;;;;{?1§ʿalā}{type=clue§sur}
+ ;;answer;;;;{?1§على}
+-;4;question;;;;{?1§mustašfā (hôpital)}
++;4;question;;;;{?1§mustašfā}{type=clue§hôpital}
+ ;;answer;;;;{?1§مستشفى}
+-;5;question;;;;{?1§ṭāwila (table)}
++;5;question;;;;{?1§ṭāwila}{type=clue§table}
+ ;;answer;;;;{?1§طاولة}
+-;6;question;;;;{?1§maʿnā (sens)}
++;6;question;;;;{?1§maʿnā}{type=clue§sens}
+ ;;answer;;;;{?1§معنى}
+diff -ruN generation/relecture-20261225/avant/cours/03-al-tarif/01-0011-al-tarif.md resources/cours/03-al-tarif/01-0011-al-tarif.md
+--- generation/relecture-20261225/avant/cours/03-al-tarif/01-0011-al-tarif.md	2026-11-10 17:15:49
++++ resources/cours/03-al-tarif/01-0011-al-tarif.md	2026-12-25 00:54:05
+@@ -5,7 +5,7 @@
+ 
+ **1** L'arabe a **un seul article**, défini : _الـ_ (_al-_), invariable, soudé au nom. Il vaut « le, la, les ».
+ 
+-**2** Il n'y a **pas d'article indéfini** : le nom sans article est indéfini, et porte le _tanwīn_ (§2.3).
++**2** Il n'y a **pas d'article indéfini** : le nom sans article est indéfini, et porte le _tanwīn_ (§2.3). Font exception les noms propres et le nom suivi d'un complément de nom ou d'un pronom suffixe, définis sans article (§11.2, §12.1).
+ 
+ | indéfini | défini |
+ | --- | --- |
+@@ -18,4 +18,4 @@
+ > _al-waladu fī l-bayti._
+ > Le garçon est dans la maison.
+ 
+-**4** On l'écrit toujours _ال_, collé au mot : on tape *الكتاب*.
++**4** On l'écrit _ال_, collé au mot : on tape *الكتاب*. Seule exception : après la préposition _لِـ_, l'alif tombe (_للكتاب_, §13.2).
+diff -ruN generation/relecture-20261225/avant/cours/03-al-tarif/02-0012-al-huruf-ash-shamsiyya.md resources/cours/03-al-tarif/02-0012-al-huruf-ash-shamsiyya.md
+--- generation/relecture-20261225/avant/cours/03-al-tarif/02-0012-al-huruf-ash-shamsiyya.md	2026-11-10 17:15:49
++++ resources/cours/03-al-tarif/02-0012-al-huruf-ash-shamsiyya.md	2026-12-25 00:54:05
+@@ -5,7 +5,7 @@
+ 
+ **1** Devant certaines consonnes, le _l_ de l'article **ne se prononce pas** : il s'assimile à la consonne, qui se double (_šadda_). On les appelle **lettres solaires**, d'après *الشَّمْس* _aš-šams_ (le soleil).
+ 
+-**2** Ce sont les consonnes prononcées avec le bout de la langue : _ت ث د ذ ر ز س ش ص ض ط ظ ل ن_.
++**2** Ce sont les consonnes prononcées avec le bout de la langue : _ت ث د ذ ر ز س ش ص ض ط ظ ل ن_. Attention : _ج_, prononcé autrefois au fond de la bouche, reste **lunaire** (§3.3).
+ 
+ | écrit | prononcé |
+ | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/03-al-tarif/03-0013-al-huruf-al-qamariyya.md resources/cours/03-al-tarif/03-0013-al-huruf-al-qamariyya.md
+--- generation/relecture-20261225/avant/cours/03-al-tarif/03-0013-al-huruf-al-qamariyya.md	2026-11-10 17:15:49
++++ resources/cours/03-al-tarif/03-0013-al-huruf-al-qamariyya.md	2026-12-25 00:54:05
+@@ -11,7 +11,7 @@
+ | *[ar] البَيْت /albajt/* | _al-bayt_ (la maison) |
+ | *[ar] الكِتَاب /alkitaːb/* | _al-kitāb_ (le livre) |
+ 
+-**2** Le _a_ de l'article est **instable** (_hamzat al-waṣl_) : il disparaît quand un mot le précède. *فِي البَيْتِ* se dit _fī l-bayti_, *وَالقَمَرُ* _wa-l-qamaru_. Le signe *ٱ* (_waṣla_) le note parfois dans les textes vocalisés.
++**2** Le _a_ de l'article est **instable** (_hamzat al-waṣl_) : il disparaît quand un mot le précède. *فِي البَيْتِ* se dit _fī l-bayti_, *وَالقَمَرُ* _wa-l-qamaru_. Le signe _ٱ_ (_waṣla_) le note parfois dans les textes vocalisés. La même _hamzat al-waṣl_ ouvre quelques noms courants, *اِسْم* _ism_ (nom), *اِبْن* _ibn_ (fils) : on n'y écrit jamais de _hamza_ (on tape _اسم_, pas _إسم_).
+ 
+ > *الشَّمْسُ وَالقَمَرُ.*
+ > _aš-šamsu wa-l-qamaru._
+diff -ruN generation/relecture-20261225/avant/exercises/03-al-tarif/02-0012-al-huruf-ash-shamsiyya.csv exercises/03-al-tarif/02-0012-al-huruf-ash-shamsiyya.csv
+--- generation/relecture-20261225/avant/exercises/03-al-tarif/02-0012-al-huruf-ash-shamsiyya.csv	2026-10-11 20:48:31
++++ exercises/03-al-tarif/02-0012-al-huruf-ash-shamsiyya.csv	2026-12-25 00:52:50
+@@ -6,15 +6,15 @@
+ ;;categories;;;;niv-a1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§aš-šams (le soleil)}
++;1;question;;;;{?1§aš-šams}{type=clue§le soleil}
+ ;;answer;;;;{?1§الشمس}
+-;2;question;;;;{?1§ar-raǧul (l'homme)}
++;2;question;;;;{?1§ar-raǧul}{type=clue§l'homme}
+ ;;answer;;;;{?1§الرجل}
+-;3;question;;;;{?1§an-nūr (la lumière)}
++;3;question;;;;{?1§an-nūr}{type=clue§la lumière}
+ ;;answer;;;;{?1§النور}
+-;4;question;;;;{?1§as-sayyāra (la voiture)}
++;4;question;;;;{?1§as-sayyāra}{type=clue§la voiture}
+ ;;answer;;;;{?1§السيارة}
+-;5;question;;;;{?1§aṭ-ṭabīb (le médecin)}
++;5;question;;;;{?1§aṭ-ṭabīb}{type=clue§le médecin}
+ ;;answer;;;;{?1§الطبيب}
+-;6;question;;;;{?1§ad-dars (la leçon)}
++;6;question;;;;{?1§ad-dars}{type=clue§la leçon}
+ ;;answer;;;;{?1§الدرس}
+diff -ruN generation/relecture-20261225/avant/exercises/03-al-tarif/04-0014-qiraa.csv exercises/03-al-tarif/04-0014-qiraa.csv
+--- generation/relecture-20261225/avant/exercises/03-al-tarif/04-0014-qiraa.csv	2026-11-20 09:50:38
++++ exercises/03-al-tarif/04-0014-qiraa.csv	2026-12-25 00:52:50
+@@ -7,13 +7,13 @@
+ ;;answer_media;;;;touch
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§al-madīna (la ville)}
++;1;question;;;;{?1§al-madīna}{type=clue§la ville}
+ ;;answer;;;;{?1§المدينة}
+-;2;question;;;;{?1§aš-šāriʿ (la rue)}
++;2;question;;;;{?1§aš-šāriʿ}{type=clue§la rue}
+ ;;answer;;;;{?1§الشارع}
+-;3;question;;;;{?1§as-sūq al-kabīr (le grand marché)}
++;3;question;;;;{?1§as-sūq al-kabīr}{type=clue§le grand marché}
+ ;;answer;;;;{?1§السوق الكبير}
+-;4;question;;;;{?1§al-bint aṣ-ṣaġīra (la petite fille)}
++;4;question;;;;{?1§al-bint aṣ-ṣaġīra}{type=clue§la petite fille}
+ ;;answer;;;;{?1§البنت الصغيرة}
+-;5;question;;;;{?1§ad-dār al-ǧamīla (la belle demeure)}
++;5;question;;;;{?1§ad-dār al-ǧamīla}{type=clue§la belle demeure}
+ ;;answer;;;;{?1§الدار الجميلة}
+diff -ruN generation/relecture-20261225/avant/cours/04-at-tahiyyat/01-0015-as-salam.md resources/cours/04-at-tahiyyat/01-0015-as-salam.md
+--- generation/relecture-20261225/avant/cours/04-at-tahiyyat/01-0015-as-salam.md	2026-11-10 17:15:49
++++ resources/cours/04-at-tahiyyat/01-0015-as-salam.md	2026-12-25 00:54:26
+@@ -10,7 +10,7 @@
+ > Que la paix soit sur vous. (Bonjour.)
+ 
+ > *وَعَلَيْكُمُ السَّلَامُ.*
+-> _wa-ʿalaykumu s-salām._
++> _wa-ʿalaykumu s-salāmu._
+ > Et sur vous la paix.
+ 
+ On l'emploie même pour s'adresser à une seule personne : le pluriel _-kum_ y est figé.
+@@ -20,6 +20,6 @@
+ | salutation | réponse |
+ | --- | --- |
+ | *مَرْحَبًا* _marḥaban_ (salut) | *مَرْحَبًا* ou *أَهْلًا* _ʾahlan_ |
+-| *أَهْلًا وَسَهْلًا* _ʾahlan wa-sahlan_ (bienvenue) | *أَهْلًا بِكَ* _ʾahlan bika_ (à un homme), *بِكِ* _biki_ (à une femme) |
++| *أَهْلًا وَسَهْلًا* _ʾahlan wa-sahlan_ (bienvenue ; forme courte *أَهْلًا*) | *أَهْلًا بِكَ* _ʾahlan bika_ (à un homme), *بِكِ* _biki_ (à une femme) |
+ 
+-**3** Pour prendre congé : *مَعَ السَّلَامَةِ* _maʿa s-salāma_ (au revoir, litt. « avec la sécurité ») ; *إِلَى اللِّقَاءِ* _ʾilā l-liqāʾ_ (au revoir, à la prochaine).
++**3** Pour prendre congé : *مَعَ السَّلَامَةِ* _maʿa s-salāmati_ (au revoir, litt. « avec la sécurité ») ; *إِلَى اللِّقَاءِ* _ʾilā l-liqāʾi_ (au revoir, à la prochaine).
+diff -ruN generation/relecture-20261225/avant/cours/04-at-tahiyyat/02-0016-sabah-masa.md resources/cours/04-at-tahiyyat/02-0016-sabah-masa.md
+--- generation/relecture-20261225/avant/cours/04-at-tahiyyat/02-0016-sabah-masa.md	2026-11-10 17:15:49
++++ resources/cours/04-at-tahiyyat/02-0016-sabah-masa.md	2026-12-25 00:54:26
+@@ -7,8 +7,8 @@
+ 
+ | salutation | réponse |
+ | --- | --- |
+-| *صَبَاحُ الخَيْرِ* _ṣabāḥu l-ḫayr_ (bonjour, litt. « matin du bien ») | *صَبَاحُ النُّورِ* _ṣabāḥu n-nūr_ (« matin de la lumière ») |
+-| *مَسَاءُ الخَيْرِ* _masāʾu l-ḫayr_ (bonsoir) | *مَسَاءُ النُّورِ* _masāʾu n-nūr_ |
++| *صَبَاحُ الخَيْرِ* _ṣabāḥu l-ḫayri_ (bonjour, litt. « matin du bien ») | *صَبَاحُ النُّورِ* _ṣabāḥu n-nūri_ (« matin de la lumière ») |
++| *مَسَاءُ الخَيْرِ* _masāʾu l-ḫayri_ (bonsoir) | *مَسَاءُ النُّورِ* _masāʾu n-nūri_ |
+ 
+ **2** Pour la nuit :
+ 
+diff -ruN generation/relecture-20261225/avant/cours/04-at-tahiyyat/03-0017-at-taaruf.md resources/cours/04-at-tahiyyat/03-0017-at-taaruf.md
+--- generation/relecture-20261225/avant/cours/04-at-tahiyyat/03-0017-at-taaruf.md	2026-11-10 17:15:49
++++ resources/cours/04-at-tahiyyat/03-0017-at-taaruf.md	2026-12-25 00:54:26
+@@ -5,8 +5,8 @@
+ 
+ **1** Le nom : *اِسْمِي* _ismī_ (mon nom [est]) — pas de verbe « être » au présent (§5.4).
+ 
+-> *اِسْمِي سَارَة.*
+-> _ismī sāra._
++> *اِسْمِي سَارَةُ.*
++> _ismī sāratu._
+ > Je m'appelle Sarah.
+ 
+ **2** La question distingue l'interlocuteur et l'interlocutrice :
+diff -ruN generation/relecture-20261225/avant/cours/04-at-tahiyyat/04-0018-shukran-afwan.md resources/cours/04-at-tahiyyat/04-0018-shukran-afwan.md
+--- generation/relecture-20261225/avant/cours/04-at-tahiyyat/04-0018-shukran-afwan.md	2026-11-10 17:15:49
++++ resources/cours/04-at-tahiyyat/04-0018-shukran-afwan.md	2026-12-25 00:54:26
+@@ -16,7 +16,7 @@
+ | *مِنْ فَضْلِكَ* _min faḍlika_ | *مِنْ فَضْلِكِ* _min faḍliki_ | *مِنْ فَضْلِكُمْ* _min faḍlikum_ |
+ | *لَوْ سَمَحْتَ* _law samaḥta_ | *لَوْ سَمَحْتِ* _law samaḥti_ | *لَوْ سَمَحْتُمْ* _law samaḥtum_ |
+ 
+-**3** S'excuser : *آسِفٌ* _ʾāsifun_ (désolé), *آسِفَةٌ* _ʾāsifatun_ (désolée). *عَفْوًا* sert aussi à attirer l'attention : « pardon… ».
++**3** S'excuser : *آسِفٌ* _ʾāsifun_ (désolé), *آسِفَةٌ* _ʾāsifatun_ (désolée), ou en phrase complète *أَنَا آسِفٌ* _ʾanā ʾāsifun_ (je suis désolé), *أَنَا آسِفَةٌ* _ʾanā ʾāsifatun_. *عَفْوًا* sert aussi à attirer l'attention : « pardon… ».
+ 
+ > *قَهْوَةً، مِنْ فَضْلِكَ.*
+ > _qahwatan, min faḍlika._
+diff -ruN generation/relecture-20261225/avant/cours/04-at-tahiyyat/05-0019-kayfa-haluk.md resources/cours/04-at-tahiyyat/05-0019-kayfa-haluk.md
+--- generation/relecture-20261225/avant/cours/04-at-tahiyyat/05-0019-kayfa-haluk.md	2026-11-10 17:15:49
++++ resources/cours/04-at-tahiyyat/05-0019-kayfa-haluk.md	2026-12-25 00:54:26
+@@ -9,12 +9,14 @@
+ | --- | --- | --- |
+ | *كَيْفَ حَالُكَ؟* _kayfa ḥāluka?_ | *كَيْفَ حَالُكِ؟* _kayfa ḥāluki?_ | *كَيْفَ حَالُكُمْ؟* _kayfa ḥālukum?_ |
+ 
++À un groupe de femmes seulement : *كَيْفَ حَالُكُنَّ؟* _kayfa ḥālukunna?_ (§12.2).
++
+ **2** Réponses :
+ 
+ > *بِخَيْرٍ، الحَمْدُ لِلَّهِ. وَأَنْتَ؟*
+-> _bi-ḫayrin, al-ḥamdu li-llāh. wa-ʾanta?_
++> _bi-ḫayrin, al-ḥamdu li-llāhi. wa-ʾanta?_
+ > Bien, Dieu merci. Et toi ?
+ 
+-*الحَمْدُ لِلَّهِ* _al-ḥamdu li-llāh_ (louange à Dieu) s'emploie par tous, croyants ou non, comme « Dieu merci » (§40.5).
++*الحَمْدُ لِلَّهِ* _al-ḥamdu li-llāhi_ (louange à Dieu) s'emploie par tous, croyants ou non, comme « Dieu merci » (§40.5).
+ 
+ **3** Autres réponses : *أَنَا بِخَيْرٍ* _ʾanā bi-ḫayrin_ (je vais bien), *تَمَام* _tamām_ (parfait, très courant à l'oral), *لَسْتُ بِخَيْرٍ* _lastu bi-ḫayrin_ (je ne vais pas bien) (§20.2).
+diff -ruN generation/relecture-20261225/avant/exercises/04-at-tahiyyat/01-0015-as-salam.csv exercises/04-at-tahiyyat/01-0015-as-salam.csv
+--- generation/relecture-20261225/avant/exercises/04-at-tahiyyat/01-0015-as-salam.csv	2026-10-11 20:48:31
++++ exercises/04-at-tahiyyat/01-0015-as-salam.csv	2026-12-25 00:52:50
+@@ -6,13 +6,13 @@
+ ;;categories;;;;niv-a1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§Bonjour (que la paix soit sur vous)}{type=affix§.}
++;1;question;;;;{?1§Bonjour}{type=affix§.}{type=clue§que la paix soit sur vous}
+ ;;answer;;;;{?1§السلام عليكم}{type=affix§.}
+ ;2;question;;;;{?1§Et sur vous la paix}{type=affix§.}
+ ;;answer;;;;{?1§وعليكم السلام}{type=affix§.}
+ ;3;question;;;;{?1§Salut}{type=affix§!}
+ ;;answer;;;;{?1§{مرحبا|أهلا|اهلا}}{type=affix§!}
+ ;4;question;;;;{?1§Bienvenue}{type=affix§!}
+-;;answer;;;;{?1§{أهلا وسهلا|اهلا وسهلا}}{type=affix§!}
++;;answer;;;;{?1§{أهلا وسهلا|اهلا وسهلا|أهلا|اهلا}}{type=affix§!}
+ ;5;question;;;;{?1§Au revoir}{type=affix§.}
+ ;;answer;;;;{?1§{مع السلامة|إلى اللقاء|الى اللقاء}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/04-at-tahiyyat/02-0016-sabah-masa.csv exercises/04-at-tahiyyat/02-0016-sabah-masa.csv
+--- generation/relecture-20261225/avant/exercises/04-at-tahiyyat/02-0016-sabah-masa.csv	2026-10-11 20:48:31
++++ exercises/04-at-tahiyyat/02-0016-sabah-masa.csv	2026-12-25 00:52:50
+@@ -6,13 +6,13 @@
+ ;;categories;;;;niv-a1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§Bonjour (le matin)}{type=affix§.}
++;1;question;;;;{?1§Bonjour}{type=affix§.}{type=clue§le matin}
+ ;;answer;;;;{?1§صباح الخير}{type=affix§.}
+-;2;question;;;;{?1§Réponse à « bonjour » (le matin)}{type=affix§.}
++;2;question;;;;{?1§Réponse à « bonjour »}{type=affix§.}{type=clue§le matin}
+ ;;answer;;;;{?1§صباح النور}{type=affix§.}
+ ;3;question;;;;{?1§Bonsoir}{type=affix§.}
+ ;;answer;;;;{?1§مساء الخير}{type=affix§.}
+ ;4;question;;;;{?1§Réponse à « bonsoir »}{type=affix§.}
+ ;;answer;;;;{?1§مساء النور}{type=affix§.}
+-;5;question;;;;{?1§Bonne nuit (à un homme)}{type=affix§.}
++;5;question;;;;{?1§Bonne nuit}{type=affix§.}{type=clue§à un homme}
+ ;;answer;;;;{?1§تصبح على خير}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/04-at-tahiyyat/04-0018-shukran-afwan.csv exercises/04-at-tahiyyat/04-0018-shukran-afwan.csv
+--- generation/relecture-20261225/avant/exercises/04-at-tahiyyat/04-0018-shukran-afwan.csv	2026-10-11 20:48:31
++++ exercises/04-at-tahiyyat/04-0018-shukran-afwan.csv	2026-12-25 00:52:50
+@@ -10,11 +10,11 @@
+ ;;answer;;;;{?1§شكرا جزيلا}{type=affix§.}
+ ;2;question;;;;{?1§De rien}{type=affix§.}
+ ;;answer;;;;{?1§عفوا}{type=affix§.}
+-;3;question;;;;{?1§S'il te plaît (à une femme)}{type=affix§.}
++;3;question;;;;{?1§S'il te plaît}{type=affix§.}{type=clue§à une femme}
+ ;;answer;;;;{?1§{من فضلك|لو سمحت}}{type=affix§.}
+ ;4;question;;;;{?1§Désolé}{type=affix§.}
+-;;answer;;;;{?1§{آسف|اسف}}{type=affix§.}
++;;answer;;;;{?1§{آسف|اسف|أنا آسف|انا اسف}}{type=affix§.}
+ ;5;question;;;;{?1§Désolée}{type=affix§.}
+-;;answer;;;;{?1§{آسفة|اسفة}}{type=affix§.}
+-;6;question;;;;{?1§Un café, s'il vous plaît}{type=affix§.}
+-;;answer;;;;{?1§{قهوة من فضلك|قهوة، من فضلك}}{type=affix§.}
++;;answer;;;;{?1§{آسفة|اسفة|أنا آسفة|انا اسفة}}{type=affix§.}
++;6;question;;;;{?1§Un café, s'il vous plaît}{type=affix§.}{type=clue§à un serveur}
++;;answer;;;;{?1§{قهوة، من فضلك|قهوة من فضلك|قهوة، لو سمحت|قهوة لو سمحت}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/04-at-tahiyyat/05-0019-kayfa-haluk.csv exercises/04-at-tahiyyat/05-0019-kayfa-haluk.csv
+--- generation/relecture-20261225/avant/exercises/04-at-tahiyyat/05-0019-kayfa-haluk.csv	2026-10-11 20:48:31
++++ exercises/04-at-tahiyyat/05-0019-kayfa-haluk.csv	2026-12-25 00:52:50
+@@ -8,8 +8,8 @@
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Comment vas-tu}{type=affix§?}
+ ;;answer;;;;{?1§كيف حالك}{type=affix§؟}
+-;2;question;;;;{?1§Comment allez-vous ? (à plusieurs)}
+-;;answer;;;;{?1§كيف حالكم}{type=affix§؟}
++;2;question;;;;{?1§Comment allez-vous}{type=affix§?}{type=clue§à plusieurs}
++;;answer;;;;{?1§{كيف حالكم|كيف حالكن}}{type=affix§؟}
+ ;3;question;;;;{?1§Bien, Dieu merci}{type=affix§.}
+ ;;answer;;;;{?1§{بخير، الحمد لله|بخير الحمد لله}}{type=affix§.}
+ ;4;question;;;;{?1§Je vais bien}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/05-al-jumla-al-ismiyya/01-0020-ad-damair-al-munfasila-1.md resources/cours/05-al-jumla-al-ismiyya/01-0020-ad-damair-al-munfasila-1.md
+--- generation/relecture-20261225/avant/cours/05-al-jumla-al-ismiyya/01-0020-ad-damair-al-munfasila-1.md	2026-11-10 17:15:49
++++ resources/cours/05-al-jumla-al-ismiyya/01-0020-ad-damair-al-munfasila-1.md	2026-12-25 00:54:36
+@@ -13,7 +13,7 @@
+ | *هُوَ* | _huwa_ | il, lui |
+ | *هِيَ* | _hiya_ | elle |
+ 
+-**2** Il n'existe pas de « vous » de politesse en arabe standard : on tutoie tout le monde, y compris un inconnu ou un ministre ; la politesse passe par des formules (*حَضْرَتُكَ* _ḥaḍratuka_ « Votre Excellence », à l'oral).
++**2** L'arabe standard n'a pas de « vous » de politesse comme le français : on tutoie en règle générale tout le monde, y compris un inconnu ou un ministre ; la politesse passe par des formules. Le pluriel (*أَنْتُمْ*) adressé par respect à une seule personne reste réservé aux contextes très officiels ; à l'oral, surtout en Égypte, on dit *حَضْرَتُكَ* _ḥaḍratuka_ (litt. « votre présence »).
+ 
+ **3** *أَنْتَ* et *أَنْتِ* s'écrivent pareil sans voyelles : *أنت*.
+ 
+diff -ruN generation/relecture-20261225/avant/cours/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.md resources/cours/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.md
+--- generation/relecture-20261225/avant/cours/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.md	2026-11-10 17:15:49
++++ resources/cours/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.md	2026-12-25 00:54:55
+@@ -21,4 +21,6 @@
+ 
+ **3** Le contraste **défini / indéfini** distingue la phrase du groupe : *البَيْتُ كَبِيرٌ* « la maison est grande » / *البَيْتُ الكَبِيرُ* « la grande maison » (§9.2).
+ 
+-**4** Au passé et au futur, le verbe « être » réapparaît (*كَانَ*) (§21.1).
++**4** L'attribut adjectif s'accorde en genre avec le sujet (§6.1) : *المَدْرَسَةُ صَغِيرَةٌ* _al-madrasatu ṣaġīratun_ (l'école est petite). *سُوقٌ* (marché) admet les deux genres : *السُّوقُ كَبِيرٌ* _as-sūqu kabīrun_ ou *كَبِيرَةٌ* _kabīratun_ (le marché est grand) (§6.3).
++
++**5** Au passé et au futur, le verbe « être » réapparaît (*كَانَ*) (§21.1).
+diff -ruN generation/relecture-20261225/avant/cours/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.md resources/cours/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.md
+--- generation/relecture-20261225/avant/cours/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.md	2026-11-10 17:15:49
++++ resources/cours/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.md	2026-12-25 00:54:36
+@@ -9,6 +9,8 @@
+ > _ʾanti ṭālibatun? — naʿam, ʾanā ṭālibatun._
+ > Tu es étudiante ? — Oui, je suis étudiante.
+ 
++La question se pose ici par l'intonation seule ; à l'écrit soigné, on la commence par *هَلْ* : *هَلْ أَنْتِ طَالِبَةٌ؟* _hal ʾanti ṭālibatun?_ (§14.1).
++
+ **2** La 1ʳᵉ personne n'est **pas** marquée au pronom (*أَنَا*), mais l'attribut s'accorde : *أَنَا مُتْعَبٌ* (homme), *أَنَا مُتْعَبَةٌ* (femme), « je suis fatigué(e) ».
+ 
+ **3** Dans les consignes, manuels et formulaires, le masculin est utilisé par défaut, parfois avec une barre : *اُكْتُبْ* / *اُكْتُبِي* (écris) (§26.2).
+diff -ruN generation/relecture-20261225/avant/exercises/05-al-jumla-al-ismiyya/01-0020-ad-damair-al-munfasila-1.csv exercises/05-al-jumla-al-ismiyya/01-0020-ad-damair-al-munfasila-1.csv
+--- generation/relecture-20261225/avant/exercises/05-al-jumla-al-ismiyya/01-0020-ad-damair-al-munfasila-1.csv	2026-10-11 20:48:31
++++ exercises/05-al-jumla-al-ismiyya/01-0020-ad-damair-al-munfasila-1.csv	2026-12-25 00:52:50
+@@ -8,9 +8,9 @@
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§je}
+ ;;answer;;;;{?1§{أنا|انا}}
+-;2;question;;;;{?1§tu (à un homme)}
++;2;question;;;;{?1§tu}{type=clue§à un homme}
+ ;;answer;;;;{?1§{أنت|انت}}
+-;3;question;;;;{?1§tu (à une femme)}
++;3;question;;;;{?1§tu}{type=clue§à une femme}
+ ;;answer;;;;{?1§{أنت|انت}}
+ ;4;question;;;;{?1§il}
+ ;;answer;;;;{?1§هو}
+diff -ruN generation/relecture-20261225/avant/exercises/05-al-jumla-al-ismiyya/02-0021-ad-damair-al-munfasila-2.csv exercises/05-al-jumla-al-ismiyya/02-0021-ad-damair-al-munfasila-2.csv
+--- generation/relecture-20261225/avant/exercises/05-al-jumla-al-ismiyya/02-0021-ad-damair-al-munfasila-2.csv	2026-10-11 20:48:31
++++ exercises/05-al-jumla-al-ismiyya/02-0021-ad-damair-al-munfasila-2.csv	2026-12-25 00:56:12
+@@ -1,6 +1,6 @@
+ ﻿topic;item;attribute;section;index;locale;value
+ 0021-1;_;title;;;fr-FR;Pronoms pluriels
+-;;;;;ar-SA;الضمائر الجمع
++;;;;;ar-SA;ضمائر الجمع
+ ;;wording;;;fr-FR;Traduisez
+ ;;;;;ar-SA;ترجم
+ ;;categories;;;;niv-a1
+@@ -8,9 +8,9 @@
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§nous}
+ ;;answer;;;;{?1§نحن}
+-;2;question;;;;{?1§vous (des hommes)}
++;2;question;;;;{?1§vous}{type=clue§à des hommes}
+ ;;answer;;;;{?1§{أنتم|انتم}}
+-;3;question;;;;{?1§vous (des femmes)}
++;3;question;;;;{?1§vous}{type=clue§à des femmes}
+ ;;answer;;;;{?1§{أنتن|انتن}}
+ ;4;question;;;;{?1§ils}
+ ;;answer;;;;{?1§هم}
+diff -ruN generation/relecture-20261225/avant/exercises/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.csv exercises/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.csv
+--- generation/relecture-20261225/avant/exercises/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.csv	2026-10-11 20:48:31
++++ exercises/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.csv	2026-12-25 00:52:50
+@@ -13,7 +13,7 @@
+ ;3;question;;;;{?1§Le livre est sur la table}{type=affix§.}
+ ;;answer;;;;{?1§الكتاب على الطاولة}{type=affix§.}
+ ;4;question;;;;{?1§Le marché est grand}{type=affix§.}
+-;;answer;;;;{?1§السوق كبير}{type=affix§.}
++;;answer;;;;{?1§{السوق كبير|السوق كبيرة}}{type=affix§.}
+ ;5;question;;;;{?1§Il est médecin}{type=affix§.}
+ ;;answer;;;;{?1§هو طبيب}{type=affix§.}
+ ;6;question;;;;{?1§L'école est petite}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.csv exercises/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.csv
+--- generation/relecture-20261225/avant/exercises/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.csv	2026-10-11 20:48:31
++++ exercises/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.csv	2026-12-25 00:52:50
+@@ -11,7 +11,7 @@
+ ;2;question;;;;{?1§Je suis fatiguée}{type=affix§.}
+ ;;answer;;;;{?1§{أنا متعبة|انا متعبة}}{type=affix§.}
+ ;3;question;;;;{?1§Tu es étudiante}{type=affix§?}
+-;;answer;;;;{?1§{أنت طالبة|انت طالبة}}{type=affix§؟}
++;;answer;;;;{?1§{أنت طالبة|انت طالبة|هل أنت طالبة|هل انت طالبة|أأنت طالبة|اانت طالبة}}{type=affix§؟}
+ ;4;question;;;;{?1§Oui, je suis étudiante}{type=affix§.}
+ ;;answer;;;;{?1§{نعم، أنا طالبة|نعم، انا طالبة|نعم أنا طالبة|نعم انا طالبة}}{type=affix§.}
+ ;5;question;;;;{?1§Elle est ingénieure}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/06-al-jins/01-0025-ta-at-tanith.md resources/cours/06-al-jins/01-0025-ta-at-tanith.md
+--- generation/relecture-20261225/avant/cours/06-al-jins/01-0025-ta-at-tanith.md	2026-11-10 17:15:49
++++ resources/cours/06-al-jins/01-0025-ta-at-tanith.md	2026-12-25 00:54:55
+@@ -11,9 +11,9 @@
+ | *كَبِيرٌ* _kabīrun_ (grand) | *كَبِيرَةٌ* _kabīratun_ (grande) |
+ | *جَدِيدٌ* _ǧadīdun_ (neuf) | *جَدِيدَةٌ* _ǧadīdatun_ (neuve) |
+ 
+-**2** Un nom en _ة_ est féminin, même s'il désigne une chose : *سَيَّارَةٌ* (voiture), *مَدِينَةٌ* (ville), *غُرْفَةٌ* (chambre).
++**2** Un nom en _ة_ est féminin, même s'il désigne une chose : *سَيَّارَةٌ* (voiture), *مَدِينَةٌ* (ville), *غُرْفَةٌ* (chambre). Seuls quelques noms d'hommes en _ة_ restent masculins (§6.4).
+ 
+-**3** L'adjectif s'accorde en genre avec le nom :
++**3** L'adjectif s'accorde en genre avec le nom (*سُوقٌ*, marché, admet les deux genres, §6.3) :
+ 
+ > *الغُرْفَةُ صَغِيرَةٌ.*
+ > _al-ġurfatu ṣaġīratun._
+diff -ruN generation/relecture-20261225/avant/cours/06-al-jins/02-0026-al-muannath-min-al-ashkhas.md resources/cours/06-al-jins/02-0026-al-muannath-min-al-ashkhas.md
+--- generation/relecture-20261225/avant/cours/06-al-jins/02-0026-al-muannath-min-al-ashkhas.md	2026-11-10 17:15:49
++++ resources/cours/06-al-jins/02-0026-al-muannath-min-al-ashkhas.md	2026-12-25 00:54:55
+@@ -11,7 +11,7 @@
+ | *طَبِيبٌ* _ṭabībun_ (médecin) | *طَبِيبَةٌ* _ṭabībatun_ |
+ | *صَدِيقٌ* _ṣadīqun_ (ami) | *صَدِيقَةٌ* _ṣadīqatun_ (amie) |
+ 
+-**2** Les noms de parenté ont souvent deux mots différents :
++**2** Les noms de parenté, et quelques autres noms de personnes, ont souvent deux mots différents :
+ 
+ | masculin | féminin |
+ | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/06-al-jins/03-0027-muannath-bila-alama.md resources/cours/06-al-jins/03-0027-muannath-bila-alama.md
+--- generation/relecture-20261225/avant/cours/06-al-jins/03-0027-muannath-bila-alama.md	2026-11-10 17:15:49
++++ resources/cours/06-al-jins/03-0027-muannath-bila-alama.md	2026-12-25 00:54:55
+@@ -14,9 +14,9 @@
+ | *رِيحٌ* _rīḥun_ | vent |
+ | *نَفْسٌ* _nafsun_ | âme, soi |
+ 
+-**2** Les **parties du corps qui vont par paires** sont féminines : *يَدٌ* (main), *عَيْنٌ* (œil), *أُذُنٌ* (oreille), *رِجْلٌ* (jambe, pied).
++**2** Les **parties du corps qui vont par paires** sont presque toutes féminines : *يَدٌ* (main), *عَيْنٌ* (œil), *أُذُنٌ* (oreille), *رِجْلٌ* (jambe, pied) ; exception courante : *حَاجِبٌ* (sourcil), masculin.
+ 
+-**3** Les noms de **pays et de villes** sont féminins :
++**3** Les noms de **pays et de villes** sont en général féminins ; quelques noms de pays précédés de l'article sont masculins (*المَغْرِبُ* le Maroc, *الأُرْدُنُّ* la Jordanie, *السُّودَانُ* le Soudan) :
+ 
+ > *مِصْرُ كَبِيرَةٌ وَتُونِسُ صَغِيرَةٌ.*
+ > _miṣru kabīratun wa-tūnisu ṣaġīratun._
+diff -ruN generation/relecture-20261225/avant/cours/06-al-jins/04-0028-alif-at-tanith.md resources/cours/06-al-jins/04-0028-alif-at-tanith.md
+--- generation/relecture-20261225/avant/cours/06-al-jins/04-0028-alif-at-tanith.md	2026-11-10 17:15:49
++++ resources/cours/06-al-jins/04-0028-alif-at-tanith.md	2026-12-25 00:55:03
+@@ -1,14 +1,16 @@
+ ---
+ lang: ar
+ ---
+-# Les féminins en *-āʾ* et *-ā*, et les masculins en _ة_
++# Les féminins en _-āʾ_ et _-ā_, et les masculins en _ة_
+ 
+ **1** Deux autres terminaisons marquent le féminin :
+ 
+ | terminaison | exemple |
+ | --- | --- |
+-| *ـَاء* _-āʾ_ | *صَحْرَاءُ* _ṣaḥrāʾu_ (désert), *حَمْرَاءُ* _ḥamrāʾu_ (rouge, fém.) (§9.4) |
+-| *ـَى* _-ā_ | *ذِكْرَى* _ḏikrā_ (souvenir), *كُبْرَى* _kubrā_ (la plus grande) (§35.4) |
++| _ـَاء_ _-āʾ_ | *صَحْرَاءُ* _ṣaḥrāʾu_ (désert), *حَمْرَاءُ* _ḥamrāʾu_ (rouge, fém.) (§9.4) |
++| _ـَى_ _-ā_ | *ذِكْرَى* _ḏikrā_ (souvenir), *كُبْرَى* _kubrā_ (la plus grande) (§35.4) |
++
++Mais toute finale en _-āʾ_ ou en _-ā_ n'est pas féminine : quand elle appartient à la racine ou à un pluriel, le nom garde son genre. *مَاءٌ* (eau), *مَعْنًى* (sens) et *مُسْتَشْفًى* (hôpital) sont masculins (§2.4, §2.5) ; *أَصْدِقَاءُ* (amis) n'est que le pluriel de *صَدِيقٌ* (ami).
+ 
+ > *الصَّحْرَاءُ كَبِيرَةٌ.*
+ > _aṣ-ṣaḥrāʾu kabīratun._

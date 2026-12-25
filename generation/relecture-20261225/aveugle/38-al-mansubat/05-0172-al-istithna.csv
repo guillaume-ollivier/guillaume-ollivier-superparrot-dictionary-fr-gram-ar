@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0172-1;_;title;;;fr-FR;L'exception
+;;;;;ar-SA;الاستثناء
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je ne bois que de l'eau}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Les étudiants sont venus, sauf Ahmed}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Il n'y a de dieu que Dieu}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Je n'ai qu'un frère}{type=affix§.}
+;;answer;;;;???

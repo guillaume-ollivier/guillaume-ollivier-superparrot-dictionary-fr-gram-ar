@@ -17,7 +17,7 @@ lang: ar
 > _al-qāhiratu ʾakbaru min bayrūta._
 > Le Caire est plus grand que Beyrouth.
 
-**2** *أَفْعَل* ne change ni en genre ni en nombre : *هِيَ أَكْبَرُ مِنِّي* (elle est plus âgée que moi).
+**2** *أَفْعَل* ne change ni en genre ni en nombre : *هِيَ أَكْبَرُ مِنِّي* (elle est plus âgée que moi). Plus explicite : *هِيَ أَكْبَرُ مِنِّي سِنًّا* ou *أَكْبَرُ سِنًّا مِنِّي* (litt. plus grande en âge) (§35.3).
 
 **3** Adjectifs à consonnes redoublées : *جَدِيد* → *أَجَدُّ* ; mais on dit plutôt *أَحْدَثُ* (plus récent).
 

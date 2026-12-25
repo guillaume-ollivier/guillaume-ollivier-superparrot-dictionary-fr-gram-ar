@@ -1,0 +1,23 @@
+topic;item;attribute;section;index;locale;value
+0007-1;_;title;;;fr-FR;Voyelles longues
+;;;;;ar-SA;حروف المد
+;;wording;;;fr-FR;Écrivez en arabe
+;;;;;ar-SA;اكتب بالعربية
+;;categories;;;;niv-a1
+;;answer_media;;;;touch
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§kātib (écrivain)}
+;;answer;;;;???
+;2;question;;;;{?1§kabīr (grand)}
+;;answer;;;;???
+;3;question;;;;{?1§ṣaġīr (petit)}
+;;answer;;;;???
+;4;question;;;;{?1§sūq (marché)}
+;;answer;;;;???
+;5;question;;;;{?1§ǧamīl (beau)}
+;;answer;;;;???
+;6;question;;;;{?1§bayt (maison)}
+;;answer;;;;???
+;7;question;;;;{?1§nūr (lumière)}
+;;answer;;;;???

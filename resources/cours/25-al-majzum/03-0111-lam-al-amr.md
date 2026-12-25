@@ -11,7 +11,7 @@ lang: ar
 
 **2** Après *وَ* ou *فَ*, le _i_ s'efface : *فَلْيَذْهَبْ* _fa-l-yaḏhab_ (qu'il parte donc).
 
-**3** À la 1ʳᵉ personne du pluriel, c'est « allons… ! » — tournure soutenue ; l'usage courant préfère *هَيَّا* + nom verbal ou *دَعْنَا* + inaccompli :
+**3** À la 1ʳᵉ personne du pluriel, c'est « allons… ! » — tournure soutenue ; l'usage courant préfère *هَيَّا* (« allez ! ») ou *دَعْنَا* (« laisse-nous ») suivis du verbe : *هَيَّا نَبْدَأْ*, *دَعْنَا نَبْدَأْ*. Avec *لِـ* :
 
 > *لِنَبْدَأْ.*
 > _li-nabdaʾ._

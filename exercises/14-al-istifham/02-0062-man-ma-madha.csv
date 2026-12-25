@@ -12,7 +12,7 @@
 ;;answer;;;;{?1§ما هذا}{type=affix§؟}
 ;3;question;;;;{?1§Quel est ton nom}{type=affix§?}
 ;;answer;;;;{?1§ما اسمك}{type=affix§؟}
-;4;question;;;;{?1§Qu'étudies-tu}{type=affix§?}
+;4;question;;;;{?1§Qu'étudies-tu}{type=affix§?}{type=clue§à un homme}
 ;;answer;;;;{?1§ماذا تدرس}{type=affix§؟}
 ;5;question;;;;{?1§Qui est le directeur}{type=affix§?}
-;;answer;;;;{?1§من المدير}{type=affix§؟}
+;;answer;;;;{?1§{من المدير|من هو المدير}}{type=affix§؟}

@@ -10,14 +10,16 @@ lang: ar
 > J'ai un ami qui habite à Damas.
 
 > *قَرَأْتُ كِتَابًا اشْتَرَيْتُهُ أَمْسِ.*
-> _qaraʾtu kitāban štaraytuhu ʾamsi._
+> _qaraʾtu kitābani štaraytuhu ʾamsi._
 > J'ai lu un livre que j'ai acheté hier.
 
 **2** Sans antécédent : *مَنْ* (celui qui, pour des personnes), *مَا* (ce que) :
 
-> *مَنْ يَدْرُسْ يَنْجَحْ.*
-> _man yadrus yanǧaḥ._
-> Qui étudie réussit.
+> *نَجَحَ مَنْ دَرَسَ.*
+> _naǧaḥa man darasa._
+> Celui qui a étudié a réussi.
+
+Suivi de l'apocopé, *مَنْ* devient conditionnel : *مَنْ يَدْرُسْ يَنْجَحْ* (qui étudie réussira) (§37.1).
 
 > *فَهِمْتُ مَا قُلْتَ.*
 > _fahimtu mā qulta._

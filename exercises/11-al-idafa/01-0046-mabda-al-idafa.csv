@@ -9,7 +9,7 @@
 ;1;question;;;;{?1§le livre de l'étudiant}
 ;;answer;;;;{?1§كتاب الطالب}
 ;2;question;;;;{?1§la porte de la maison}
-;;answer;;;;{?1§باب البيت}
+;;answer;;;;{?1§{باب البيت|باب المنزل}}
 ;3;question;;;;{?1§la voiture du médecin}
 ;;answer;;;;{?1§سيارة الطبيب}
 ;4;question;;;;{?1§la chambre à coucher}

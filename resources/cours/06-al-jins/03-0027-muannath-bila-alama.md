@@ -14,9 +14,9 @@ lang: ar
 | *رِيحٌ* _rīḥun_ | vent |
 | *نَفْسٌ* _nafsun_ | âme, soi |
 
-**2** Les **parties du corps qui vont par paires** sont féminines : *يَدٌ* (main), *عَيْنٌ* (œil), *أُذُنٌ* (oreille), *رِجْلٌ* (jambe, pied).
+**2** Les **parties du corps qui vont par paires** sont presque toutes féminines : *يَدٌ* (main), *عَيْنٌ* (œil), *أُذُنٌ* (oreille), *رِجْلٌ* (jambe, pied) ; exception courante : *حَاجِبٌ* (sourcil), masculin.
 
-**3** Les noms de **pays et de villes** sont féminins :
+**3** Les noms de **pays et de villes** sont en général féminins ; quelques noms de pays précédés de l'article sont masculins (*المَغْرِبُ* le Maroc, *الأُرْدُنُّ* la Jordanie, *السُّودَانُ* le Soudan) :
 
 > *مِصْرُ كَبِيرَةٌ وَتُونِسُ صَغِيرَةٌ.*
 > _miṣru kabīratun wa-tūnisu ṣaġīratun._

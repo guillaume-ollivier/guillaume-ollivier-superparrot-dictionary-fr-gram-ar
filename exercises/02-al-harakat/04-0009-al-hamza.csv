@@ -7,17 +7,17 @@
 ;;answer_media;;;;touch
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§ʾab (père)}
+;1;question;;;;{?1§ʾab}{type=clue§père}
 ;;answer;;;;{?1§{أب|اب}}
-;2;question;;;;{?1§ʾumm (mère)}
+;2;question;;;;{?1§ʾumm}{type=clue§mère}
 ;;answer;;;;{?1§{أم|ام}}
-;3;question;;;;{?1§suʾāl (question)}
+;3;question;;;;{?1§suʾāl}{type=clue§question}
 ;;answer;;;;{?1§سؤال}
-;4;question;;;;{?1§raʾīs (président)}
+;4;question;;;;{?1§raʾīs}{type=clue§président}
 ;;answer;;;;{?1§رئيس}
-;5;question;;;;{?1§māʾ (eau)}
+;5;question;;;;{?1§māʾ}{type=clue§eau}
 ;;answer;;;;{?1§ماء}
-;6;question;;;;{?1§samāʾ (ciel)}
+;6;question;;;;{?1§samāʾ}{type=clue§ciel}
 ;;answer;;;;{?1§سماء}
-;7;question;;;;{?1§ʾāḫir (dernier)}
+;7;question;;;;{?1§ʾāḫir}{type=clue§dernier}
 ;;answer;;;;{?1§{آخر|اخر}}

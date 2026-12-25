@@ -7,15 +7,15 @@
 ;;answer_media;;;;touch
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§kataba (il a écrit)}
+;1;question;;;;{?1§kataba}{type=clue§il a écrit}
 ;;answer;;;;{?1§كتب}
-;2;question;;;;{?1§kutub (des livres)}
+;2;question;;;;{?1§kutub}{type=clue§des livres}
 ;;answer;;;;{?1§كتب}
-;3;question;;;;{?1§bint (une fille)}
+;3;question;;;;{?1§bint}{type=clue§une fille}
 ;;answer;;;;{?1§بنت}
-;4;question;;;;{?1§walad (un garçon)}
+;4;question;;;;{?1§walad}{type=clue§un garçon}
 ;;answer;;;;{?1§ولد}
-;5;question;;;;{?1§qalam (un stylo)}
+;5;question;;;;{?1§qalam}{type=clue§un stylo}
 ;;answer;;;;{?1§قلم}
-;6;question;;;;{?1§ǧamal (un chameau)}
+;6;question;;;;{?1§ǧamal}{type=clue§un chameau}
 ;;answer;;;;{?1§جمل}

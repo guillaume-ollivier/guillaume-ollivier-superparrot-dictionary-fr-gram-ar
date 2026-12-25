@@ -9,7 +9,7 @@ lang: ar
 | --- | --- | --- |
 | *[ar] ج /d͡ʒiːm/* | _ǧīm_ | dj de *[fr] djinn /dʒin/* (j de *[fr] jour /ʒuʁ/* au Maghreb et au Levant) |
 | *[ar] ح /ħaːʔ/* | _ḥāʾ_ | h fort soufflé du fond de la gorge, sans raclement |
-| *[ar] خ /xaːʔ/* | _ḫāʾ_ | j espagnol de *[es] jota /ˈxota/*, r raclé |
+| *[ar] خ /xaːʔ/* | _ḫāʾ_ | j espagnol de *[es] jota /ˈxota/*, ch allemand de *[de] Bach /bax/* : un r raclé, mais sans vibration de la voix (avec la voix, on obtient _غ_, §1.3) |
 
 **2** Deux paires se distinguent elles aussi par un point :
 
@@ -30,4 +30,4 @@ lang: ar
 > _ḏahabun_
 > de l'or
 
-**4** Ne confondez pas _ح_ et _ه_ (§1.4) : le premier est un souffle serré venu de la gorge (_ḥ_), le second un h aspiré léger (_h_).
+**4** Ne confondez pas *[ar] ح /ħaːʔ/* et *[ar] ه /haːʔ/* (§1.4) : le premier est un souffle serré venu de la gorge (_ḥ_), le second un simple souffle léger (_h_), celui de l'anglais *[en] house /haʊs/*.

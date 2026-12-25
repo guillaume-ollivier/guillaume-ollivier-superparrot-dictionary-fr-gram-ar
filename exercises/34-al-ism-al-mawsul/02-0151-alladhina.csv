@@ -7,7 +7,7 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§les étudiants qui ont réussi}
-;;answer;;;;{?1§الطلاب الذين نجحوا}
+;;answer;;;;{?1§{الطلاب الذين نجحوا|الطلبة الذين نجحوا}}
 ;2;question;;;;{?1§les hommes qui travaillent ici}
 ;;answer;;;;{?1§الرجال الذين يعملون هنا}
 ;3;question;;;;{?1§les femmes qui travaillent ici}

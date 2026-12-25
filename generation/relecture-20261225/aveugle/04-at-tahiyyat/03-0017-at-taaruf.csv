@@ -1,0 +1,22 @@
+topic;item;attribute;section;index;locale;value
+0017-1;_;title;;;fr-FR;Se présenter
+;;;;;ar-SA;التعارف
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je m'appelle Karim}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Comment t'appelles-tu}{type=affix§?}
+;;answer;;;;???
+;3;question;;;;{?1§D'où es-tu}{type=affix§?}
+;;answer;;;;???
+;4;question;;;;{?1§Je suis de France}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Je suis français}{type=affix§.}
+;;answer;;;;???
+;6;question;;;;{?1§Je suis française}{type=affix§.}
+;;answer;;;;???
+;7;question;;;;{?1§Enchanté}{type=affix§.}
+;;answer;;;;???

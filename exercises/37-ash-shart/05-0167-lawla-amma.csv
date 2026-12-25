@@ -7,8 +7,8 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Sans la pluie, nous serions sortis}{type=affix§.}
-;;answer;;;;{?1§لولا المطر لخرجنا}{type=affix§.}
+;;answer;;;;{?1§{لولا المطر لخرجنا|لولا المطر، لخرجنا}}{type=affix§.}
 ;2;question;;;;{?1§Quant à moi, je n'aime pas le café}{type=affix§.}
-;;answer;;;;{?1§{أما أنا فلا أحب القهوة|اما انا فلا احب القهوة}}{type=affix§.}
+;;answer;;;;{?1§{أما أنا فلا أحب القهوة|اما انا فلا احب القهوة|أما أنا، فلا أحب القهوة|اما انا، فلا احب القهوة}}{type=affix§.}
 ;3;question;;;;{?1§Quant à mon frère, il est médecin}{type=affix§.}
-;;answer;;;;{?1§{أما أخي فهو طبيب|اما اخي فهو طبيب}}{type=affix§.}
+;;answer;;;;{?1§{أما أخي فهو طبيب|اما اخي فهو طبيب|أما أخي، فهو طبيب|اما اخي، فهو طبيب|أما أخي فطبيب|اما اخي فطبيب|أما أخي، فطبيب|اما اخي، فطبيب}}{type=affix§.}

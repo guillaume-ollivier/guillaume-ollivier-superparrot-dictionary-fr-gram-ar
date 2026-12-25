@@ -1,0 +1,418 @@
+diff -ruN generation/relecture-20261225/avant/cours/07-al-adad-as-salim/01-0029-al-muthanna.md resources/cours/07-al-adad-as-salim/01-0029-al-muthanna.md
+--- generation/relecture-20261225/avant/cours/07-al-adad-as-salim/01-0029-al-muthanna.md	2026-11-10 17:15:49
++++ resources/cours/07-al-adad-as-salim/01-0029-al-muthanna.md	2026-12-25 07:51:52
+@@ -10,7 +10,7 @@
+ | *كِتَابٌ* | *كِتَابَانِ* _kitābāni_ | *كِتَابَيْنِ* _kitābayni_ |
+ | *وَلَدٌ* | *وَلَدَانِ* _waladāni_ | *وَلَدَيْنِ* _waladayni_ |
+ 
+-**2** La _ة_ redevient _ت_ : *مَدْرَسَةٌ* → *مَدْرَسَتَانِ* _madrasatāni_, *مَدْرَسَتَيْنِ* _madrasatayni_.
++**2** La _ة_ redevient _ت_ : *مَدْرَسَةٌ* → *مَدْرَسَتَانِ* _madrasatāni_, *مَدْرَسَتَيْنِ* _madrasatayni_. Retenez aussi *أَخٌ* (frère) → *أَخَوَانِ* _ʾaḫawāni_ : le _و_ de la racine reparaît.
+ 
+ **3** Le duel suffit : « deux » ne s'ajoute que pour insister.
+ 
+@@ -18,8 +18,10 @@
+ > _ʿindī ʾuḫtāni._
+ > J'ai deux sœurs.
+ 
++Pour la parenté, on dit aussi *لِي أُخْتَانِ* _lī ʾuḫtāni_ (§13.5).
++
+ > *دَرَسْتُ فِي مَدْرَسَتَيْنِ.*
+ > _darastu fī madrasatayni._
+ > J'ai étudié dans deux écoles.
+ 
+-**4** Au quotidien, la forme en *ـَيْن* domine à l'oral ; à l'écrit, on applique la règle (§33.4).
++**4** Dans les dialectes, le duel des noms, quand il s'emploie, se dit en _-ayn_ / _-ēn_, même pour le sujet (§40.1) ; en arabe standard, on choisit _-āni_ ou _-ayni_ selon la fonction (§33.4).
+diff -ruN generation/relecture-20261225/avant/cours/07-al-adad-as-salim/02-0030-jam-al-mudhakkar-as-salim.md resources/cours/07-al-adad-as-salim/02-0030-jam-al-mudhakkar-as-salim.md
+--- generation/relecture-20261225/avant/cours/07-al-adad-as-salim/02-0030-jam-al-mudhakkar-as-salim.md	2026-11-10 17:15:49
++++ resources/cours/07-al-adad-as-salim/02-0030-jam-al-mudhakkar-as-salim.md	2026-12-25 07:51:52
+@@ -9,7 +9,7 @@
+ | --- | --- | --- |
+ | *مُهَنْدِسٌ* | *مُهَنْدِسُونَ* _muhandisūna_ | *مُهَنْدِسِينَ* _muhandisīna_ |
+ | *مُعَلِّمٌ* | *مُعَلِّمُونَ* _muʿallimūna_ | *مُعَلِّمِينَ* _muʿallimīna_ |
+-| *مُسْلِمٌ* | *مُسْلِمُونَ* | *مُسْلِمِينَ* |
++| *مُسْلِمٌ* | *مُسْلِمُونَ* _muslimūna_ | *مُسْلِمِينَ* _muslimīna_ |
+ 
+ **2** On l'appelle « sain » parce que le mot reste intact : on ne fait qu'ajouter.
+ 
+@@ -17,4 +17,4 @@
+ > _al-muʿallimūna fī l-madrasati._
+ > Les instituteurs sont à l'école.
+ 
+-**3** Les adjectifs qualifiant des hommes prennent aussi ce pluriel : *مُتْعَبُونَ* (fatigués).
++**3** Beaucoup d'adjectifs qualifiant des hommes, surtout les participes, prennent aussi ce pluriel : *مُتْعَبُونَ* (fatigués) ; d'autres ont un pluriel brisé (§8.4).
+diff -ruN generation/relecture-20261225/avant/cours/07-al-adad-as-salim/03-0031-jam-al-muannath-as-salim.md resources/cours/07-al-adad-as-salim/03-0031-jam-al-muannath-as-salim.md
+--- generation/relecture-20261225/avant/cours/07-al-adad-as-salim/03-0031-jam-al-muannath-as-salim.md	2026-11-10 17:15:49
++++ resources/cours/07-al-adad-as-salim/03-0031-jam-al-muannath-as-salim.md	2026-12-25 07:52:01
+@@ -3,7 +3,7 @@
+ ---
+ # Le pluriel féminin sain
+ 
+-**1** Le pluriel en *ـَات* _-āt_ sert aux féminins en _ة_ (qui tombe) et à de nombreux noms de choses :
++**1** Le pluriel en *ـَات* _-āt_ sert aux noms de femmes en _ة_ (qui tombe), à beaucoup d'autres féminins en _ة_ et à de nombreux noms de choses, mais pas à tous (*مَدْرَسَةٌ* → *مَدَارِسُ*, pluriel brisé) (§8.3) :
+ 
+ | singulier | pluriel |
+ | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/07-al-adad-as-salim/04-0032-jam-ghayr-al-aqil.md resources/cours/07-al-adad-as-salim/04-0032-jam-ghayr-al-aqil.md
+--- generation/relecture-20261225/avant/cours/07-al-adad-as-salim/04-0032-jam-ghayr-al-aqil.md	2026-11-10 17:15:49
++++ resources/cours/07-al-adad-as-salim/04-0032-jam-ghayr-al-aqil.md	2026-12-25 07:52:05
+@@ -19,4 +19,4 @@
+ 
+ **2** Les pluriels d'**êtres humains** gardent l'accord au pluriel : *المُعَلِّمُونَ مُتْعَبُونَ*.
+ 
+-**3** Le duel, lui, s'accorde toujours au duel : *السَّيَّارَتَانِ جَدِيدَتَانِ*.
++**3** Le duel, lui, s'accorde toujours au duel : *السَّيَّارَتَانِ جَدِيدَتَانِ*. Seule exception : un verbe placé avant son sujet reste au singulier (§17.5).
+diff -ruN generation/relecture-20261225/avant/exercises/07-al-adad-as-salim/01-0029-al-muthanna.csv exercises/07-al-adad-as-salim/01-0029-al-muthanna.csv
+--- generation/relecture-20261225/avant/exercises/07-al-adad-as-salim/01-0029-al-muthanna.csv	2026-10-11 20:48:31
++++ exercises/07-al-adad-as-salim/01-0029-al-muthanna.csv	2026-12-25 07:54:23
+@@ -18,8 +18,8 @@
+ ;;answer;;;;{?1§يومان}
+ ;6;question;;;;{?1§سيارة}
+ ;;answer;;;;{?1§سيارتان}
+-0029-2;_;title;;;fr-FR;Duel après préposition
+-;;;;;ar-SA;المثنى المجرور
++0029-2;_;title;;;fr-FR;Le duel dans la phrase
++;;;;;ar-SA;المثنى في الجملة
+ ;;wording;;;fr-FR;Traduisez
+ ;;;;;ar-SA;ترجم
+ ;;categories;;;;niv-a1
+@@ -28,6 +28,6 @@
+ ;1;question;;;;{?1§dans deux écoles}
+ ;;answer;;;;{?1§في مدرستين}
+ ;2;question;;;;{?1§J'ai deux sœurs}{type=affix§.}
+-;;answer;;;;{?1§{عندي أختان|عندي اختان}}{type=affix§.}
++;;answer;;;;{?1§{عندي أختان|عندي اختان|لي أختان|لي اختان}}{type=affix§.}
+ ;3;question;;;;{?1§J'ai deux frères}{type=affix§.}
+-;;answer;;;;{?1§{عندي أخوان|عندي اخوان}}{type=affix§.}
++;;answer;;;;{?1§{عندي أخوان|عندي اخوان|لي أخوان|لي اخوان}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/08-jam-at-taksir/01-0034-mabda-at-taksir.md resources/cours/08-jam-at-taksir/01-0034-mabda-at-taksir.md
+--- generation/relecture-20261225/avant/cours/08-jam-at-taksir/01-0034-mabda-at-taksir.md	2026-11-10 17:15:49
++++ resources/cours/08-jam-at-taksir/01-0034-mabda-at-taksir.md	2026-12-25 07:52:28
+@@ -3,7 +3,7 @@
+ ---
+ # Le principe du pluriel brisé
+ 
+-**1** La majorité des noms arabes forment leur pluriel en **modifiant l'intérieur du mot** : les consonnes de la racine restent, les voyelles changent. C'est le **pluriel brisé** (_ǧamʿ at-taksīr_).
++**1** Beaucoup de noms arabes (environ quatre sur dix parmi les plus fréquents) forment leur pluriel en **modifiant l'intérieur du mot** : les consonnes de la racine restent, les voyelles changent, et une lettre s'ajoute souvent (le _أ_ de *أَوْلَادٌ*, le _و_ de *بُيُوتٌ*). C'est le **pluriel brisé** (_ǧamʿ at-taksīr_).
+ 
+ | singulier | pluriel |
+ | --- | --- |
+@@ -18,4 +18,4 @@
+ > _fī l-maktabati kutubun kaṯīratun._
+ > Dans la bibliothèque, il y a beaucoup de livres.
+ 
+-**3** Le pluriel brisé n'est pas prévisible à 100 % : il s'apprend avec chaque mot. Dans ce cours, le vocabulaire le donne après _ج_ (pour *جَمْع* « pluriel »).
++**3** Le pluriel brisé n'est pas prévisible à 100 % : il s'apprend avec chaque mot. Dans ce cours, le vocabulaire donne chaque pluriel comme un mot à part, relié à son singulier ; les dictionnaires arabes le notent après _ج_ (pour *جَمْع* « pluriel »).
+diff -ruN generation/relecture-20261225/avant/cours/08-jam-at-taksir/03-0036-awzan-2.md resources/cours/08-jam-at-taksir/03-0036-awzan-2.md
+--- generation/relecture-20261225/avant/cours/08-jam-at-taksir/03-0036-awzan-2.md	2026-11-10 17:15:49
++++ resources/cours/08-jam-at-taksir/03-0036-awzan-2.md	2026-12-25 07:52:28
+@@ -11,7 +11,9 @@
+ | *أَفْعِلَاء* _ʾafʿilāʾ_ | *صَدِيقٌ* → *أَصْدِقَاءُ* ; *طَبِيبٌ* → *أَطِبَّاءُ* |
+ | *فُعَّال* _fuʿʿāl_ | *طَالِبٌ* → *طُلَّابٌ* ; *كَاتِبٌ* → *كُتَّابٌ* |
+ 
+-**2** Pour les mots à quatre consonnes ou commençant par _م_ :
++Certains noms ont deux pluriels courants : *طَالِبٌ* fait aussi *طَلَبَةٌ* _ṭalabatun_.
++
++**2** Pour les mots à quatre consonnes (souvent avec un _م_ initial) et les noms de choses du schème _fāʿil_ :
+ 
+ | schème | exemples |
+ | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.md resources/cours/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.md
+--- generation/relecture-20261225/avant/cours/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.md	2026-11-10 17:15:49
++++ resources/cours/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.md	2026-12-25 07:52:34
+@@ -10,10 +10,10 @@
+ | non humain : *كُتُبٌ*, *بُيُوتٌ* | féminin singulier : *كُتُبٌ جَدِيدَةٌ* |
+ | humain : *رِجَالٌ*, *طُلَّابٌ* | pluriel : *طُلَّابٌ جُدُدٌ*, *رِجَالٌ كِبَارٌ* |
+ 
+-**2** Les adjectifs ont souvent eux aussi un pluriel brisé : *كَبِيرٌ* → *كِبَارٌ*, *صَغِيرٌ* → *صِغَارٌ*, *جَدِيدٌ* → *جُدُدٌ*, *طَوِيلٌ* → *طِوَالٌ*.
++**2** Les adjectifs ont souvent eux aussi un pluriel brisé : *كَبِيرٌ* → *كِبَارٌ*, *صَغِيرٌ* → *صِغَارٌ*, *جَدِيدٌ* → *جُدُدٌ*, *طَوِيلٌ* → *طِوَالٌ* (ou, au pluriel sain, *طَوِيلُونَ*). Pour une personne, « grand » se dit *كَبِيرٌ* (âge, importance) ou *طَوِيلٌ* (taille) : *الرِّجَالُ طِوَالٌ* (les hommes sont grands, de taille).
+ 
+ > *الطُّلَّابُ الجُدُدُ فِي الصَّفِّ.*
+ > _aṭ-ṭullābu l-ǧududu fī ṣ-ṣaffi._
+ > Les nouveaux étudiants sont en classe.
+ 
+-**3** Un pluriel humain féminin s'accorde au féminin pluriel : *البَنَاتُ صَغِيرَاتٌ*.
++**3** Un pluriel humain féminin s'accorde au féminin pluriel : *البَنَاتُ صَغِيرَاتٌ* ; un pluriel brisé d'adjectif commun aux deux genres comme *صِغَارٌ* convient aussi : *البَنَاتُ صِغَارٌ*.
+diff -ruN generation/relecture-20261225/avant/exercises/08-jam-at-taksir/03-0036-awzan-2.csv exercises/08-jam-at-taksir/03-0036-awzan-2.csv
+--- generation/relecture-20261225/avant/exercises/08-jam-at-taksir/03-0036-awzan-2.csv	2026-10-11 20:48:31
++++ exercises/08-jam-at-taksir/03-0036-awzan-2.csv	2026-12-25 07:54:23
+@@ -13,7 +13,7 @@
+ ;3;question;;;;{?1§طبيب}
+ ;;answer;;;;{?1§{أطباء|اطباء}}
+ ;4;question;;;;{?1§طالب}
+-;;answer;;;;{?1§طلاب}
++;;answer;;;;{?1§{طلاب|طلبة}}
+ ;5;question;;;;{?1§مدرسة}
+ ;;answer;;;;{?1§مدارس}
+ ;6;question;;;;{?1§مكتب}
+diff -ruN generation/relecture-20261225/avant/exercises/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.csv exercises/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.csv
+--- generation/relecture-20261225/avant/exercises/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.csv	2026-10-11 20:48:31
++++ exercises/08-jam-at-taksir/04-0037-mutabaqat-at-taksir.csv	2026-12-25 07:54:23
+@@ -9,10 +9,10 @@
+ ;1;question;;;;{?1§Les maisons sont neuves}{type=affix§.}
+ ;;answer;;;;{?1§البيوت جديدة}{type=affix§.}
+ ;2;question;;;;{?1§Les hommes sont grands}{type=affix§.}
+-;;answer;;;;{?1§الرجال كبار}{type=affix§.}
+-;3;question;;;;{?1§Les nouveaux étudiants}
+-;;answer;;;;{?1§الطلاب الجدد}
++;;answer;;;;{?1§{الرجال كبار|الرجال طوال|الرجال طويلون}}{type=affix§.}
++;3;question;;;;{?1§les nouveaux étudiants}
++;;answer;;;;{?1§{الطلاب الجدد|الطلبة الجدد}}
+ ;4;question;;;;{?1§Les filles sont petites}{type=affix§.}
+-;;answer;;;;{?1§البنات صغيرات}{type=affix§.}
++;;answer;;;;{?1§{البنات صغيرات|البنات صغار}}{type=affix§.}
+ ;5;question;;;;{?1§Les rues sont longues}{type=affix§.}
+ ;;answer;;;;{?1§الشوارع طويلة}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/09-an-nat/01-0038-an-nat.md resources/cours/09-an-nat/01-0038-an-nat.md
+--- generation/relecture-20261225/avant/cours/09-an-nat/01-0038-an-nat.md	2026-11-10 17:15:49
++++ resources/cours/09-an-nat/01-0038-an-nat.md	2026-12-25 07:52:45
+@@ -3,12 +3,12 @@
+ ---
+ # L'adjectif épithète
+ 
+-**1** L'adjectif se place **après** le nom et s'accorde avec lui en **genre**, en **nombre**, en **définition** et en **cas** :
++**1** L'adjectif se place **après** le nom et s'accorde avec lui en **genre**, en **nombre**, en **définition** et en **cas** — sauf après un pluriel non humain, qui prend un adjectif au féminin singulier (§7.4) :
+ 
+ | indéfini | défini |
+ | --- | --- |
+ | *بَيْتٌ كَبِيرٌ* _baytun kabīrun_ (une grande maison) | *البَيْتُ الكَبِيرُ* _al-baytu l-kabīru_ (la grande maison) |
+-| *سَيَّارَةٌ جَدِيدَةٌ* (une voiture neuve) | *السَّيَّارَةُ الجَدِيدَةُ* (la voiture neuve) |
++| *سَيَّارَةٌ جَدِيدَةٌ* _sayyāratun ǧadīdatun_ (une voiture neuve) | *السَّيَّارَةُ الجَدِيدَةُ* _as-sayyāratu l-ǧadīdatu_ (la voiture neuve) |
+ 
+ **2** Si le nom a l'article, l'adjectif le prend aussi : on répète _ال_.
+ 
+@@ -16,4 +16,4 @@
+ 
+ > *عِنْدِي سَيَّارَةٌ صَغِيرَةٌ قَدِيمَةٌ.*
+ > _ʿindī sayyāratun ṣaġīratun qadīmatun._
+-> J'ai une petite vieille voiture.
++> J'ai une vieille petite voiture.
+diff -ruN generation/relecture-20261225/avant/cours/09-an-nat/02-0039-jumla-am-tarkib.md resources/cours/09-an-nat/02-0039-jumla-am-tarkib.md
+--- generation/relecture-20261225/avant/cours/09-an-nat/02-0039-jumla-am-tarkib.md	2026-11-10 17:15:49
++++ resources/cours/09-an-nat/02-0039-jumla-am-tarkib.md	2026-12-25 07:52:59
+@@ -17,4 +17,4 @@
+ > _al-baytu l-ǧadīdu kabīrun._
+ > La maison neuve est grande.
+ 
+-**3** Quand l'attribut est lui-même défini, on insère le pronom de séparation (_ḍamīr al-faṣl_) : *هَذَا هُوَ الطَّرِيقُ* « c'est le chemin ».
++**3** Quand l'attribut est lui-même défini, on insère le pronom de séparation (_ḍamīr al-faṣl_) : *هٰذَا هُوَ الطَّرِيقُ* « c'est le chemin » ; sans *هُوَ*, *هٰذَا الطَّرِيقُ* se lirait « ce chemin » (§10.4).
+diff -ruN generation/relecture-20261225/avant/cours/09-an-nat/03-0040-an-nisba.md resources/cours/09-an-nat/03-0040-an-nisba.md
+--- generation/relecture-20261225/avant/cours/09-an-nat/03-0040-an-nisba.md	2026-11-10 17:15:49
++++ resources/cours/09-an-nat/03-0040-an-nisba.md	2026-12-25 07:52:45
+@@ -13,7 +13,7 @@
+ | *المَغْرِب* (Maroc) | *مَغْرِبِيّ* | *مَغْرِبِيَّة* |
+ | *تَارِيخ* (histoire) | *تَارِيخِيّ* (historique) | *تَارِيخِيَّة* |
+ 
+-**2** L'article et le _ة_ final du nom tombent : *المَغْرِب* → *مَغْرِبِيّ* ; *فَرَنْسَا* → *فَرَنْسِيّ*.
++**2** L'article et la finale _ة_ ou _ا_ du nom tombent : *المَغْرِب* → *مَغْرِبِيّ* ; *فَرَنْسَا* → *فَرَنْسِيّ* ; *سُورِيَا* → *سُورِيّ*.
+ 
+ **3** Pluriels : *ـِيُّونَ* _-iyyūna_ (hommes), *ـِيَّات* _-iyyāt_ (femmes) ; « arabe » fait *عَرَب* : *هُمْ عَرَبٌ*.
+ 
+diff -ruN generation/relecture-20261225/avant/cours/09-an-nat/04-0041-al-alwan.md resources/cours/09-an-nat/04-0041-al-alwan.md
+--- generation/relecture-20261225/avant/cours/09-an-nat/04-0041-al-alwan.md	2026-11-10 17:15:49
++++ resources/cours/09-an-nat/04-0041-al-alwan.md	2026-12-25 07:53:04
+@@ -14,9 +14,9 @@
+ | *أَخْضَر* _ʾaḫḍar_ | *خَضْرَاء* _ḫaḍrāʾ_ | *خُضْر* _ḫuḍr_ | vert |
+ | *أَصْفَر* _ʾaṣfar_ | *صَفْرَاء* _ṣafrāʾ_ | *صُفْر* _ṣufr_ | jaune |
+ 
+-**2** Les autres couleurs sont des _nisba_ régulières : *بُنِّيّ* (marron), *رَمَادِيّ* (gris), *بُرْتُقَالِيّ* (orange).
++**2** La plupart des autres couleurs sont des _nisba_ régulières : *بُنِّيّ* (marron), *رَمَادِيّ* (gris), *بُرْتُقَالِيّ* (orange).
+ 
+-**3** Rappel : un pluriel de choses s'accorde au féminin singulier — *سَيَّارَاتٌ حَمْرَاءُ* (des voitures rouges).
++**3** Rappel : un pluriel de choses s'accorde au féminin singulier — *سَيَّارَاتٌ حَمْرَاءُ* (des voitures rouges). Les formes *أَفْعَل* et *فَعْلَاء* sont diptotes (§33.2) : pas de _tanwīn_, même indéfinies (*حَمْرَاءُ*, *أَزْرَقُ*).
+ 
+ > *البَحْرُ أَزْرَقُ وَالسَّمَاءُ زَرْقَاءُ.*
+ > _al-baḥru ʾazraqu wa-s-samāʾu zarqāʾu._
+diff -ruN generation/relecture-20261225/avant/exercises/10-asma-al-ishara/01-0042-hadha-hadhihi.csv exercises/10-asma-al-ishara/01-0042-hadha-hadhihi.csv
+--- generation/relecture-20261225/avant/exercises/10-asma-al-ishara/01-0042-hadha-hadhihi.csv	2026-10-11 20:48:31
++++ exercises/10-asma-al-ishara/01-0042-hadha-hadhihi.csv	2026-12-25 07:54:23
+@@ -16,5 +16,5 @@
+ ;;answer;;;;{?1§هذه مدرسة}{type=affix§.}
+ ;5;question;;;;{?1§Ce sont des livres}{type=affix§.}
+ ;;answer;;;;{?1§هذه كتب}{type=affix§.}
+-;6;question;;;;{?1§C'est (bien) la mer}{type=affix§.}
++;6;question;;;;{?1§C'est la mer}{type=affix§.}
+ ;;answer;;;;{?1§هذا هو البحر}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/10-asma-al-ishara/03-0044-haulai-ulaika.csv exercises/10-asma-al-ishara/03-0044-haulai-ulaika.csv
+--- generation/relecture-20261225/avant/exercises/10-asma-al-ishara/03-0044-haulai-ulaika.csv	2026-10-11 20:48:31
++++ exercises/10-asma-al-ishara/03-0044-haulai-ulaika.csv	2026-12-25 07:54:23
+@@ -7,7 +7,7 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Ce sont des étudiants}{type=affix§.}
+-;;answer;;;;{?1§هؤلاء طلاب}{type=affix§.}
++;;answer;;;;{?1§{هؤلاء طلاب|هؤلاء طلبة}}{type=affix§.}
+ ;2;question;;;;{?1§ces hommes-là}
+ ;;answer;;;;{?1§{أولئك الرجال|اولئك الرجال}}
+ ;3;question;;;;{?1§ces deux livres}
+diff -ruN generation/relecture-20261225/avant/cours/11-al-idafa/01-0046-mabda-al-idafa.md resources/cours/11-al-idafa/01-0046-mabda-al-idafa.md
+--- generation/relecture-20261225/avant/cours/11-al-idafa/01-0046-mabda-al-idafa.md	2026-11-10 17:15:49
++++ resources/cours/11-al-idafa/01-0046-mabda-al-idafa.md	2026-12-25 07:53:10
+@@ -15,4 +15,4 @@
+ 
+ **2** L'annexion rend aussi les noms composés : *غُرْفَةُ النَّوْمِ* (chambre à coucher, litt. « chambre du sommeil »), *كُرَةُ القَدَمِ* (football, « ballon du pied »).
+ 
+-**3** Ordre inverse du français « de » ? Non : même ordre ! _Le livre de l'étudiant_ = *كِتَابُ الطَّالِبِ*. Seul « de » disparaît.
++**3** Ordre inverse du français « de » ? Non : même ordre ! _Le livre de l'étudiant_ = *كِتَابُ الطَّالِبِ*. Mais « de » disparaît, et le premier nom perd son article : _kitābu_, et non _al-kitābu_ (§11.2).
+diff -ruN generation/relecture-20261225/avant/cours/11-al-idafa/02-0047-al-mudaf.md resources/cours/11-al-idafa/02-0047-al-mudaf.md
+--- generation/relecture-20261225/avant/cours/11-al-idafa/02-0047-al-mudaf.md	2026-11-10 17:15:49
++++ resources/cours/11-al-idafa/02-0047-al-mudaf.md	2026-12-25 07:53:17
+@@ -16,7 +16,7 @@
+ | *كِتَابُ الطَّالِبِ* (le livre de l'étudiant) | *كِتَابُ طَالِبٍ* (un livre d'étudiant) |
+ | *بَيْتُ الطَّبِيبِ* (la maison du médecin) | *بَيْتُ طَبِيبٍ* (une maison de médecin) |
+ 
+-**3** Un nom propre est défini par lui-même :
++**3** Un nom propre est défini par lui-même, qu'il ait l'article (*القَاهِرَة*) ou non (*بَيْرُوت*) (§11.3) :
+ 
+ > *جَامِعَةُ القَاهِرَةِ كَبِيرَةٌ.*
+ > _ǧāmiʿatu l-qāhirati kabīratun._
+diff -ruN generation/relecture-20261225/avant/cours/11-al-idafa/03-0048-at-ta-fil-idafa.md resources/cours/11-al-idafa/03-0048-at-ta-fil-idafa.md
+--- generation/relecture-20261225/avant/cours/11-al-idafa/03-0048-at-ta-fil-idafa.md	2026-11-10 17:15:49
++++ resources/cours/11-al-idafa/03-0048-at-ta-fil-idafa.md	2026-12-25 07:53:26
+@@ -13,6 +13,6 @@
+ > _sayyāratu ʾabī_
+ > la voiture de mon père
+ 
+-**2** C'est la seule différence : l'écriture ne change pas (_ة_ reste _ة_).
++**2** C'est la seule différence : l'écriture ne change pas (_ة_ reste _ة_). Seul un pronom suffixe la fait écrire _ت_ (§12.3).
+ 
+-**3** Les expressions de temps et de lieu en annexion sont fréquentes : *صَبَاحَ يَوْمِ الأَحَدِ* (le dimanche matin), *وَسَطَ المَدِينَةِ* (le centre-ville).
++**3** Les expressions de temps et de lieu en annexion sont fréquentes : *صَبَاحَ يَوْمِ الأَحَدِ* (le dimanche matin), *وَسَطُ المَدِينَةِ* (le centre-ville).
+diff -ruN generation/relecture-20261225/avant/cours/11-al-idafa/04-0049-silsilat-al-idafa.md resources/cours/11-al-idafa/04-0049-silsilat-al-idafa.md
+--- generation/relecture-20261225/avant/cours/11-al-idafa/04-0049-silsilat-al-idafa.md	2026-11-10 17:15:49
++++ resources/cours/11-al-idafa/04-0049-silsilat-al-idafa.md	2026-12-25 07:53:34
+@@ -15,4 +15,4 @@
+ 
+ **2** Tous les termes après le premier sont au génitif (_-i_).
+ 
+-**3** Au-delà de trois termes, on préfère *لِـ* (pour, de) (§13.2) : *مُدِيرٌ لِمَدْرَسَةِ البَنَاتِ* (un directeur de l'école de filles).
++**3** L'annexion ne peut pas dire « **un** … de **la** … » : le premier nom prend la définition du dernier. Pour un premier nom indéfini devant un complément défini, on passe par *لِـ* (pour, de) (§13.2) : *مُدِيرٌ لِمَدْرَسَةِ البَنَاتِ* (un directeur de l'école de filles).
+diff -ruN generation/relecture-20261225/avant/cours/11-al-idafa/05-0050-al-idafa-wan-nat.md resources/cours/11-al-idafa/05-0050-al-idafa-wan-nat.md
+--- generation/relecture-20261225/avant/cours/11-al-idafa/05-0050-al-idafa-wan-nat.md	2026-11-10 17:15:49
++++ resources/cours/11-al-idafa/05-0050-al-idafa-wan-nat.md	2026-12-25 07:55:11
+@@ -20,4 +20,4 @@
+ | *كِتَابَانِ* | *كِتَابَا الطَّالِبِ* (les deux livres de l'étudiant) |
+ | *مُعَلِّمُونَ* | *مُعَلِّمُو المَدْرَسَةِ* (les instituteurs de l'école) |
+ 
+-On tape *معلمو* : pas d'alif après ce _و_, contrairement aux verbes (§17.3).
++On tape *معلمو* : pas d'alif après ce _و_, contrairement aux verbes (§17.3). En fonction de complément, les formes en _-ayni_ / _-īna_ perdent de même leur _n_ : *كِتَابَيِ الطَّالِبِ*, *مُعَلِّمِي المَدْرَسَةِ* (§33.4).
+diff -ruN generation/relecture-20261225/avant/cours/12-ad-damair-al-muttasila/02-0052-ad-damair-al-muttasila-2.md resources/cours/12-ad-damair-al-muttasila/02-0052-ad-damair-al-muttasila-2.md
+--- generation/relecture-20261225/avant/cours/12-ad-damair-al-muttasila/02-0052-ad-damair-al-muttasila-2.md	2026-11-10 17:15:49
++++ resources/cours/12-ad-damair-al-muttasila/02-0052-ad-damair-al-muttasila-2.md	2026-12-25 07:53:42
+@@ -3,6 +3,8 @@
+ ---
+ # Les pronoms suffixes : pluriel et duel
+ 
++**1** Au pluriel et au duel, les suffixes possessifs sont :
++
+ | suffixe | exemple | sens |
+ | --- | --- | --- |
+ | *ـنَا* _-nā_ | *بَيْتُنَا* _baytunā_ | notre maison |
+@@ -13,7 +15,7 @@
+ | *ـكُمَا* _-kumā_ | *بَيْتُكُمَا* | votre maison (à vous deux) |
+ | *ـهُمَا* _-humā_ | *بَيْتُهُمَا* | leur maison (à eux deux) |
+ 
+-**2** Ces suffixes servent aussi de **compléments** (§12.4, 12.5) : _-nā_ = « nous », _-hum_ = « les »…
++**2** Ces suffixes servent aussi de **compléments** (§12.4, §12.5) : _-nā_ = « nous », _-hum_ = « les »…
+ 
+ > *مَدْرَسَتُنَا قَرِيبَةٌ مِنْ بَيْتِكُمْ.*
+ > _madrasatunā qarībatun min baytikum._
+diff -ruN generation/relecture-20261225/avant/cours/12-ad-damair-al-muttasila/03-0053-at-ta-wal-hi.md resources/cours/12-ad-damair-al-muttasila/03-0053-at-ta-wal-hi.md
+--- generation/relecture-20261225/avant/cours/12-ad-damair-al-muttasila/03-0053-at-ta-wal-hi.md	2026-11-10 17:15:49
++++ resources/cours/12-ad-damair-al-muttasila/03-0053-at-ta-wal-hi.md	2026-12-25 07:53:42
+@@ -10,7 +10,7 @@
+ | *سَيَّارَةٌ* | *سَيَّارَتِي* _sayyāratī_ (ma voiture) |
+ | *مَدْرَسَةٌ* | *مَدْرَسَتُهُمْ* _madrasatuhum_ (leur école) |
+ 
+-**2** Après _i_ ou _ī_, les suffixes _-hu_, _-hum_, _-hunna_, _-humā_ deviennent _-hi_, _-him_, _-hinna_, _-himā_ :
++**2** Après _i_, _ī_ ou _ay_, les suffixes _-hu_, _-hum_, _-hunna_, _-humā_ deviennent _-hi_, _-him_, _-hinna_, _-himā_ :
+ 
+ > *فِي بَيْتِهِ*
+ > _fī baytihi_
+diff -ruN generation/relecture-20261225/avant/cours/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.md resources/cours/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.md
+--- generation/relecture-20261225/avant/cours/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.md	2026-11-10 17:15:49
++++ resources/cours/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.md	2026-12-25 07:53:46
+@@ -3,7 +3,7 @@
+ ---
+ # Suffixes compléments d'un verbe
+ 
+-**1** Le complément d'objet pronom est le même suffixe, collé au verbe. Seule la 1ʳᵉ personne change : *ـنِي* _-nī_ (me) au lieu de _-ī_.
++**1** Le complément d'objet pronom est le même suffixe, collé au verbe. Seule la 1ʳᵉ personne du singulier change : *ـنِي* _-nī_ (me) au lieu de _-ī_.
+ 
+ | verbe | + suffixe | sens |
+ | --- | --- | --- |
+@@ -12,7 +12,7 @@
+ | | *يَعْرِفُهَا* | il la connaît |
+ | | *يَعْرِفُهُمْ* | il les connaît |
+ 
+-**2** Pour un pronom complément **sans** verbe support, on emploie *إِيَّا* + suffixe : *إِيَّاكَ نَعْبُدُ* (c'est toi que nous adorons).
++**2** Quand le pronom complément ne peut pas se coller à son verbe — placé avant lui pour insister, ou second complément —, on le colle à *إِيَّا* : *إِيَّاكَ نَعْبُدُ* (c'est toi que nous adorons).
+ 
+ > *أُحِبُّكِ.*
+ > _ʾuḥibbuki._
+diff -ruN generation/relecture-20261225/avant/exercises/12-ad-damair-al-muttasila/01-0051-ad-damair-al-muttasila-1.csv exercises/12-ad-damair-al-muttasila/01-0051-ad-damair-al-muttasila-1.csv
+--- generation/relecture-20261225/avant/exercises/12-ad-damair-al-muttasila/01-0051-ad-damair-al-muttasila-1.csv	2026-10-11 20:48:31
++++ exercises/12-ad-damair-al-muttasila/01-0051-ad-damair-al-muttasila-1.csv	2026-12-25 07:54:23
+@@ -8,15 +8,15 @@
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§mon livre}
+ ;;answer;;;;{?1§كتابي}
+-;2;question;;;;{?1§ton livre (à un homme)}
++;2;question;;;;{?1§ton livre}{type=clue§à un homme}
+ ;;answer;;;;{?1§كتابك}
+-;3;question;;;;{?1§son livre (à lui)}
++;3;question;;;;{?1§son livre}{type=clue§à lui}
+ ;;answer;;;;{?1§كتابه}
+-;4;question;;;;{?1§son livre (à elle)}
++;4;question;;;;{?1§son livre}{type=clue§à elle}
+ ;;answer;;;;{?1§كتابها}
+ ;5;question;;;;{?1§mon nom}
+ ;;answer;;;;{?1§اسمي}
+-;6;question;;;;{?1§son nom (à elle)}
++;6;question;;;;{?1§son nom}{type=clue§à elle}
+ ;;answer;;;;{?1§اسمها}
+-;7;question;;;;{?1§Sa maison (à elle) est proche}{type=affix§.}
++;7;question;;;;{?1§Sa maison est proche}{type=affix§.}{type=clue§à elle}
+ ;;answer;;;;{?1§بيتها قريب}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/12-ad-damair-al-muttasila/02-0052-ad-damair-al-muttasila-2.csv exercises/12-ad-damair-al-muttasila/02-0052-ad-damair-al-muttasila-2.csv
+--- generation/relecture-20261225/avant/exercises/12-ad-damair-al-muttasila/02-0052-ad-damair-al-muttasila-2.csv	2026-10-11 20:48:31
++++ exercises/12-ad-damair-al-muttasila/02-0052-ad-damair-al-muttasila-2.csv	2026-12-25 07:54:23
+@@ -8,13 +8,13 @@
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§notre maison}
+ ;;answer;;;;{?1§بيتنا}
+-;2;question;;;;{?1§votre maison (à des hommes)}
++;2;question;;;;{?1§votre maison}{type=clue§à des hommes}
+ ;;answer;;;;{?1§بيتكم}
+-;3;question;;;;{?1§leur maison (à eux)}
++;3;question;;;;{?1§leur maison}{type=clue§à eux}
+ ;;answer;;;;{?1§بيتهم}
+-;4;question;;;;{?1§leur maison (à elles)}
++;4;question;;;;{?1§leur maison}{type=clue§à elles}
+ ;;answer;;;;{?1§بيتهن}
+-;5;question;;;;{?1§leur maison (à eux deux)}
++;5;question;;;;{?1§leur maison}{type=clue§à eux deux}
+ ;;answer;;;;{?1§بيتهما}
+ ;6;question;;;;{?1§Notre école est proche}{type=affix§.}
+ ;;answer;;;;{?1§مدرستنا قريبة}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.csv exercises/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.csv
+--- generation/relecture-20261225/avant/exercises/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.csv	2026-10-11 20:48:31
++++ exercises/12-ad-damair-al-muttasila/05-0055-ad-damair-mal-afal.csv	2026-12-25 07:54:23
+@@ -7,12 +7,12 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Il me connaît}{type=affix§.}
+-;;answer;;;;{?1§يعرفني}{type=affix§.}
++;;answer;;;;{?1§{يعرفني|هو يعرفني}}{type=affix§.}
+ ;2;question;;;;{?1§Il la connaît}{type=affix§.}
+-;;answer;;;;{?1§يعرفها}{type=affix§.}
+-;3;question;;;;{?1§Il les connaît}{type=affix§.}
+-;;answer;;;;{?1§يعرفهم}{type=affix§.}
++;;answer;;;;{?1§{يعرفها|هو يعرفها}}{type=affix§.}
++;3;question;;;;{?1§Il les connaît}{type=affix§.}{type=clue§eux}
++;;answer;;;;{?1§{يعرفهم|هو يعرفهم}}{type=affix§.}
+ ;4;question;;;;{?1§Je t'aime}{type=affix§.}
+-;;answer;;;;{?1§{أحبك|احبك}}{type=affix§.}
++;;answer;;;;{?1§{أحبك|احبك|أنا أحبك|انا احبك}}{type=affix§.}
+ ;5;question;;;;{?1§Il nous connaît}{type=affix§.}
+-;;answer;;;;{?1§يعرفنا}{type=affix§.}
++;;answer;;;;{?1§{يعرفنا|هو يعرفنا}}{type=affix§.}

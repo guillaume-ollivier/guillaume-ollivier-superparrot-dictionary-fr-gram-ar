@@ -7,12 +7,12 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Il me connaît}{type=affix§.}
-;;answer;;;;{?1§يعرفني}{type=affix§.}
+;;answer;;;;{?1§{يعرفني|هو يعرفني}}{type=affix§.}
 ;2;question;;;;{?1§Il la connaît}{type=affix§.}
-;;answer;;;;{?1§يعرفها}{type=affix§.}
-;3;question;;;;{?1§Il les connaît}{type=affix§.}
-;;answer;;;;{?1§يعرفهم}{type=affix§.}
+;;answer;;;;{?1§{يعرفها|هو يعرفها}}{type=affix§.}
+;3;question;;;;{?1§Il les connaît}{type=affix§.}{type=clue§eux}
+;;answer;;;;{?1§{يعرفهم|هو يعرفهم}}{type=affix§.}
 ;4;question;;;;{?1§Je t'aime}{type=affix§.}
-;;answer;;;;{?1§{أحبك|احبك}}{type=affix§.}
+;;answer;;;;{?1§{أحبك|احبك|أنا أحبك|انا احبك}}{type=affix§.}
 ;5;question;;;;{?1§Il nous connaît}{type=affix§.}
-;;answer;;;;{?1§يعرفنا}{type=affix§.}
+;;answer;;;;{?1§{يعرفنا|هو يعرفنا}}{type=affix§.}

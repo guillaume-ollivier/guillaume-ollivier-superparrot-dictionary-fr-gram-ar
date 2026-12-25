@@ -16,4 +16,4 @@ lang: ar
 > _al-madrasatu ʿalā l-yamīni._
 > L'école est à droite.
 
-**3** Ne confondez pas _ـى_ (_ā_) et _ـي_ (_ī_) : *[ar] عَلَى /ʕalaː/* _ʿalā_ (sur), *[ar] عَلِي /ʕaliː/* _ʿalī_ (Ali). En Égypte, on écrit souvent _ي_ final sans points : lisez d'après le sens.
+**3** Ne confondez pas _ـى_ (_ā_) et _ـي_ (_ī_) : *[ar] عَلَى /ʕalaː/* _ʿalā_ (sur), *[ar] عَلِيّ /ʕaliː/* _ʿalī_ (Ali). En Égypte, on écrit souvent _ي_ final sans points : lisez d'après le sens.

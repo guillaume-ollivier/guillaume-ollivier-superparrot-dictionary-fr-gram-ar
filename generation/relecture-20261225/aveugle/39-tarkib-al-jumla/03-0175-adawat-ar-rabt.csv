@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0175-1;_;title;;;fr-FR;Connecteurs
+;;;;;ar-SA;أدوات الربط
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Il est entré et s'est assis}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Il a étudié puis il a dormi}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Du thé ou du café}{type=affix§?}
+;;answer;;;;???
+;4;question;;;;{?1§Il n'est pas médecin mais ingénieur}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Je veux mais je ne peux pas}{type=affix§.}
+;;answer;;;;???

@@ -1,0 +1,16 @@
+﻿topic;item;attribute;section;index;locale;value
+0089-1;_;title;;;fr-FR;Pas encore, jamais
+;;;;;ar-SA;لم بعد، قط
+;;wording;;;fr-FR;Traduisez avec {lang=ar-SA§لم} ou {lang=ar-SA§لمّا}
+;;;;;ar-SA;ترجم بلم أو لمّا
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Le train n'est pas encore arrivé}{type=affix§.}
+;;answer;;;;{?1§{لم يصل القطار بعد|القطار لم يصل بعد|لما يصل القطار|القطار لما يصل}}{type=affix§.}
+;2;question;;;;{?1§Il n'est pas encore sorti}{type=affix§.}
+;;answer;;;;{?1§{لم يخرج بعد|هو لم يخرج بعد|لما يخرج|هو لما يخرج}}{type=affix§.}
+;3;question;;;;{?1§Je n'ai jamais voyagé en Égypte}{type=affix§.}
+;;answer;;;;{?1§{لم أسافر إلى مصر قط|لم اسافر الى مصر قط|أنا لم أسافر إلى مصر قط|انا لم اسافر الى مصر قط|لم أسافر إلى مصر أبدا|لم اسافر الى مصر ابدا|أنا لم أسافر إلى مصر أبدا|انا لم اسافر الى مصر ابدا}}{type=affix§.}
+;4;question;;;;{?1§Nous n'avons pas encore compris}{type=affix§.}
+;;answer;;;;{?1§{لم نفهم بعد|نحن لم نفهم بعد|لما نفهم|نحن لما نفهم}}{type=affix§.}

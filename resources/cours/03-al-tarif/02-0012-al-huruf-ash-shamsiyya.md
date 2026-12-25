@@ -5,7 +5,7 @@ lang: ar
 
 **1** Devant certaines consonnes, le _l_ de l'article **ne se prononce pas** : il s'assimile à la consonne, qui se double (_šadda_). On les appelle **lettres solaires**, d'après *الشَّمْس* _aš-šams_ (le soleil).
 
-**2** Ce sont les consonnes prononcées avec le bout de la langue : _ت ث د ذ ر ز س ش ص ض ط ظ ل ن_.
+**2** Ce sont les consonnes prononcées avec le bout de la langue : _ت ث د ذ ر ز س ش ص ض ط ظ ل ن_. Attention : _ج_, prononcé autrefois au fond de la bouche, reste **lunaire** (§3.3).
 
 | écrit | prononcé |
 | --- | --- |

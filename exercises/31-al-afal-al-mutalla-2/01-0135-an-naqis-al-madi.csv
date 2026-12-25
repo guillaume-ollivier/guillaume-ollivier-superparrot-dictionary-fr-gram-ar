@@ -6,15 +6,15 @@
 ;;categories;;;;niv-b1
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§أنا (دعا)}
+;1;question;;;;أنا {?1§دعا}
 ;;answer;;;;{?1§دعوت}
-;2;question;;;;{?1§أنا (مشى)}
+;2;question;;;;أنا {?1§مشى}
 ;;answer;;;;{?1§مشيت}
-;3;question;;;;{?1§أنا (نسي)}
+;3;question;;;;أنا {?1§نسي}
 ;;answer;;;;{?1§نسيت}
-;4;question;;;;{?1§هي (مشى)}
+;4;question;;;;هي {?1§مشى}
 ;;answer;;;;{?1§مشت}
-;5;question;;;;{?1§هم (دعا)}
+;5;question;;;;هم {?1§دعا}
 ;;answer;;;;{?1§دعوا}
-;6;question;;;;{?1§أنا (اشترى)}
+;6;question;;;;أنا {?1§اشترى}
 ;;answer;;;;{?1§اشتريت}

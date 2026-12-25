@@ -6,11 +6,11 @@
 ;;categories;;;;niv-b1
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§هما، مذكر (يكتب)}
+;1;question;;;;هما {?1§يكتب}{type=clue§lang=fr-FR§masculin}
 ;;answer;;;;{?1§يكتبان}
-;2;question;;;;{?1§هما، مؤنث (يلعب)}
+;2;question;;;;هما {?1§يلعب}{type=clue§lang=fr-FR§féminin}
 ;;answer;;;;{?1§تلعبان}
-;3;question;;;;{?1§أنتما (يشرب)}
+;3;question;;;;أنتما {?1§يشرب}
 ;;answer;;;;{?1§تشربان}
-;4;question;;;;{?1§هما، مذكر (يدرس)}
+;4;question;;;;هما {?1§يدرس}{type=clue§lang=fr-FR§masculin}
 ;;answer;;;;{?1§يدرسان}

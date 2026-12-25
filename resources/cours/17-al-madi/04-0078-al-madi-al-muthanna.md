@@ -5,7 +5,7 @@ lang: ar
 
 | pronom | forme | translittération |
 | --- | --- | --- |
-| *أَنْتُمَا* | *كَتَبْتُمَا* | _katabtumā_ |
+| *أَنْتُمَا* (masc. et fém.) | *كَتَبْتُمَا* | _katabtumā_ |
 | *هُمَا* (masc.) | *كَتَبَا* | _katabā_ |
 | *هُمَا* (fém.) | *كَتَبَتَا* | _katabatā_ |
 

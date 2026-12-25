@@ -6,17 +6,17 @@
 ;;categories;;;;niv-a1
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§نحن (يكتب)}
+;1;question;;;;نحن {?1§يكتب}
 ;;answer;;;;{?1§نكتب}
-;2;question;;;;{?1§أنتم (يكتب)}
+;2;question;;;;أنتم {?1§يكتب}
 ;;answer;;;;{?1§تكتبون}
-;3;question;;;;{?1§هم (يدرس)}
+;3;question;;;;هم {?1§يدرس}
 ;;answer;;;;{?1§يدرسون}
-;4;question;;;;{?1§هن (يدرس)}
+;4;question;;;;هن {?1§يدرس}
 ;;answer;;;;{?1§يدرسن}
-;5;question;;;;{?1§أنتن (يشرب)}
+;5;question;;;;أنتن {?1§يشرب}
 ;;answer;;;;{?1§تشربن}
-;6;question;;;;{?1§هم (يذهب)}
+;6;question;;;;هم {?1§يذهب}
 ;;answer;;;;{?1§يذهبون}
 0083-2;_;title;;;fr-FR;Phrases au présent
 ;;;;;ar-SA;جمل في المضارع
@@ -26,8 +26,8 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Ils étudient à l'université}{type=affix§.}
-;;answer;;;;{?1§يدرسون في الجامعة}{type=affix§.}
+;;answer;;;;{?1§{يدرسون في الجامعة|هم يدرسون في الجامعة}}{type=affix§.}
 ;2;question;;;;{?1§Nous buvons du thé}{type=affix§.}
-;;answer;;;;{?1§نشرب الشاي}{type=affix§.}
-;3;question;;;;{?1§Vous sortez ? (à des hommes)}
-;;answer;;;;{?1§{هل تخرجون|تخرجون}}{type=affix§؟}
+;;answer;;;;{?1§{نشرب الشاي|نحن نشرب الشاي|نشرب شايا|نحن نشرب شايا}}{type=affix§.}
+;3;question;;;;{?1§Vous sortez}{type=affix§?}{type=clue§à des hommes}
+;;answer;;;;{?1§{هل تخرجون|تخرجون|أتخرجون|اتخرجون|أنتم تخرجون|انتم تخرجون}}{type=affix§؟}

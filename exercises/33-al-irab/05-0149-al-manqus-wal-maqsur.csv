@@ -13,6 +13,6 @@
 ;3;question;;;;{?1§le club}
 ;;answer;;;;{?1§النادي}
 ;4;question;;;;{?1§J'ai vu un juge}{type=affix§.}
-;;answer;;;;{?1§{رأيت قاضيا|رايت قاضيا}}{type=affix§.}
+;;answer;;;;{?1§{رأيت قاضيا|رايت قاضيا|أنا رأيت قاضيا|انا رايت قاضيا}}{type=affix§.}
 ;5;question;;;;{?1§l'hôpital}
 ;;answer;;;;{?1§المستشفى}

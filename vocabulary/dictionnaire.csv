@@ -31,11 +31,11 @@ word;fr:0;fr-FR;quant à;;;;reg-courant;;;conj;;
 meaning;an;;;;;;;;;;;
 word;ar:0;ar;أَنْ;;{lang=fr-FR§devant un verbe};;reg-courant;freq-ultra;niv-a2;conj;;
 word;ar:1;ar;أن;أَنْ;{lang=fr-FR§devant un verbe};;reg-courant;freq-ultra;niv-a2;conj;;
-word;fr:0;fr-FR;que;conjonction;;;reg-courant;;;conj;;
+word;fr:0;fr-FR;que;conjonction, + subjonctif;;;reg-courant;;;conj;;
 meaning;anna;;;;;;;;;;;
 word;ar:0;ar;أَنَّ;;{lang=fr-FR§devant un nom ou un pronom};;reg-courant;freq-ultra;niv-b1;conj;;
 word;ar:1;ar;أن;أَنَّ;{lang=fr-FR§devant un nom ou un pronom};;reg-courant;freq-ultra;niv-b1;conj;;
-word;fr:0;fr-FR;que;conjonction;;;reg-courant;;;conj;;
+word;fr:0;fr-FR;que;conjonction, + indicatif;;;reg-courant;;;conj;;
 meaning;aw;;;;;;;;;;;
 word;ar:0;ar;أَوْ;;;;reg-courant;freq-ultra;niv-a1;conj;;
 word;ar:1;ar;أو;;;;reg-courant;freq-ultra;niv-a1;conj;;
@@ -153,9 +153,9 @@ word;ar:0;ar;أَب;;;;reg-courant;freq-ultra;niv-a1;noun, mas;famille;
 word;ar:1;ar;أب;;;;reg-courant;freq-ultra;niv-a1;noun, mas;famille;
 word;fr:0;fr-FR;père;;;;reg-courant;;;noun, mas;famille;art-fr-un
 meaning;أَبَدًا;;;;;;;;;;;
-word;ar:0;ar;أَبَدًا;;{lang=fr-FR§au présent ou au futur};;reg-courant;freq-tres;niv-a2;adv;frequence;
-word;ar:1;ar;أبدا;;{lang=fr-FR§au présent ou au futur};;reg-courant;freq-tres;niv-a2;adv;frequence;
-word;fr:0;fr-FR;jamais;;;;reg-courant;;;adv;frequence;
+word;ar:0;ar;أَبَدًا;;{lang=fr-FR§au présent ou au futur};;reg-courant;freq-tres;niv-a2;adv;frequence-temps;
+word;ar:1;ar;أبدا;;{lang=fr-FR§au présent ou au futur};;reg-courant;freq-tres;niv-a2;adv;frequence-temps;
+word;fr:0;fr-FR;jamais;;;;reg-courant;;;adv;frequence-temps;
 meaning;أَبْوَاب;;;;;;;;;;;
 word;ar:0;ar;أَبْوَاب;;{lang=fr-FR§pluriel};;reg-courant;;niv-a1;noun, mas, plur, plur-broken;habitation;
 word;ar:1;ar;أبواب;;{lang=fr-FR§pluriel};;reg-courant;;niv-a1;noun, mas, plur, plur-broken;habitation;
@@ -361,6 +361,8 @@ word;fr:1;fr-FR;davantage;;;;reg-courant;;;adv;quantite;
 meaning;أَكْمَلَ;;;;;;;;;;;
 word;ar:0;ar;أَكْمَلَ;;;;reg-courant;freq-freq;niv-b1;verb, verb-trans, verb-derived;action;
 word;ar:1;ar;أكمل;;;;reg-courant;freq-freq;niv-b1;verb, verb-trans, verb-derived;action;
+word;ar:2;ar;أَنْهَى;;;;reg-courant;freq-tres;niv-b1;verb, verb-trans, verb-derived;action;
+word;ar:3;ar;أنهى;;;;reg-courant;freq-tres;niv-b1;verb, verb-trans, verb-derived;action;
 word;fr:0;fr-FR;achever;;;;reg-courant;;;verb, tense-inf;action;
 word;fr:1;fr-FR;terminer;;;;reg-courant;;;verb, tense-inf;action;
 meaning;أَلْف;;;;;;;;;;;
@@ -392,8 +394,8 @@ word;fr:1;fr-FR;moi;;;;reg-courant;;;pron;personne;
 meaning;أَنْتَ;;;;;;;;;;;
 word;ar:0;ar;أَنْتَ;;{lang=fr-FR§à un homme};;reg-courant;freq-ultra;niv-a1;pron;personne;
 word;ar:1;ar;أنت;أَنْتَ;{lang=fr-FR§à un homme};;reg-courant;freq-ultra;niv-a1;pron;personne;
-word;fr:0;fr-FR;tu;;;;reg-courant;;;pron;personne;
-word;fr:1;fr-FR;toi;;;;reg-courant;;;pron;personne;
+word;fr:0;fr-FR;tu;à un homme;;;reg-courant;;;pron;personne;
+word;fr:1;fr-FR;toi;à un homme;;;reg-courant;;;pron;personne;
 meaning;أَنْتُمَا;;;;;;;;;;;
 word;ar:0;ar;أَنْتُمَا;;;;reg-courant;freq-peu;niv-a2;pron, dual;personne;
 word;ar:1;ar;أنتما;;;;reg-courant;freq-peu;niv-a2;pron, dual;personne;
@@ -409,8 +411,8 @@ word;fr:0;fr-FR;vous;;;;reg-courant;;;pron;personne;
 meaning;أَنْتِ;;;;;;;;;;;
 word;ar:0;ar;أَنْتِ;;{lang=fr-FR§à une femme};;reg-courant;freq-ultra;niv-a1;pron;personne;
 word;ar:1;ar;أنت;أَنْتِ;{lang=fr-FR§à une femme};;reg-courant;freq-ultra;niv-a1;pron;personne;
-word;fr:0;fr-FR;tu;;;;reg-courant;;;pron;personne;
-word;fr:1;fr-FR;toi;;;;reg-courant;;;pron;personne;
+word;fr:0;fr-FR;tu;à une femme;;;reg-courant;;;pron;personne;
+word;fr:1;fr-FR;toi;à une femme;;;reg-courant;;;pron;personne;
 meaning;أَنْدِيَة;;;;;;;;;;;
 word;ar:0;ar;أَنْدِيَة;;{lang=fr-FR§pluriel};;reg-courant;;niv-a2;noun, mas, plur, plur-broken;loisir;
 word;ar:1;ar;أندية;;{lang=fr-FR§pluriel};;reg-courant;;niv-a2;noun, mas, plur, plur-broken;loisir;
@@ -721,6 +723,8 @@ word;fr:0;fr-FR;banque;;;;reg-courant;;;noun, fem;argent, batiment;art-fr-une
 meaning;بَيْت (مَسْكَن);;;;;;;;;;;
 word;ar:0;ar;بَيْت;مَسْكَن;;;reg-courant;freq-ultra;niv-a1;noun, mas;logement;
 word;ar:1;ar;بيت;مَسْكَن;;;reg-courant;freq-ultra;niv-a1;noun, mas;logement;
+word;ar:2;ar;مَنْزِل;;;;reg-courant;freq-ultra;niv-a1;noun, mas;logement;
+word;ar:3;ar;منزل;;;;reg-courant;freq-ultra;niv-a1;noun, mas;logement;
 word;fr:0;fr-FR;maison;;;;reg-courant;;;noun, fem;logement;art-fr-une
 meaning;بَيْرُوت;;;;;;;;;;;
 word;ar:0;ar;بَيْرُوت;;;;reg-courant;freq-freq;niv-a1;noun, noun-pro, fem;ville;
@@ -759,8 +763,10 @@ word;ar:0;ar;بِنَاء;;;;reg-courant;freq-tres;niv-b1;noun, mas, masdar;bati
 word;ar:1;ar;بناء;;;;reg-courant;freq-tres;niv-b1;noun, mas, masdar;batiment;
 word;fr:0;fr-FR;construction;;;;reg-courant;;;noun, fem;batiment;art-fr-une
 meaning;بِنْت;;;;;;;;;;;
-word;ar:0;ar;بِنْت;;;;reg-courant;freq-tres;niv-a1;noun, fem;famille;
-word;ar:1;ar;بنت;;;;reg-courant;freq-tres;niv-a1;noun, fem;famille;
+word;ar:0;ar;بِنْت;;{lang=fr-FR§sens général};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
+word;ar:1;ar;بنت;;{lang=fr-FR§sens général};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
+word;ar:2;ar;اِبْنَة;;{lang=fr-FR§par rapport aux parents};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
+word;ar:3;ar;ابنة;;{lang=fr-FR§par rapport aux parents};;reg-courant;freq-tres;niv-a1;noun, fem;famille;
 word;fr:0;fr-FR;fille;;;;reg-courant;;;noun, fem;famille;art-fr-une
 meaning;تَأَخَّرَ;;;;;;;;;;;
 word;ar:0;ar;تَأَخَّرَ;;;;reg-courant;freq-tres;niv-a2;verb, verb-intrans, verb-derived;temps;
@@ -954,7 +960,7 @@ word;fr:0;fr-FR;chameaux;;;;reg-courant;;;noun, mas, plur;animal;art-fr-des
 meaning;حَاسُوب;;;;;;;;;;;
 word;ar:0;ar;حَاسُوب;;;;reg-courant;freq-freq;niv-a2;noun, mas;objet;
 word;ar:1;ar;حاسوب;;;;reg-courant;freq-freq;niv-a2;noun, mas;objet;
-word;ar:4;ar;كَمْبْيُوتَر;;;;reg-courant;freq-freq;niv-a2;noun, mas, loanword;objet;
+word;ar:4;ar;كُمْبِيُوتَر;;;;reg-courant;freq-freq;niv-a2;noun, mas, loanword;objet;
 word;ar:3;ar;كمبيوتر;;;;reg-courant;freq-freq;niv-a2;noun, mas, loanword;objet;
 word;fr:0;fr-FR;ordinateur;;;;reg-courant;;;noun, mas;objet;art-fr-un
 meaning;حَال;;;;;;;;;;;
@@ -1179,6 +1185,12 @@ word;ar:0;ar;رَئِيس;;;;reg-courant;freq-tres;niv-a2;noun, mas;institution;
 word;ar:1;ar;رئيس;;;;reg-courant;freq-tres;niv-a2;noun, mas;institution;
 word;fr:0;fr-FR;président;;;;reg-courant;;;noun, mas;institution;art-fr-un
 word;fr:1;fr-FR;chef;dirigeant;;;reg-courant;;;noun, mas;institution;art-fr-un
+meaning;رَادْيُو;;;;;;;;;;;
+word;ar:0;ar;رَادْيُو;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;media, objet;
+word;ar:1;ar;راديو;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;media, objet;
+word;ar:2;ar;مِذْيَاع;;;;reg-courant;freq-freq;niv-b1;noun, mas;media, objet;
+word;ar:3;ar;مذياع;;;;reg-courant;freq-freq;niv-b1;noun, mas;media, objet;
+word;fr:0;fr-FR;radio;;;;reg-courant;;;noun, fem;media, objet;art-fr-une
 meaning;رَجَا;;;;;;;;;;;
 word;ar:0;ar;رَجَا;;;;reg-soutenu;freq-freq;niv-b1;verb, verb-trans;volonte;
 word;ar:1;ar;رجا;;;;reg-soutenu;freq-freq;niv-b1;verb, verb-trans;volonte;
@@ -1187,6 +1199,11 @@ meaning;رَجُل;;;;;;;;;;;
 word;ar:0;ar;رَجُل;;;;reg-courant;freq-ultra;niv-a1;noun, mas;personne;
 word;ar:1;ar;رجل;رَجُل;;;reg-courant;freq-ultra;niv-a1;noun, mas;personne;
 word;fr:0;fr-FR;homme;adulte;;;reg-courant;;;noun, mas;personne;art-fr-un
+meaning;رَخِيص;;;;;;;;;;;
+word;ar:0;ar;رَخِيص;;;;reg-courant;freq-freq;niv-a2;adj;argent, commerce;
+word;ar:1;ar;رخيص;;;;reg-courant;freq-freq;niv-a2;adj;argent, commerce;
+word;fr:0;fr-FR;bon marché;;;;reg-courant;;;adj;argent, commerce;
+word;fr:1;fr-FR;pas cher;;;;reg-courant;;;adj;argent, commerce;
 meaning;رَدَّ;;;;;;;;;;;
 word;ar:0;ar;رَدَّ;;;;reg-courant;freq-tres;niv-a2;verb, verb-trans;communication;
 word;ar:1;ar;رد;;;;reg-courant;freq-tres;niv-a2;verb, verb-trans;communication;
@@ -1378,8 +1395,8 @@ word;ar:0;ar;سُورِيَا;;;;reg-courant;freq-freq;niv-a1;noun, noun-pro, fe
 word;ar:1;ar;سوريا;;;;reg-courant;freq-freq;niv-a1;noun, noun-pro, fem;geographie;
 word;fr:0;fr-FR;Syrie;;;;reg-courant;;;noun, fem;geographie;
 meaning;سُوق;;;;;;;;;;;
-word;ar:0;ar;سُوق;;;;reg-courant;freq-tres;niv-a1;noun, fem;commerce, ville;
-word;ar:1;ar;سوق;;;;reg-courant;freq-tres;niv-a1;noun, fem;commerce, ville;
+word;ar:0;ar;سُوق;;;;reg-courant;freq-tres;niv-a1;noun, mas, fem;commerce, ville;
+word;ar:1;ar;سوق;;;;reg-courant;freq-tres;niv-a1;noun, mas, fem;commerce, ville;
 word;fr:0;fr-FR;marché;lieu de vente;;;reg-courant;;;noun, mas;commerce, ville;art-fr-un
 meaning;سُيُوف;;;;;;;;;;;
 word;ar:0;ar;سُيُوف;;{lang=fr-FR§pluriel};;reg-courant;;niv-b1;noun, mas, plur, plur-broken;objet;
@@ -1547,8 +1564,8 @@ word;ar:0;ar;طَبِيب;;;;reg-courant;freq-tres;niv-a1;noun, mas;metier, sant
 word;ar:1;ar;طبيب;;;;reg-courant;freq-tres;niv-a1;noun, mas;metier, sante;
 word;fr:0;fr-FR;médecin;;;;reg-courant;;;noun, mas;metier, sante;art-fr-un
 meaning;طَرِيق;;;;;;;;;;;
-word;ar:0;ar;طَرِيق;;;;reg-courant;freq-tres;niv-a1;noun, mas;transport;
-word;ar:1;ar;طريق;;;;reg-courant;freq-tres;niv-a1;noun, mas;transport;
+word;ar:0;ar;طَرِيق;;;;reg-courant;freq-tres;niv-a1;noun, mas, fem;transport;
+word;ar:1;ar;طريق;;;;reg-courant;freq-tres;niv-a1;noun, mas, fem;transport;
 word;fr:0;fr-FR;chemin;;;;reg-courant;;;noun, mas;transport;art-fr-un
 word;fr:1;fr-FR;route;;;;reg-courant;;;noun, fem;transport;art-fr-une
 meaning;طَعَام;;;;;;;;;;;
@@ -1684,6 +1701,8 @@ word;fr:0;fr-FR;sciences;;;;reg-courant;;;noun, fem, plur;ecole;art-fr-des
 meaning;عُمْر;;;;;;;;;;;
 word;ar:0;ar;عُمْر;;;;reg-courant;freq-tres;niv-a1;noun, mas;age-etat;
 word;ar:1;ar;عمر;;;;reg-courant;freq-tres;niv-a1;noun, mas;age-etat;
+word;ar:2;ar;سِنّ;;;;reg-courant;freq-tres;niv-a2;noun, fem;age-etat;
+word;ar:3;ar;سن;;;;reg-courant;freq-tres;niv-a2;noun, fem;age-etat;
 word;fr:0;fr-FR;âge;;;;reg-courant;;;noun, mas;age-etat;art-fr-un
 meaning;عُيُون;;;;;;;;;;;
 word;ar:0;ar;عُيُون;;{lang=fr-FR§pluriel};;reg-courant;;niv-a1;noun, fem, plur;corps;
@@ -1786,7 +1805,13 @@ word;fr:0;fr-FR;éléphant;;;;reg-courant;;;noun, mas;animal;art-fr-un
 meaning;فِيلْم;;;;;;;;;;;
 word;ar:0;ar;فِيلْم;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;art, media;
 word;ar:1;ar;فيلم;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;art, media;
+word;ar:2;ar;فِلْم;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;art, media;
+word;ar:3;ar;فلم;;;;reg-courant;freq-freq;niv-a1;noun, mas, loanword;art, media;
 word;fr:0;fr-FR;film;;;;reg-courant;;;noun, mas;art, media;art-fr-un
+meaning;قَابَلَ;;;;;;;;;;;
+word;ar:0;ar;قَابَلَ;;;;reg-courant;freq-tres;niv-a2;verb, verb-trans, verb-derived;relation;
+word;ar:1;ar;قابل;;;;reg-courant;freq-tres;niv-a2;verb, verb-trans, verb-derived;relation;
+word;fr:0;fr-FR;rencontrer;;;;reg-courant;;;verb, tense-inf;relation;
 meaning;قَادِم;;;;;;;;;;;
 word;ar:0;ar;قَادِم;;;;reg-courant;freq-tres;niv-a2;adj;moment;
 word;ar:1;ar;قادم;;;;reg-courant;freq-tres;niv-a2;adj;moment;
@@ -1837,9 +1862,9 @@ word;ar:0;ar;قَرْن;مِائَة سَنَة;;;reg-courant;freq-tres;niv-b1;n
 word;ar:1;ar;قرن;مِائَة سَنَة;;;reg-courant;freq-tres;niv-b1;noun, mas;temps;
 word;fr:0;fr-FR;siècle;;;;reg-courant;;;noun, mas;temps;art-fr-un
 meaning;قَطُّ;;;;;;;;;;;
-word;ar:0;ar;قَطُّ;;{lang=fr-FR§dans le passé, après une négation};;reg-courant;freq-freq;niv-b1;adv;frequence;
-word;ar:1;ar;قط;;{lang=fr-FR§dans le passé, après une négation};;reg-courant;freq-freq;niv-b1;adv;frequence;
-word;fr:0;fr-FR;jamais;;;;reg-courant;;;adv;frequence;
+word;ar:0;ar;قَطُّ;;{lang=fr-FR§dans le passé, après une négation};;reg-courant;freq-freq;niv-b1;adv;frequence-temps;
+word;ar:1;ar;قط;;{lang=fr-FR§dans le passé, après une négation};;reg-courant;freq-freq;niv-b1;adv;frequence-temps;
+word;fr:0;fr-FR;jamais;;;;reg-courant;;;adv;frequence-temps;
 meaning;قَلَم;;;;;;;;;;;
 word;ar:0;ar;قَلَم;;;;reg-courant;freq-tres;niv-a1;noun, mas;ecole, objet;
 word;ar:1;ar;قلم;;;;reg-courant;freq-tres;niv-a1;noun, mas;ecole, objet;
@@ -2160,13 +2185,13 @@ word;ar:0;ar;مَدْرَسَة;;;;reg-courant;freq-ultra;niv-a1;noun, fem;ecole
 word;ar:1;ar;مدرسة;;;;reg-courant;freq-ultra;niv-a1;noun, fem;ecole, batiment;
 word;fr:0;fr-FR;école;;;;reg-courant;;;noun, fem;ecole, batiment;art-fr-une
 meaning;مَرَّات;;;;;;;;;;;
-word;ar:0;ar;مَرَّات;;{lang=fr-FR§pluriel};;reg-courant;;niv-a1;noun, fem, plur;frequence;
-word;ar:1;ar;مرات;;{lang=fr-FR§pluriel};;reg-courant;;niv-a1;noun, fem, plur;frequence;
-word;fr:0;fr-FR;fois;;;;reg-courant;;;noun, fem, plur;frequence;art-fr-des
+word;ar:0;ar;مَرَّات;;{lang=fr-FR§pluriel};;reg-courant;;niv-a1;noun, fem, plur;frequence-temps;
+word;ar:1;ar;مرات;;{lang=fr-FR§pluriel};;reg-courant;;niv-a1;noun, fem, plur;frequence-temps;
+word;fr:0;fr-FR;fois;;;;reg-courant;;;noun, fem, plur;frequence-temps;art-fr-des
 meaning;مَرَّة;;;;;;;;;;;
-word;ar:0;ar;مَرَّة;;;;reg-courant;freq-ultra;niv-a1;noun, fem;frequence;
-word;ar:1;ar;مرة;;;;reg-courant;freq-ultra;niv-a1;noun, fem;frequence;
-word;fr:0;fr-FR;fois;;;;reg-courant;;;noun, fem;frequence;art-fr-une
+word;ar:0;ar;مَرَّة;;;;reg-courant;freq-ultra;niv-a1;noun, fem;frequence-temps;
+word;ar:1;ar;مرة;;;;reg-courant;freq-ultra;niv-a1;noun, fem;frequence-temps;
+word;fr:0;fr-FR;fois;;;;reg-courant;;;noun, fem;frequence-temps;art-fr-une
 meaning;مَرِيض;;;;;;;;;;;
 word;ar:0;ar;مَرِيض;;;;reg-courant;freq-tres;niv-a1;adj;sante;
 word;ar:1;ar;مريض;;;;reg-courant;freq-tres;niv-a1;adj;sante;

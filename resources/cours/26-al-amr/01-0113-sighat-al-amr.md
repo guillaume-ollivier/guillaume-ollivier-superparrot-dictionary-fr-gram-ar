@@ -15,4 +15,6 @@ lang: ar
 > _iftaḥi l-bāba, min faḍlika._
 > Ouvre la porte, s'il te plaît.
 
-**3** Cet alif ne porte pas de _hamza_ : on tape *اكتب*, *اجلس*. Après un mot, il ne se prononce pas : *وَاكْتُبْ* _wa-ktub_.
+**3** Cet alif ne porte pas de _hamza_ (sauf à la forme IV, §26.3) : on tape *اكتب*, *اجلس*. Après un mot, il ne se prononce pas : *وَاكْتُبْ* _wa-ktub_.
+
+**4** La même règle vaut pour les verbes dérivés des formes VII à X, toujours avec _i_ : *تَسْتَمِعُ* → *اِسْتَمِعْ* (écoute) (§29.4).

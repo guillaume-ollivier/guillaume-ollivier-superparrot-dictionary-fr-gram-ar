@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0156-1;_;title;;;fr-FR;Plus / moins + nom
+;;;;;ar-SA;أكثر وأقل
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Cette route est plus encombrée}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Elle est plus active que son frère}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§moins cher}
+;;answer;;;;???
+;4;question;;;;{?1§Je l'aime davantage}{type=affix§.}
+;;answer;;;;???

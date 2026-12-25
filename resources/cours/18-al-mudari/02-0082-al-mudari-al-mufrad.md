@@ -17,4 +17,6 @@ lang: ar
 > _hal tašrabīna l-qahwata?_
 > Bois-tu du café ? (à une femme)
 
+L'arabe n'a pas de partitif. « Du café » se rend par l'**article** quand on parle de la boisson en général (*أَشْرَبُ القَهْوَةَ*), par l'**indéfini** quand on pense à une quantité (*أَشْرَبُ قَهْوَةً*) ; pour une habitude, les deux conviennent.
+
 **2** Le complément suit le verbe, à l'accusatif : *أَكْتُبُ رِسَالَةً* (j'écris une lettre).

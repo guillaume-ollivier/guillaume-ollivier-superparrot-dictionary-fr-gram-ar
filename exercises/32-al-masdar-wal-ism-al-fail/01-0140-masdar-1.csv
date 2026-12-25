@@ -8,13 +8,13 @@
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§كتب}
 ;;answer;;;;{?1§كتابة}
-;2;question;;;;{?1§درس}
+;2;question;;;;{?1§درس}{type=clue§lang=fr-FR§les études}
 ;;answer;;;;{?1§دراسة}
 ;3;question;;;;{?1§خرج}
 ;;answer;;;;{?1§خروج}
 ;4;question;;;;{?1§دخل}
 ;;answer;;;;{?1§دخول}
-;5;question;;;;{?1§عمل}
-;;answer;;;;{?1§عمل}
-;6;question;;;;{?1§شرب}
-;;answer;;;;{?1§شرب}
+;5;question;;;;{?1§ذهب}
+;;answer;;;;{?1§ذهاب}
+;6;question;;;;{?1§جلس}
+;;answer;;;;{?1§جلوس}

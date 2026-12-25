@@ -1,8 +1,8 @@
 ﻿topic;item;attribute;section;index;locale;value
 0105-1;_;title;;;fr-FR;Former le subjonctif
 ;;;;;ar-SA;المضارع المنصوب
-;;wording;;;fr-FR;Mettez au subjonctif après {lang=ar-SA§أن}
-;;;;;ar-SA;انصب بأن
+;;wording;;;fr-FR;Donnez le subjonctif, précédé de {lang=ar-SA§أن}
+;;;;;ar-SA;اكتب المضارع المنصوب مسبوقًا بأن
 ;;categories;;;;niv-b1
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
@@ -18,3 +18,7 @@
 ;;answer;;;;{?1§{أن يكتبن|ان يكتبن}}
 ;6;question;;;;{?1§نذهب}
 ;;answer;;;;{?1§{أن نذهب|ان نذهب}}
+;7;question;;;;{?1§تذهبون}
+;;answer;;;;{?1§{أن تذهبوا|ان تذهبوا}}
+;8;question;;;;{?1§تكتبان}
+;;answer;;;;{?1§{أن تكتبا|ان تكتبا}}

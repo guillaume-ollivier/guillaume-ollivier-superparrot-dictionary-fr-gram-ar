@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0101-1;_;title;;;fr-FR;Inna + pronom
+;;;;;ar-SA;إن والضمير
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je sais que tu es occupé}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§parce qu'il est malade}
+;;answer;;;;???
+;3;question;;;;{?1§Elle est belle mais elle est fatiguée}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Il a dit qu'il était fatigué}{type=affix§.}
+;;answer;;;;???

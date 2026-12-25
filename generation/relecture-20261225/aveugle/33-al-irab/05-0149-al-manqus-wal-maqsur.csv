@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0149-1;_;title;;;fr-FR;Manqūṣ et maqṣūr
+;;;;;ar-SA;المنقوص والمقصور
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§un juge}
+;;answer;;;;???
+;2;question;;;;{?1§le juge}
+;;answer;;;;???
+;3;question;;;;{?1§le club}
+;;answer;;;;???
+;4;question;;;;{?1§J'ai vu un juge}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§l'hôpital}
+;;answer;;;;???

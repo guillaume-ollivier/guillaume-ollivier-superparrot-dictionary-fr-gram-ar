@@ -7,9 +7,9 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§une grande maison}
-;;answer;;;;{?1§بيت كبير}
+;;answer;;;;{?1§{بيت كبير|منزل كبير}}
 ;2;question;;;;{?1§la grande maison}
-;;answer;;;;{?1§البيت الكبير}
+;;answer;;;;{?1§{البيت الكبير|المنزل الكبير}}
 ;3;question;;;;{?1§une voiture neuve}
 ;;answer;;;;{?1§سيارة جديدة}
 ;4;question;;;;{?1§la voiture neuve}
@@ -17,6 +17,6 @@
 ;5;question;;;;{?1§la belle ville}
 ;;answer;;;;{?1§المدينة الجميلة}
 ;6;question;;;;{?1§un long chemin}
-;;answer;;;;{?1§طريق طويل}
+;;answer;;;;{?1§{طريق طويل|طريق طويلة}}
 ;7;question;;;;{?1§le petit garçon}
 ;;answer;;;;{?1§الولد الصغير}

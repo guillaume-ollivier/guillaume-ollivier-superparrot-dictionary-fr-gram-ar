@@ -1,0 +1,23 @@
+## §4.1  exercises/04-at-tahiyyat/01-0015-as-salam.csv
+  0015-1/3  Salut | مرحبا ⇒ أهلا   أهلا (nulle part)
+  0015-1/4  Bienvenue | أهلا وسهلا ⇒ اهلا   اهلا (nulle part)
+  0015-1/5  Au revoir | مع السلامة ⇒ إلى اللقاء   إلى (nulle part), اللقاء (nulle part)
+
+## §4.4  exercises/04-at-tahiyyat/04-0018-shukran-afwan.csv
+  0018-1/3  S'il te plaît | من فضلك ⇒ لو سمحت   لو (nulle part), سمحت (nulle part)
+  0018-1/4  Désolé | آسف ⇒ انا اسف   اسف (nulle part)
+  0018-1/5  Désolée | آسفة ⇒ انا اسفة   اسفة (nulle part)
+  0018-1/6  Un café, s'il vous plaît | قهوة، من فضلك ⇒ قهوة، لو سمحت   لو (nulle part), سمحت (nulle part)
+
+## §4.5  exercises/04-at-tahiyyat/05-0019-kayfa-haluk.csv
+  0019-1/2  Comment allez-vous | كيف حالكم ⇒ كيف حالكن   حالكن (nulle part)
+
+## §5.4  exercises/05-al-jumla-al-ismiyya/04-0023-al-jumla-al-ismiyya.csv
+  0023-1/4  Le marché est grand | السوق كبير ⇒ السوق كبيرة   كبيرة (nulle part)
+
+## §5.5  exercises/05-al-jumla-al-ismiyya/05-0024-al-mudhakkar-wal-muannath.csv
+  0024-1/3  Tu es étudiante | أنت طالبة ⇒ هل انت طالبة   انت (nulle part)
+  0024-1/3  Tu es étudiante | أنت طالبة ⇒ أأنت طالبة   أأنت (nulle part)
+
+## §6.1  exercises/06-al-jins/01-0025-ta-at-tanith.csv
+  0025-2/4  Le marché est grand | السوق كبير ⇒ السوق كبيرة   كبيرة (nulle part)

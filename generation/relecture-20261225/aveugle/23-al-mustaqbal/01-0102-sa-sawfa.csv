@@ -1,0 +1,31 @@
+topic;item;attribute;section;index;locale;value
+0102-1;_;title;;;fr-FR;Le futur
+;;;;;ar-SA;المستقبل
+;;wording;;;fr-FR;Mettez au futur avec {lang=ar-SA§سـ}
+;;;;;ar-SA;حوّل إلى المستقبل
+;;categories;;;;niv-a2
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§أكتب}
+;;answer;;;;???
+;2;question;;;;{?1§يذهب}
+;;answer;;;;???
+;3;question;;;;{?1§نسافر}
+;;answer;;;;???
+;4;question;;;;{?1§تخرجين}
+;;answer;;;;???
+;5;question;;;;{?1§يدرسون}
+;;answer;;;;???
+0102-2;_;title;;;fr-FR;Phrases au futur
+;;;;;ar-SA;جمل في المستقبل
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je t'écrirai une lettre}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Nous voyagerons l'été}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Il ira à l'école demain}{type=affix§.}
+;;answer;;;;???

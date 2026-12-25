@@ -1,0 +1,24 @@
+topic;item;attribute;section;index;locale;value
+0028-1;_;title;;;fr-FR;Masculin ou féminin ?
+;;;;;ar-SA;مذكر أم مؤنث؟
+;;wording;;;fr-FR;Écrivez {lang=ar-SA§« مذكر »} (masculin) ou {lang=ar-SA§« مؤنث »} (féminin)
+;;;;;ar-SA;مذكر أم مؤنث؟
+;;categories;;;;niv-b1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§صحراء}
+;;answer;;;;???
+;2;question;;;;{?1§خليفة}
+;;answer;;;;???
+;3;question;;;;{?1§ذكرى}
+;;answer;;;;???
+;4;question;;;;{?1§شمس}
+;;answer;;;;???
+;5;question;;;;{?1§كتاب}
+;;answer;;;;???
+;6;question;;;;{?1§سيارة}
+;;answer;;;;???
+;7;question;;;;{?1§يد}
+;;answer;;;;???
+;8;question;;;;{?1§بيت}
+;;answer;;;;???

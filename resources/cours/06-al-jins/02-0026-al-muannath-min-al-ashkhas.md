@@ -11,7 +11,7 @@ lang: ar
 | *طَبِيبٌ* _ṭabībun_ (médecin) | *طَبِيبَةٌ* _ṭabībatun_ |
 | *صَدِيقٌ* _ṣadīqun_ (ami) | *صَدِيقَةٌ* _ṣadīqatun_ (amie) |
 
-**2** Les noms de parenté ont souvent deux mots différents :
+**2** Les noms de parenté, et quelques autres noms de personnes, ont souvent deux mots différents :
 
 | masculin | féminin |
 | --- | --- |

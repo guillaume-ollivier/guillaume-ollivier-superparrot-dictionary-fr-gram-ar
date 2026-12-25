@@ -15,4 +15,4 @@ lang: ar
 
 **2** L'annexion rend aussi les noms composés : *غُرْفَةُ النَّوْمِ* (chambre à coucher, litt. « chambre du sommeil »), *كُرَةُ القَدَمِ* (football, « ballon du pied »).
 
-**3** Ordre inverse du français « de » ? Non : même ordre ! _Le livre de l'étudiant_ = *كِتَابُ الطَّالِبِ*. Seul « de » disparaît.
+**3** Ordre inverse du français « de » ? Non : même ordre ! _Le livre de l'étudiant_ = *كِتَابُ الطَّالِبِ*. Mais « de » disparaît, et le premier nom perd son article : _kitābu_, et non _al-kitābu_ (§11.2).

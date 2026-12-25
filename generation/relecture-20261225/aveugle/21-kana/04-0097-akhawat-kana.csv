@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0097-1;_;title;;;fr-FR;Les sœurs de kāna
+;;;;;ar-SA;أخوات كان
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Il est devenu médecin}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Il est encore petit}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Il fait de plus en plus froid}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Il travaille toujours à la banque}{type=affix§.}
+;;answer;;;;???

@@ -48,7 +48,7 @@ vetement;;fr;vêtement;x;x;;2026-09-02T00:00:00.000
 ;;en;clothing;;;;
 ;;pt;vestuário;;;;
 alimentation;;fr;alimentation;x;x;;2026-09-02T00:00:00.000
-;;en;food and drink;;;;
+;;en;food;;;;
 ;;pt;alimentação;;;;
 aliment;alimentation;fr;aliment;x;x;;2026-09-02T00:00:00.000
 ;;en;food item;;;;
@@ -107,7 +107,7 @@ saison;temps;fr;saison;x;x;;2026-09-02T00:00:00.000
 duree;temps;fr;durée;x;x;;2026-09-02T00:00:00.000
 ;;en;duration;;;;
 ;;pt;duração;;;;
-frequence;temps;fr;fréquence;x;x;;2026-09-02T00:00:00.000
+frequence-temps;temps;fr;fréquence;x;x;;2026-09-02T00:00:00.000
 ;;en;frequency;;;;
 ;;pt;frequência;;;;
 couleur;;fr;couleur;x;x;;2026-09-02T00:00:00.000

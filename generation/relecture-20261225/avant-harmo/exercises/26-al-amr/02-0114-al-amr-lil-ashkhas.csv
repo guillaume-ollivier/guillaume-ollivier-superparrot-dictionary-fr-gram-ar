@@ -1,0 +1,20 @@
+﻿topic;item;attribute;section;index;locale;value
+0114-1;_;title;;;fr-FR;L'impératif par personne
+;;;;;ar-SA;الأمر
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Écris}{type=affix§!}{type=clue§à une femme}
+;;answer;;;;{?1§اكتبي}{type=affix§!}
+;2;question;;;;{?1§Asseyez-vous}{type=affix§!}{type=clue§à des hommes}
+;;answer;;;;{?1§اجلسوا}{type=affix§!}
+;3;question;;;;{?1§Ouvrez les livres}{type=affix§!}{type=clue§à des hommes}
+;;answer;;;;{?1§افتحوا الكتب}{type=affix§!}
+;4;question;;;;{?1§Bois}{type=affix§!}{type=clue§à une femme}
+;;answer;;;;{?1§اشربي}{type=affix§!}
+;5;question;;;;{?1§Sortez}{type=affix§!}{type=clue§à des femmes}
+;;answer;;;;{?1§اخرجن}{type=affix§!}
+;6;question;;;;{?1§Écoutez}{type=affix§!}{type=clue§à deux personnes}
+;;answer;;;;{?1§{اسمعا|استمعا}}{type=affix§!}

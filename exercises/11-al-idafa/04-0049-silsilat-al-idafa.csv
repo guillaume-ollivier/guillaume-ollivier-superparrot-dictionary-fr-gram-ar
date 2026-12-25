@@ -7,7 +7,7 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§la clé de la porte de la maison}
-;;answer;;;;{?1§مفتاح باب البيت}
+;;answer;;;;{?1§{مفتاح باب البيت|مفتاح باب المنزل}}
 ;2;question;;;;{?1§le directeur de l'école de filles}
 ;;answer;;;;{?1§مدير مدرسة البنات}
 ;3;question;;;;{?1§la porte de la chambre de la fille}

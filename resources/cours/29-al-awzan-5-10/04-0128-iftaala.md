@@ -8,12 +8,13 @@ lang: ar
 | forme I | forme VIII |
 | --- | --- |
 | *جَمَعَ* (rassembler) | *اِجْتَمَعَ* (se réunir) |
-| *سَمِعَ* (entendre) | *اِسْتَمَعَ* (écouter attentivement) |
+| *سَمِعَ* (entendre) | *اِسْتَمَعَ إِلَى* ou *لِـ* (écouter attentivement) |
 | *نَظَرَ* (regarder) | *اِنْتَظَرَ* (attendre) |
 
 **2** Le _ت_ s'assimile après certaines consonnes :
-- après _ص ض ط ظ_, il devient _ط_ : *اِصْطَدَمَ* (heurter) ;
-- après _د ذ ز_, il devient _د_ : *اِزْدَحَمَ* (être encombré).
+- après _ص ض ط ظ_, il devient _ط_ : *اِصْطَدَمَ بِـ* (heurter) ;
+- après _د ز_ (et souvent _ذ_), il devient _د_ : *اِزْدَحَمَ* (être encombré) ;
+- une 1ʳᵉ consonne _و_ se fond avec lui en _تّ_ : *اِتَّصَلَ* (contacter).
 
 **3** Inaccompli : *يَجْتَمِعُ* _yaǧtamiʿu_.
 

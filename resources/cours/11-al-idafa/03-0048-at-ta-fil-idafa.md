@@ -13,6 +13,6 @@ lang: ar
 > _sayyāratu ʾabī_
 > la voiture de mon père
 
-**2** C'est la seule différence : l'écriture ne change pas (_ة_ reste _ة_).
+**2** C'est la seule différence : l'écriture ne change pas (_ة_ reste _ة_). Seuls un pronom suffixe (§12.3) et la terminaison du duel (§7.1) la font écrire _ت_.
 
-**3** Les expressions de temps et de lieu en annexion sont fréquentes : *صَبَاحَ يَوْمِ الأَحَدِ* (le dimanche matin), *وَسَطَ المَدِينَةِ* (le centre-ville).
+**3** Les expressions de temps et de lieu en annexion sont fréquentes : *صَبَاحَ يَوْمِ الأَحَدِ* (le dimanche matin), *وَسَطُ المَدِينَةِ* (le centre-ville).

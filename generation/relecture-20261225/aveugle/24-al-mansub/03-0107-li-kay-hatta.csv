@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0107-1;_;title;;;fr-FR;But
+;;;;;ar-SA;التعليل
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§pour étudier l'arabe}
+;;answer;;;;???
+;2;question;;;;{?1§Je suis venu pour étudier}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§jusqu'au soir}
+;;answer;;;;???
+;4;question;;;;{?1§Attends que le train arrive}{type=affix§.}
+;;answer;;;;???

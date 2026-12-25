@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0079-1;_;title;;;fr-FR;Verbe en tête
+;;;;;ar-SA;الجملة الفعلية
+;;wording;;;fr-FR;Traduisez en commençant par le verbe
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§L'étudiant a écrit la leçon}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Les étudiants sont allés au marché}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Les étudiantes sont sorties}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§La fille a bu le café}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Les hommes se sont assis}{type=affix§.}
+;;answer;;;;???

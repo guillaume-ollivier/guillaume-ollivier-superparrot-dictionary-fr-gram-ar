@@ -1,0 +1,22 @@
+topic;item;attribute;section;index;locale;value
+0026-1;_;title;;;fr-FR;Féminin des personnes
+;;;;;ar-SA;المؤنث
+;;wording;;;fr-FR;Donnez le féminin
+;;;;;ar-SA;اكتب المؤنث
+;;categories;;;;niv-a1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§معلم}
+;;answer;;;;???
+;2;question;;;;{?1§طبيب}
+;;answer;;;;???
+;3;question;;;;{?1§صديق}
+;;answer;;;;???
+;4;question;;;;{?1§أب}
+;;answer;;;;???
+;5;question;;;;{?1§أخ}
+;;answer;;;;???
+;6;question;;;;{?1§رجل}
+;;answer;;;;???
+;7;question;;;;{?1§ولد}
+;;answer;;;;???

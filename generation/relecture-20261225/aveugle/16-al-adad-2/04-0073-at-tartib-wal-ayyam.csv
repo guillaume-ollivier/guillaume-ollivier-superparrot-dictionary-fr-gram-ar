@@ -1,0 +1,37 @@
+topic;item;attribute;section;index;locale;value
+0073-1;_;title;;;fr-FR;Ordinaux
+;;;;;ar-SA;الأعداد الترتيبية
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§la première leçon}
+;;answer;;;;???
+;2;question;;;;{?1§la deuxième leçon}
+;;answer;;;;???
+;3;question;;;;{?1§la troisième année}
+;;answer;;;;???
+;4;question;;;;{?1§la première fois}
+;;answer;;;;???
+0073-2;_;title;;;fr-FR;Jours de la semaine
+;;;;;ar-SA;أيام الأسبوع
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§dimanche}
+;;answer;;;;???
+;2;question;;;;{?1§lundi}
+;;answer;;;;???
+;3;question;;;;{?1§mardi}
+;;answer;;;;???
+;4;question;;;;{?1§mercredi}
+;;answer;;;;???
+;5;question;;;;{?1§jeudi}
+;;answer;;;;???
+;6;question;;;;{?1§vendredi}
+;;answer;;;;???
+;7;question;;;;{?1§samedi}
+;;answer;;;;???

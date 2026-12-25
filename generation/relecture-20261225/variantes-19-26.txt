@@ -1,0 +1,23 @@
+## §23.3  exercises/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.csv
+  0104-1/2  Je serai à la maison | سأكون في البيت ⇒ سوف أكون في البيت   سوف (nulle part), أكون (nulle part)
+  0104-1/2  Je serai à la maison | سأكون في البيت ⇒ انا ساكون في البيت   ساكون (nulle part)
+  0104-1/2  Je serai à la maison | سأكون في البيت ⇒ أنا سوف أكون في البيت   سوف (nulle part), أكون (nulle part)
+
+## §24.3  exercises/24-al-mansub/03-0107-li-kay-hatta.csv
+  0107-1/2  Je suis venu pour étudier | جئت لأدرس ⇒ أتيت لأدرس   أتيت (nulle part)
+  0107-1/2  Je suis venu pour étudier | جئت لأدرس ⇒ أتيت كي أدرس   أتيت (nulle part), كي (nulle part), أدرس (nulle part)
+  0107-1/2  Je suis venu pour étudier | جئت لأدرس ⇒ أتيت لكي أدرس   أتيت (nulle part), لكي (nulle part), أدرس (nulle part)
+  0107-1/2  Je suis venu pour étudier | جئت لأدرس ⇒ أنا أتيت لأدرس   أتيت (nulle part)
+  0107-1/2  Je suis venu pour étudier | جئت لأدرس ⇒ أنا أتيت كي أدرس   أتيت (nulle part), كي (nulle part), أدرس (nulle part)
+  0107-1/2  Je suis venu pour étudier | جئت لأدرس ⇒ أنا أتيت لكي أدرس   أتيت (nulle part), لكي (nulle part), أدرس (nulle part)
+
+## §24.4  exercises/24-al-mansub/04-0108-an-wal-masdar.csv
+  0108-1/1  avant de sortir | قبل أن نخرج ⇒ قبل خروجنا   خروجنا (nulle part)
+  0108-1/4  avant son départ | قبل خروجه ⇒ قبل سفره   سفره (nulle part)
+
+## §26.2  exercises/26-al-amr/02-0114-al-amr-lil-ashkhas.csv
+  0114-1/6  Écoutez | اسمعا ⇒ استمعا   استمعا (nulle part)
+
+## §26.4  exercises/26-al-amr/04-0116-at-talab-al-muhadhdhab.csv
+  0116-1/1  Pourrais-tu ouvrir la fenêtre | هل يمكن أن تفتح النافذة ⇒ هل يمكنك أن تفتح النافذة   يمكنك (nulle part)
+  0116-1/1  Pourrais-tu ouvrir la fenêtre | هل يمكن أن تفتح النافذة ⇒ هل تستطيع أن تفتح النافذة   تستطيع (nulle part)

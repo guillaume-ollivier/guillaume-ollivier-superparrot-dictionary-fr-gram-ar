@@ -13,6 +13,6 @@ lang: ar
 > _ḍaḥika ḍaḥikan šadīdan._
 > Il a ri aux éclats.
 
-**2** Sans adjectif, il insiste : *رَفَضَ رَفْضًا* (il a refusé catégoriquement). Avec un nombre : *زُرْتُهُ زِيَارَتَيْنِ* (je lui ai rendu visite deux fois).
+**2** Sans adjectif, il insiste : *رَفَضَ رَفْضًا* (il a refusé catégoriquement) ; on dit plus souvent *رَفَضَ رَفْضًا قَاطِعًا* (litt. d'un refus tranchant). Avec un nombre : *زُرْتُهُ زِيَارَتَيْنِ* (je lui ai rendu visite deux fois).
 
 **3** Tournure très fréquente : *شُكْرًا* (merci) est un _mafʿūl muṭlaq_ d'un verbe sous-entendu (« je te remercie d'un remerciement »).

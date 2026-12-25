@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0060-1;_;title;;;fr-FR;Avoir
+;;;;;ar-SA;الملكية
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§J'ai une voiture}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Il a une maison}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§J'ai un frère}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§J'ai un stylo sur moi}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Nous avons un problème}{type=affix§.}
+;;answer;;;;???
+;6;question;;;;{?1§Elle a deux sœurs}{type=affix§.}
+;;answer;;;;???

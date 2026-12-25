@@ -3,7 +3,7 @@ lang: ar
 ---
 # Les verbes concaves : l'accompli
 
-**1** Quand la consonne **médiane** est _و_ ou _ي_, elle devient _ā_ à la 3ᵉ personne : *قَالَ* (dire, racine _q-w-l_), *بَاعَ* (vendre, _b-y-ʿ_), *نَامَ* (dormir, _n-w-m_).
+**1** Quand la consonne **médiane** est _و_ ou _ي_, elle devient _ā_ à la 3ᵉ personne (sauf au féminin pluriel, *قُلْنَ*) : *قَالَ* (dire, racine _q-w-l_), *بَاعَ* (vendre, _b-y-ʿ_), *نَامَ* (dormir, _n-w-m_).
 
 **2** Devant un suffixe consonantique (_-tu_, _-ta_, _-nā_…), le _ā_ devient voyelle **brève** :
 - _u_ pour les racines en _و_ : *قُلْتُ* (j'ai dit), *زُرْتُ* (j'ai visité) ;

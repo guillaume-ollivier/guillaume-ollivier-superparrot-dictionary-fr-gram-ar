@@ -7,13 +7,13 @@
 ;;answer_media;;;;touch
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§al-madīna (la ville)}
+;1;question;;;;{?1§al-madīna}{type=clue§la ville}
 ;;answer;;;;{?1§المدينة}
-;2;question;;;;{?1§aš-šāriʿ (la rue)}
+;2;question;;;;{?1§aš-šāriʿ}{type=clue§la rue}
 ;;answer;;;;{?1§الشارع}
-;3;question;;;;{?1§as-sūq al-kabīr (le grand marché)}
+;3;question;;;;{?1§as-sūq al-kabīr}{type=clue§le grand marché}
 ;;answer;;;;{?1§السوق الكبير}
-;4;question;;;;{?1§al-bint aṣ-ṣaġīra (la petite fille)}
+;4;question;;;;{?1§al-bint aṣ-ṣaġīra}{type=clue§la petite fille}
 ;;answer;;;;{?1§البنت الصغيرة}
-;5;question;;;;{?1§ad-dār al-ǧamīla (la belle demeure)}
+;5;question;;;;{?1§ad-dār al-ǧamīla}{type=clue§la belle demeure}
 ;;answer;;;;{?1§الدار الجميلة}

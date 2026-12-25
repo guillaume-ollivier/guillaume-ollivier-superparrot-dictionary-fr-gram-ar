@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0075-1;_;title;;;fr-FR;Il ou elle au passé
+;;;;;ar-SA;هو أو هي
+;;wording;;;fr-FR;Mettez à la 3ᵉ personne du féminin
+;;;;;ar-SA;حوّل إلى المؤنث
+;;categories;;;;niv-a1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§كتب}
+;;answer;;;;???
+;2;question;;;;{?1§ذهب}
+;;answer;;;;???
+;3;question;;;;{?1§شرب}
+;;answer;;;;???
+;4;question;;;;{?1§درس}
+;;answer;;;;???
+;5;question;;;;{?1§جلس}
+;;answer;;;;???
+;6;question;;;;{?1§خرج}
+;;answer;;;;???

@@ -3,7 +3,7 @@ lang: ar
 ---
 # Les voyelles longues
 
-**1** Les voyelles longues, elles, **s'écrivent toujours**, avec trois lettres :
+**1** Les voyelles longues, elles, **s'écrivent** dans le texte courant, avec trois lettres (exceptions : le _ā_ final noté _ى_, §2.5, et quelques mots très courants où l'alif n'est pas écrit, comme *هٰذَا* _hāḏā_, ceci, §10.1) :
 
 | voyelle | lettre | exemple |
 | --- | --- | --- |

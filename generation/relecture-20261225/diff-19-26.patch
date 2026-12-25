@@ -1,0 +1,768 @@
+diff -ruN generation/relecture-20261225/avant/cours/19-nafy-al-madi/02-0088-lam.md resources/cours/19-nafy-al-madi/02-0088-lam.md
+--- generation/relecture-20261225/avant/cours/19-nafy-al-madi/02-0088-lam.md	2026-11-10 17:15:49
++++ resources/cours/19-nafy-al-madi/02-0088-lam.md	2026-12-25 08:37:49
+@@ -5,7 +5,7 @@
+ 
+ **1** En arabe écrit, on nie le passé avec *لَمْ* _lam_ suivi de l'**inaccompli apocopé** (§25.1) — un inaccompli dont :
+ - la voyelle finale _-u_ devient _sukūn_ : *يَكْتُبُ* → *لَمْ يَكْتُبْ* ;
+-- les « formes à _n_ » perdent leur _n_ : *يَكْتُبُونَ* → *لَمْ يَكْتُبُوا* (avec alif muet), *تَكْتُبِينَ* → *لَمْ تَكْتُبِي*.
++- les « formes à _n_ » perdent leur _n_ : *يَكْتُبُونَ* → *لَمْ يَكْتُبُوا* (avec alif muet), *تَكْتُبِينَ* → *لَمْ تَكْتُبِي*, *يَكْتُبَانِ* → *لَمْ يَكْتُبَا*.
+ 
+ > *لَمْ أَفْهَمِ السُّؤَالَ.*
+ > _lam ʾafhami s-suʾāla._
+@@ -13,4 +13,4 @@
+ 
+ **2** Le sens est **passé**, bien que le verbe ait la forme du présent.
+ 
+-**3** Sans voyelles, *لم يكتب* ; seules les formes à _n_ changent à l'écrit : *لم يكتبوا*, *لم تكتبي*.
++**3** Sans voyelles, *لم يكتب* : pour un verbe régulier, seules les formes à _n_ changent à l'écrit (*لم يكتبوا*, *لم تكتبي*). Les verbes faibles perdent en plus leur voyelle longue, et cela se voit : *يَكُونُ* → *لَمْ يَكُنْ*, *يَقُولُ* → *لَمْ يَقُلْ* (§30.4), *يَنْسَى* → *لَمْ يَنْسَ* (§31.2).
+diff -ruN generation/relecture-20261225/avant/cours/19-nafy-al-madi/03-0089-lam-bad-qatt.md resources/cours/19-nafy-al-madi/03-0089-lam-bad-qatt.md
+--- generation/relecture-20261225/avant/cours/19-nafy-al-madi/03-0089-lam-bad-qatt.md	2026-11-10 17:15:49
++++ resources/cours/19-nafy-al-madi/03-0089-lam-bad-qatt.md	2026-12-25 08:37:49
+@@ -3,7 +3,7 @@
+ ---
+ # « Pas encore », « jamais »
+ 
+-**1** « Pas encore » : *لَمْ … بَعْدُ* ou *لَمَّا* + apocopé.
++**1** « Pas encore » : *لَمْ … بَعْدُ* ou *لَمَّا* + apocopé. *لَمْ … بَعْدُ* est la tournure courante ; *لَمَّا* « pas encore » est plus littéraire (ne la confondez pas avec *لَمَّا* + accompli, « lorsque »).
+ 
+ > *لَمْ يَصِلِ القِطَارُ بَعْدُ.*
+ > _lam yaṣili l-qiṭāru baʿdu._
+@@ -13,10 +13,10 @@
+ > _lammā yaṣil._
+ > Il n'est pas encore arrivé.
+ 
+-**2** « Jamais » (dans le passé) : *لَمْ … قَطُّ* ; « jamais » (futur ou général) : *أَبَدًا*.
++**2** « Jamais » dans le passé : *لَمْ … قَطُّ*, la tournure soignée ; l'usage moderne dit aussi *لَمْ … أَبَدًا*, admis par l'Académie de langue arabe du Caire mais moins soutenu. « Jamais » au futur : *لَنْ … أَبَدًا* (§23.2).
+ 
+ > *لَمْ أُسَافِرْ إِلَى مِصْرَ قَطُّ.*
+ > _lam ʾusāfir ʾilā miṣra qaṭṭu._
+ > Je ne suis jamais allé en Égypte.
+ 
+-**3** *بَعْدُ* seul (avec _u_) = « encore » ; *بَعْدَ* (avec _a_) = « après » (§38.4).
++**3** *بَعْدُ* sans complément (avec _u_) = « encore » dans une phrase négative ; *بَعْدَ* + nom (avec _a_) = « après » (§38.4). Sans voyelles, les deux s'écrivent _بعد_.
+diff -ruN generation/relecture-20261225/avant/exercises/19-nafy-al-madi/02-0088-lam.csv exercises/19-nafy-al-madi/02-0088-lam.csv
+--- generation/relecture-20261225/avant/exercises/19-nafy-al-madi/02-0088-lam.csv	2026-10-15 14:57:43
++++ exercises/19-nafy-al-madi/02-0088-lam.csv	2026-12-25 08:35:55
+@@ -6,17 +6,17 @@
+ ;;categories;;;;niv-a2
+ ;;question;1;;ar-SA;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§ما ذهبت (أنا)}
++;1;question;;;;{?1§ما ذهبت}{type=clue§أنا}
+ ;;answer;;;;{?1§{لم أذهب|لم اذهب}}
+-;2;question;;;;{?1§ما كتب (هو)}
++;2;question;;;;{?1§ما كتب}{type=clue§هو}
+ ;;answer;;;;{?1§لم يكتب}
+-;3;question;;;;{?1§ما فهمنا (نحن)}
++;3;question;;;;{?1§ما فهمنا}{type=clue§نحن}
+ ;;answer;;;;{?1§لم نفهم}
+-;4;question;;;;{?1§ما خرجوا (هم)}
++;4;question;;;;{?1§ما خرجوا}{type=clue§هم}
+ ;;answer;;;;{?1§لم يخرجوا}
+-;5;question;;;;{?1§ما شربت (أنتِ)}
++;5;question;;;;{?1§ما شربت}{type=clue§أنتِ}
+ ;;answer;;;;{?1§لم تشربي}
+-;6;question;;;;{?1§ما درستم (أنتم)}
++;6;question;;;;{?1§ما درستم}{type=clue§أنتم}
+ ;;answer;;;;{?1§لم تدرسوا}
+ 0088-2;_;title;;;fr-FR;Nier le passé
+ ;;;;;ar-SA;نفي الماضي
+@@ -26,8 +26,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je n'ai pas compris}{type=affix§.}
+-;;answer;;;;{?1§{لم أفهم|لم افهم}}{type=affix§.}
++;;answer;;;;{?1§{لم أفهم|لم افهم|أنا لم أفهم|انا لم افهم}}{type=affix§.}
+ ;2;question;;;;{?1§Il n'est pas sorti}{type=affix§.}
+-;;answer;;;;{?1§لم يخرج}{type=affix§.}
++;;answer;;;;{?1§{لم يخرج|هو لم يخرج}}{type=affix§.}
+ ;3;question;;;;{?1§Ils ne sont pas allés au marché}{type=affix§.}
+-;;answer;;;;{?1§{لم يذهبوا إلى السوق|لم يذهبوا الى السوق}}{type=affix§.}
++;;answer;;;;{?1§{لم يذهبوا إلى السوق|لم يذهبوا الى السوق|هم لم يذهبوا إلى السوق|هم لم يذهبوا الى السوق}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/19-nafy-al-madi/03-0089-lam-bad-qatt.csv exercises/19-nafy-al-madi/03-0089-lam-bad-qatt.csv
+--- generation/relecture-20261225/avant/exercises/19-nafy-al-madi/03-0089-lam-bad-qatt.csv	2026-10-11 20:48:31
++++ exercises/19-nafy-al-madi/03-0089-lam-bad-qatt.csv	2026-12-25 08:35:55
+@@ -1,16 +1,16 @@
+ ﻿topic;item;attribute;section;index;locale;value
+ 0089-1;_;title;;;fr-FR;Pas encore, jamais
+ ;;;;;ar-SA;لم بعد، قط
+-;;wording;;;fr-FR;Traduisez
+-;;;;;ar-SA;ترجم
++;;wording;;;fr-FR;Traduisez avec {lang=ar-SA§لم} ou {lang=ar-SA§لمّا}
++;;;;;ar-SA;ترجم بلم أو لمّا
+ ;;categories;;;;niv-b1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Le train n'est pas encore arrivé}{type=affix§.}
+-;;answer;;;;{?1§لم يصل القطار بعد}{type=affix§.}
++;;answer;;;;{?1§{لم يصل القطار بعد|القطار لم يصل بعد|لما يصل القطار|القطار لما يصل}}{type=affix§.}
+ ;2;question;;;;{?1§Il n'est pas encore sorti}{type=affix§.}
+-;;answer;;;;{?1§لم يخرج بعد}{type=affix§.}
++;;answer;;;;{?1§{لم يخرج بعد|هو لم يخرج بعد|لما يخرج|هو لما يخرج}}{type=affix§.}
+ ;3;question;;;;{?1§Je n'ai jamais voyagé en Égypte}{type=affix§.}
+-;;answer;;;;{?1§{لم أسافر إلى مصر قط|لم اسافر الى مصر قط}}{type=affix§.}
++;;answer;;;;{?1§{لم أسافر إلى مصر قط|لم اسافر الى مصر قط|أنا لم أسافر إلى مصر قط|انا لم اسافر الى مصر قط|لم أسافر إلى مصر أبدا|لم اسافر الى مصر ابدا|أنا لم أسافر إلى مصر أبدا|انا لم اسافر الى مصر ابدا}}{type=affix§.}
+ ;4;question;;;;{?1§Nous n'avons pas encore compris}{type=affix§.}
+-;;answer;;;;{?1§لم نفهم بعد}{type=affix§.}
++;;answer;;;;{?1§{لم نفهم بعد|نحن لم نفهم بعد|لما نفهم|نحن لما نفهم}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/20-nafy-al-hadir/02-0091-laysa.md resources/cours/20-nafy-al-hadir/02-0091-laysa.md
+--- generation/relecture-20261225/avant/cours/20-nafy-al-hadir/02-0091-laysa.md	2026-11-10 17:15:49
++++ resources/cours/20-nafy-al-hadir/02-0091-laysa.md	2026-12-25 08:37:49
+@@ -13,7 +13,7 @@
+ | *هُوَ* | *لَيْسَ* | *هُمْ* | *لَيْسُوا* |
+ | *هِيَ* | *لَيْسَتْ* | *هُنَّ* | *لَسْنَ* |
+ 
+-**2** Le _y_ disparaît quand une consonne suit : *لَيْسَ* mais *لَسْتُ*.
++**2** Le _y_ disparaît devant une terminaison qui commence par une consonne : *لَسْتُ*, *لَسْنَا*, *لَسْنَ* ; il reste devant _-a_, _-at_, _-ū_ : *لَيْسَ*, *لَيْسَتْ*, *لَيْسُوا*.
+ 
+ > *لَسْتُ طَبِيبًا.*
+ > _lastu ṭabīban._
+diff -ruN generation/relecture-20261225/avant/cours/20-nafy-al-hadir/04-0093-ghayr-la-nafiya.md resources/cours/20-nafy-al-hadir/04-0093-ghayr-la-nafiya.md
+--- generation/relecture-20261225/avant/cours/20-nafy-al-hadir/04-0093-ghayr-la-nafiya.md	2026-11-10 17:15:49
++++ resources/cours/20-nafy-al-hadir/04-0093-ghayr-la-nafiya.md	2026-12-25 08:37:49
+@@ -11,7 +11,7 @@
+ | *غَيْرُ صَحِيحٍ* | inexact |
+ | *غَيْرُ عَرَبِيٍّ* | non arabe |
+ 
+-**2** *لَا* + nom **sans _tanwīn_**, à l'accusatif = « aucun, pas de » (négation absolue) :
++**2** *لَا* + nom indéfini **sans _tanwīn_**, à l'accusatif = « aucun, pas de » (négation absolue) :
+ 
+ > *لَا شَكَّ فِي ذٰلِكَ.*
+ > _lā šakka fī ḏālika._
+diff -ruN generation/relecture-20261225/avant/exercises/20-nafy-al-hadir/01-0090-la-al-mudari.csv exercises/20-nafy-al-hadir/01-0090-la-al-mudari.csv
+--- generation/relecture-20261225/avant/exercises/20-nafy-al-hadir/01-0090-la-al-mudari.csv	2026-10-11 20:48:31
++++ exercises/20-nafy-al-hadir/01-0090-la-al-mudari.csv	2026-12-25 08:35:55
+@@ -7,12 +7,12 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je ne sais pas}{type=affix§.}
+-;;answer;;;;{?1§{لا أعرف|لا اعرف}}{type=affix§.}
++;;answer;;;;{?1§{لا أعرف|لا اعرف|أنا لا أعرف|انا لا اعرف}}{type=affix§.}
+ ;2;question;;;;{?1§Il ne boit pas de café}{type=affix§.}
+-;;answer;;;;{?1§لا يشرب القهوة}{type=affix§.}
++;;answer;;;;{?1§{لا يشرب القهوة|هو لا يشرب القهوة}}{type=affix§.}
+ ;3;question;;;;{?1§Nous ne comprenons pas}{type=affix§.}
+-;;answer;;;;{?1§لا نفهم}{type=affix§.}
++;;answer;;;;{?1§{لا نفهم|نحن لا نفهم}}{type=affix§.}
+ ;4;question;;;;{?1§Elles ne sortent pas}{type=affix§.}
+-;;answer;;;;{?1§لا يخرجن}{type=affix§.}
+-;5;question;;;;{?1§Tu ne joues pas}{type=affix§?}
+-;;answer;;;;{?1§{ألا تلعب|الا تلعب|لا تلعب}}{type=affix§؟}
++;;answer;;;;{?1§{لا يخرجن|هن لا يخرجن}}{type=affix§.}
++;5;question;;;;{?1§Tu ne joues pas}{type=affix§?}{type=clue§à un homme}
++;;answer;;;;{?1§{ألا تلعب|الا تلعب|لا تلعب|أنت لا تلعب|انت لا تلعب}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/20-nafy-al-hadir/03-0092-khabar-laysa.csv exercises/20-nafy-al-hadir/03-0092-khabar-laysa.csv
+--- generation/relecture-20261225/avant/exercises/20-nafy-al-hadir/03-0092-khabar-laysa.csv	2026-10-11 20:48:31
++++ exercises/20-nafy-al-hadir/03-0092-khabar-laysa.csv	2026-12-25 08:35:55
+@@ -7,12 +7,12 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je ne suis pas médecin}{type=affix§.}
+-;;answer;;;;{?1§لست طبيبا}{type=affix§.}
++;;answer;;;;{?1§{لست طبيبا|أنا لست طبيبا|انا لست طبيبا|لست بطبيب|أنا لست بطبيب|انا لست بطبيب}}{type=affix§.}
+ ;2;question;;;;{?1§La maison n'est pas grande}{type=affix§.}
+-;;answer;;;;{?1§{ليس البيت كبيرا|البيت ليس كبيرا}}{type=affix§.}
++;;answer;;;;{?1§{ليس البيت كبيرا|البيت ليس كبيرا|ليس البيت بكبير|البيت ليس بكبير}}{type=affix§.}
+ ;3;question;;;;{?1§Elle n'est pas fatiguée}{type=affix§.}
+-;;answer;;;;{?1§ليست متعبة}{type=affix§.}
++;;answer;;;;{?1§{ليست متعبة|هي ليست متعبة|ليست بمتعبة|هي ليست بمتعبة}}{type=affix§.}
+ ;4;question;;;;{?1§Je n'ai pas le temps}{type=affix§.}
+ ;;answer;;;;{?1§ليس عندي وقت}{type=affix§.}
+ ;5;question;;;;{?1§Ils ne sont pas étudiants}{type=affix§.}
+-;;answer;;;;{?1§ليسوا طلابا}{type=affix§.}
++;;answer;;;;{?1§{ليسوا طلابا|هم ليسوا طلابا|ليسوا بطلاب|هم ليسوا بطلاب}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/21-kana/01-0094-kana.md resources/cours/21-kana/01-0094-kana.md
+--- generation/relecture-20261225/avant/cours/21-kana/01-0094-kana.md	2026-11-10 17:15:49
++++ resources/cours/21-kana/01-0094-kana.md	2026-12-25 08:37:49
+@@ -3,7 +3,7 @@
+ ---
+ # _Kāna_ : « être » au passé
+ 
+-**1** La phrase nominale n'a pas de verbe au présent, mais au passé on emploie *كَانَ* _kāna_ (il était, il a été). Son _ā_ devient _u_ bref quand une consonne suit (verbe « concave ») (§30.2) :
++**1** La phrase nominale n'a pas de verbe au présent, mais au passé on emploie *كَانَ* _kāna_ (il était, il a été). Son _ā_ devient _u_ bref devant une terminaison qui commence par une consonne (*كُنْتُ*, *كُنَّا*, *كُنَّ*), mais reste devant _-a_, _-at_, _-ū_ (*كَانَ*, *كَانَتْ*, *كَانُوا*) : c'est un verbe « concave » (§30.2).
+ 
+ | pronom | forme | pronom | forme |
+ | --- | --- | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/21-kana/02-0095-khabar-kana.md resources/cours/21-kana/02-0095-khabar-kana.md
+--- generation/relecture-20261225/avant/cours/21-kana/02-0095-khabar-kana.md	2026-11-10 17:15:49
++++ resources/cours/21-kana/02-0095-khabar-kana.md	2026-12-25 08:37:49
+@@ -16,4 +16,6 @@
+ 
+ **2** Un attribut prépositionnel ne change pas : *كَانَ فِي البَيْتِ*.
+ 
+-**3** Au passé, « avoir » : *كَانَ عِنْدِي* (j'avais) ; la négation : *لَمْ يَكُنْ* (il n'était pas).
++**3** Au passé, « avoir » : *كَانَ عِنْدِي* (j'avais). *كَانَ* s'accorde avec la chose possédée, qui est le sujet : *كَانَتْ عِنْدِي سَيَّارَةٌ* (j'avais une voiture) ; le masculin *كَانَ عِنْدِي سَيَّارَةٌ* est admis, le sujet (un nom de chose) étant séparé du verbe.
++
++**4** La négation : *لَمْ يَكُنْ* (il n'était pas) — *يَكُونُ* perd son _ū_ à l'apocopé (§19.2) : *لَمْ يَكُنِ الجَوُّ جَمِيلًا* (il ne faisait pas beau).
+diff -ruN generation/relecture-20261225/avant/cours/21-kana/04-0097-akhawat-kana.md resources/cours/21-kana/04-0097-akhawat-kana.md
+--- generation/relecture-20261225/avant/cours/21-kana/04-0097-akhawat-kana.md	2026-11-10 17:15:49
++++ resources/cours/21-kana/04-0097-akhawat-kana.md	2026-12-25 08:37:49
+@@ -13,7 +13,9 @@
+ | *ظَلَّ* | rester | *ظَلَّ صَامِتًا* (il est resté silencieux) |
+ | *لَيْسَ* | ne pas être | (§20.2) |
+ 
+-**2** *مَا زَالَ* / *لَا يَزَالُ* « toujours, encore » se construit aussi avec un inaccompli :
++*صَارَ* et *أَصْبَحَ* s'emploient indifféremment au sens de « devenir ».
++
++**2** *مَا زَالَ* et *لَا يَزَالُ*, équivalents, « toujours, encore », se construisent aussi avec un inaccompli :
+ 
+ > *مَا زَالَ يَعْمَلُ فِي البَنْكِ.*
+ > _mā zāla yaʿmalu fī l-banki._
+diff -ruN generation/relecture-20261225/avant/exercises/21-kana/01-0094-kana.csv exercises/21-kana/01-0094-kana.csv
+--- generation/relecture-20261225/avant/exercises/21-kana/01-0094-kana.csv	2026-10-15 14:57:43
++++ exercises/21-kana/01-0094-kana.csv	2026-12-25 08:35:55
+@@ -26,8 +26,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§J'étais à la maison}{type=affix§.}
+-;;answer;;;;{?1§كنت في البيت}{type=affix§.}
++;;answer;;;;{?1§{كنت في البيت|أنا كنت في البيت|انا كنت في البيت}}{type=affix§.}
+ ;2;question;;;;{?1§Nous étions au marché}{type=affix§.}
+-;;answer;;;;{?1§كنا في السوق}{type=affix§.}
++;;answer;;;;{?1§{كنا في السوق|نحن كنا في السوق}}{type=affix§.}
+ ;3;question;;;;{?1§Où étais-tu}{type=affix§?}
+ ;;answer;;;;{?1§{أين كنت|اين كنت}}{type=affix§؟}
+diff -ruN generation/relecture-20261225/avant/exercises/21-kana/02-0095-khabar-kana.csv exercises/21-kana/02-0095-khabar-kana.csv
+--- generation/relecture-20261225/avant/exercises/21-kana/02-0095-khabar-kana.csv	2026-10-11 20:48:31
++++ exercises/21-kana/02-0095-khabar-kana.csv	2026-12-25 08:35:55
+@@ -7,12 +7,12 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Le temps était beau}{type=affix§.}
+-;;answer;;;;{?1§كان الجو جميلا}{type=affix§.}
++;;answer;;;;{?1§{كان الجو جميلا|كان الطقس جميلا|الجو كان جميلا|الطقس كان جميلا}}{type=affix§.}
+ ;2;question;;;;{?1§Il était médecin}{type=affix§.}
+-;;answer;;;;{?1§كان طبيبا}{type=affix§.}
++;;answer;;;;{?1§{كان طبيبا|هو كان طبيبا}}{type=affix§.}
+ ;3;question;;;;{?1§La ville était petite}{type=affix§.}
+-;;answer;;;;{?1§كانت المدينة صغيرة}{type=affix§.}
++;;answer;;;;{?1§{كانت المدينة صغيرة|المدينة كانت صغيرة}}{type=affix§.}
+ ;4;question;;;;{?1§J'avais une voiture}{type=affix§.}
+-;;answer;;;;{?1§{كان عندي سيارة|كانت عندي سيارة}}{type=affix§.}
++;;answer;;;;{?1§{كانت عندي سيارة|كان عندي سيارة}}{type=affix§.}
+ ;5;question;;;;{?1§Ils étaient fatigués}{type=affix§.}
+-;;answer;;;;{?1§كانوا متعبين}{type=affix§.}
++;;answer;;;;{?1§{كانوا متعبين|هم كانوا متعبين}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/21-kana/03-0096-kana-yafal.csv exercises/21-kana/03-0096-kana-yafal.csv
+--- generation/relecture-20261225/avant/exercises/21-kana/03-0096-kana-yafal.csv	2026-10-11 20:48:31
++++ exercises/21-kana/03-0096-kana-yafal.csv	2026-12-25 08:35:55
+@@ -7,12 +7,12 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Il étudiait}{type=affix§.}
+-;;answer;;;;{?1§كان يدرس}{type=affix§.}
++;;answer;;;;{?1§{كان يدرس|هو كان يدرس}}{type=affix§.}
+ ;2;question;;;;{?1§J'écrivais}{type=affix§.}
+-;;answer;;;;{?1§{كنت أكتب|كنت اكتب}}{type=affix§.}
++;;answer;;;;{?1§{كنت أكتب|كنت اكتب|أنا كنت أكتب|انا كنت اكتب}}{type=affix§.}
+ ;3;question;;;;{?1§Nous jouions tous les jours}{type=affix§.}
+-;;answer;;;;{?1§كنا نلعب كل يوم}{type=affix§.}
++;;answer;;;;{?1§{كنا نلعب كل يوم|نحن كنا نلعب كل يوم}}{type=affix§.}
+ ;4;question;;;;{?1§Elle buvait du thé}{type=affix§.}
+-;;answer;;;;{?1§كانت تشرب الشاي}{type=affix§.}
++;;answer;;;;{?1§{كانت تشرب الشاي|هي كانت تشرب الشاي}}{type=affix§.}
+ ;5;question;;;;{?1§Il était sorti}{type=affix§.}
+-;;answer;;;;{?1§كان قد خرج}{type=affix§.}
++;;answer;;;;{?1§{كان قد خرج|هو كان قد خرج}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/21-kana/04-0097-akhawat-kana.csv exercises/21-kana/04-0097-akhawat-kana.csv
+--- generation/relecture-20261225/avant/exercises/21-kana/04-0097-akhawat-kana.csv	2026-10-11 20:48:31
++++ exercises/21-kana/04-0097-akhawat-kana.csv	2026-12-25 08:35:55
+@@ -7,10 +7,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Il est devenu médecin}{type=affix§.}
+-;;answer;;;;{?1§{أصبح طبيبا|اصبح طبيبا|صار طبيبا}}{type=affix§.}
++;;answer;;;;{?1§{أصبح طبيبا|اصبح طبيبا|صار طبيبا|هو أصبح طبيبا|هو اصبح طبيبا|هو صار طبيبا}}{type=affix§.}
+ ;2;question;;;;{?1§Il est encore petit}{type=affix§.}
+-;;answer;;;;{?1§{ما زال صغيرا|لا يزال صغيرا}}{type=affix§.}
+-;3;question;;;;{?1§Il fait de plus en plus froid}{type=affix§.}
+-;;answer;;;;{?1§صار الجو باردا}{type=affix§.}
++;;answer;;;;{?1§{ما زال صغيرا|لا يزال صغيرا|هو ما زال صغيرا|هو لا يزال صغيرا}}{type=affix§.}
++;3;question;;;;{?1§Le temps est devenu froid}{type=affix§.}
++;;answer;;;;{?1§{صار الجو باردا|أصبح الجو باردا|اصبح الجو باردا|صار الطقس باردا|أصبح الطقس باردا|اصبح الطقس باردا|الجو صار باردا|الجو أصبح باردا|الجو اصبح باردا|الطقس صار باردا|الطقس أصبح باردا|الطقس اصبح باردا}}{type=affix§.}
+ ;4;question;;;;{?1§Il travaille toujours à la banque}{type=affix§.}
+-;;answer;;;;{?1§{ما زال يعمل في البنك|لا يزال يعمل في البنك}}{type=affix§.}
++;;answer;;;;{?1§{ما زال يعمل في البنك|لا يزال يعمل في البنك|هو ما زال يعمل في البنك|هو لا يزال يعمل في البنك}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/22-inna/01-0098-inna.md resources/cours/22-inna/01-0098-inna.md
+--- generation/relecture-20261225/avant/cours/22-inna/01-0098-inna.md	2026-11-10 17:15:49
++++ resources/cours/22-inna/01-0098-inna.md	2026-12-25 08:37:49
+@@ -17,3 +17,5 @@
+ **2** Dans la presse, *إِنَّ* n'a souvent plus de valeur d'insistance : il introduit simplement la phrase, surtout après *قَالَ* (§22.2).
+ 
+ **3** Un sujet indéfini suit l'attribut prépositionnel : *إِنَّ فِي البَيْتِ رَجُلًا* (il y a un homme dans la maison).
++
++**4** Sans voyelles, le cas du sujet ne se voit qu'avec un nom indéfini (alif du _tanwīn_ : *رَجُلًا*), un duel ou un pluriel masculin sain (§7.1, §7.2) : *إِنَّ المُعَلِّمِينَ فِي المَدْرَسَةِ*, *إِنَّ الطَّالِبَيْنِ مُجْتَهِدَانِ*.
+diff -ruN generation/relecture-20261225/avant/cours/22-inna/02-0099-anna.md resources/cours/22-inna/02-0099-anna.md
+--- generation/relecture-20261225/avant/cours/22-inna/02-0099-anna.md	2026-11-10 17:15:49
++++ resources/cours/22-inna/02-0099-anna.md	2026-12-25 08:37:49
+@@ -15,4 +15,6 @@
+ > _qāla ʾinna ṭ-ṭaqsa ǧamīlun._
+ > Il a dit qu'il faisait beau.
+ 
++L'arabe garde le temps des paroles rapportées : *جَمِيلٌ* se traduit ici « il faisait beau ». *كَانَ* ne s'emploie que si le fait était déjà passé quand il parlait : *قَالَ إِنَّ الطَّقْسَ كَانَ جَمِيلًا* (il a dit qu'il avait fait beau).
++
+ **3** Ne confondez pas *أَنَّ* (+ nom) et *أَنْ* (+ verbe au subjonctif) (§24.2).
+diff -ruN generation/relecture-20261225/avant/cours/22-inna/03-0100-lakinna-laalla.md resources/cours/22-inna/03-0100-lakinna-laalla.md
+--- generation/relecture-20261225/avant/cours/22-inna/03-0100-lakinna-laalla.md	2026-11-10 17:15:49
++++ resources/cours/22-inna/03-0100-lakinna-laalla.md	2026-12-25 08:37:49
+@@ -12,7 +12,7 @@
+ | *كَأَنَّ* _kaʾanna_ | comme si | *كَأَنَّ الأَرْضَ بَحْرٌ* |
+ | *لَيْتَ* _layta_ | si seulement | *لَيْتَ الشَّبَابَ يَعُودُ* |
+ 
+-**2** *لٰكِنْ* _lākin_ (sans _šadda_) se construit sans changement de cas : *لٰكِنِ الحَدِيقَةُ جَمِيلَةٌ*. Sans voyelles, les deux s'écrivent *لكن* (le premier alif n'est jamais écrit).
++**2** *لٰكِنْ* _lākin_ (sans _šadda_) se construit sans changement de cas : *لٰكِنِ الحَدِيقَةُ جَمِيلَةٌ*. *لٰكِنَّ* veut un nom ou un pronom suffixe après lui (*لٰكِنَّهَا*, §22.4) ; devant un verbe, on emploie *لٰكِنْ* : *لٰكِنْ لَمْ يَأْتِ* (mais il n'est pas venu). Sans voyelles, les deux s'écrivent *لكن* (le premier alif n'est jamais écrit). Tous deux sont très souvent précédés de *وَ* : *وَلٰكِنَّ*, *وَلٰكِنْ* (_ولكن_).
+ 
+ > *لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا.*
+ > _layta š-šabāba yaʿūdu yawman._
+diff -ruN generation/relecture-20261225/avant/cours/22-inna/04-0101-inna-mal-damair.md resources/cours/22-inna/04-0101-inna-mal-damair.md
+--- generation/relecture-20261225/avant/cours/22-inna/04-0101-inna-mal-damair.md	2026-11-10 17:15:49
++++ resources/cours/22-inna/04-0101-inna-mal-damair.md	2026-12-25 08:37:49
+@@ -13,8 +13,10 @@
+ | *لٰكِنَّهَا* | mais elle |
+ | *لِأَنَّهُ* | parce qu'il |
+ 
++*إِنَّنِي* et *إِنِّي* sont équivalents ; de même *أَنَّنِي* / *أَنِّي*, *لٰكِنَّنِي* / *لٰكِنِّي*.
++
+ > *أَعْرِفُ أَنَّكَ مَشْغُولٌ.*
+ > _ʾaʿrifu ʾannaka mašġūlun._
+ > Je sais que tu es occupé.
+ 
+-**2** Devant un verbe, on insère le pronom « de la situation » *ـهُ* : *إِنَّهُ يَعْمَلُ* (il travaille, certes) ; *لِأَنَّهُ لَمْ يَأْتِ* (parce qu'il n'est pas venu).
++**2** Ces particules ne se placent pas directement devant un verbe : on leur suffixe le pronom du sujet, *إِنَّهُ يَعْمَلُ* (il travaille, certes), *لِأَنَّهُ لَمْ يَأْتِ* (parce qu'il n'est pas venu). Quand le sujet n'est pas une personne déjà nommée, on suffixe *ـهُ*, pronom « de la situation » (_ḍamīr aš-šaʾn_) : *لِأَنَّهُ لَمْ يَأْتِ أَحَدٌ* (parce que personne n'est venu).
+diff -ruN generation/relecture-20261225/avant/exercises/22-inna/01-0098-inna.csv exercises/22-inna/01-0098-inna.csv
+--- generation/relecture-20261225/avant/exercises/22-inna/01-0098-inna.csv	2026-10-15 14:57:43
++++ exercises/22-inna/01-0098-inna.csv	2026-12-25 08:35:55
+@@ -14,3 +14,7 @@
+ ;;answer;;;;{?1§{إن الطالب مجتهد|ان الطالب مجتهد}}{type=affix§.}
+ ;4;question;;;;{?1§في البيت رجل}{type=affix§.}
+ ;;answer;;;;{?1§{إن في البيت رجلا|ان في البيت رجلا}}{type=affix§.}
++;5;question;;;;{?1§المعلمون في المدرسة}{type=affix§.}
++;;answer;;;;{?1§{إن المعلمين في المدرسة|ان المعلمين في المدرسة}}{type=affix§.}
++;6;question;;;;{?1§الطالبان مجتهدان}{type=affix§.}
++;;answer;;;;{?1§{إن الطالبين مجتهدان|ان الطالبين مجتهدان}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/22-inna/02-0099-anna.csv exercises/22-inna/02-0099-anna.csv
+--- generation/relecture-20261225/avant/exercises/22-inna/02-0099-anna.csv	2026-10-11 20:48:31
++++ exercises/22-inna/02-0099-anna.csv	2026-12-25 08:35:55
+@@ -7,8 +7,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je sais que l'examen est difficile}{type=affix§.}
+-;;answer;;;;{?1§{أعرف أن الامتحان صعب|اعرف ان الامتحان صعب}}{type=affix§.}
++;;answer;;;;{?1§{أعرف أن الامتحان صعب|اعرف ان الامتحان صعب|أنا أعرف أن الامتحان صعب|انا اعرف ان الامتحان صعب}}{type=affix§.}
+ ;2;question;;;;{?1§Il a dit que la ville était belle}{type=affix§.}
+-;;answer;;;;{?1§{قال إن المدينة جميلة|قال ان المدينة جميلة}}{type=affix§.}
++;;answer;;;;{?1§{قال إن المدينة جميلة|قال ان المدينة جميلة|قال إن المدينة كانت جميلة|قال ان المدينة كانت جميلة|هو قال إن المدينة جميلة|هو قال ان المدينة جميلة|هو قال إن المدينة كانت جميلة|هو قال ان المدينة كانت جميلة}}{type=affix§.}
+ ;3;question;;;;{?1§Je sais que la maison est grande}{type=affix§.}
+-;;answer;;;;{?1§{أعرف أن البيت كبير|اعرف ان البيت كبير}}{type=affix§.}
++;;answer;;;;{?1§{أعرف أن البيت كبير|اعرف ان البيت كبير|أنا أعرف أن البيت كبير|انا اعرف ان البيت كبير}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/22-inna/03-0100-lakinna-laalla.csv exercises/22-inna/03-0100-lakinna-laalla.csv
+--- generation/relecture-20261225/avant/exercises/22-inna/03-0100-lakinna-laalla.csv	2026-10-11 20:48:31
++++ exercises/22-inna/03-0100-lakinna-laalla.csv	2026-12-25 08:35:55
+@@ -9,6 +9,6 @@
+ ;1;question;;;;{?1§Peut-être que le directeur est occupé}{type=affix§.}
+ ;;answer;;;;{?1§لعل المدير مشغول}{type=affix§.}
+ ;2;question;;;;{?1§La maison est vieille mais le jardin est beau}{type=affix§.}
+-;;answer;;;;{?1§البيت قديم لكن الحديقة جميلة}{type=affix§.}
++;;answer;;;;{?1§{البيت قديم لكن الحديقة جميلة|البيت قديم ولكن الحديقة جميلة|البيت قديم، لكن الحديقة جميلة|البيت قديم، ولكن الحديقة جميلة}}{type=affix§.}
+ ;3;question;;;;{?1§Si seulement le temps était beau}{type=affix§!}
+-;;answer;;;;{?1§ليت الجو جميل}{type=affix§!}
++;;answer;;;;{?1§{ليت الجو جميل|ليت الطقس جميل}}{type=affix§!}
+diff -ruN generation/relecture-20261225/avant/exercises/22-inna/04-0101-inna-mal-damair.csv exercises/22-inna/04-0101-inna-mal-damair.csv
+--- generation/relecture-20261225/avant/exercises/22-inna/04-0101-inna-mal-damair.csv	2026-10-11 20:48:31
++++ exercises/22-inna/04-0101-inna-mal-damair.csv	2026-12-25 08:35:55
+@@ -7,10 +7,10 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je sais que tu es occupé}{type=affix§.}
+-;;answer;;;;{?1§{أعرف أنك مشغول|اعرف انك مشغول}}{type=affix§.}
++;;answer;;;;{?1§{أعرف أنك مشغول|اعرف انك مشغول|أنا أعرف أنك مشغول|انا اعرف انك مشغول}}{type=affix§.}
+ ;2;question;;;;{?1§parce qu'il est malade}
+ ;;answer;;;;{?1§{لأنه مريض|لانه مريض}}
+ ;3;question;;;;{?1§Elle est belle mais elle est fatiguée}{type=affix§.}
+-;;answer;;;;{?1§هي جميلة لكنها متعبة}{type=affix§.}
++;;answer;;;;{?1§{هي جميلة لكنها متعبة|هي جميلة ولكنها متعبة|هي جميلة، لكنها متعبة|هي جميلة، ولكنها متعبة}}{type=affix§.}
+ ;4;question;;;;{?1§Il a dit qu'il était fatigué}{type=affix§.}
+-;;answer;;;;{?1§{قال إنه متعب|قال انه متعب}}{type=affix§.}
++;;answer;;;;{?1§{قال إنه متعب|قال انه متعب|قال إنه كان متعبا|قال انه كان متعبا|هو قال إنه متعب|هو قال انه متعب|هو قال إنه كان متعبا|هو قال انه كان متعبا}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/23-al-mustaqbal/01-0102-sa-sawfa.md resources/cours/23-al-mustaqbal/01-0102-sa-sawfa.md
+--- generation/relecture-20261225/avant/cours/23-al-mustaqbal/01-0102-sa-sawfa.md	2026-11-10 17:15:49
++++ resources/cours/23-al-mustaqbal/01-0102-sa-sawfa.md	2026-12-25 08:37:49
+@@ -3,7 +3,7 @@
+ ---
+ # _Sa-_ et _sawfa_ : le futur
+ 
+-**1** Le futur se forme avec l'inaccompli précédé de *سَـ* _sa-_ (collé) ou *سَوْفَ* _sawfa_ (séparé, futur plus lointain ou plus solennel) :
++**1** Le futur se forme avec l'inaccompli précédé de *سَـ* _sa-_ (collé) ou *سَوْفَ* _sawfa_ (séparé). Les grammaires scolaires réservent *سَوْفَ* au futur lointain ; l'usage moderne emploie les deux indifféremment, *سَوْفَ* étant un peu plus appuyé :
+ 
+ > *سَأَكْتُبُ لَكَ رِسَالَةً.*
+ > _saʾaktubu laka risālatan._
+diff -ruN generation/relecture-20261225/avant/cours/23-al-mustaqbal/02-0103-lan.md resources/cours/23-al-mustaqbal/02-0103-lan.md
+--- generation/relecture-20261225/avant/cours/23-al-mustaqbal/02-0103-lan.md	2026-11-10 17:15:49
++++ resources/cours/23-al-mustaqbal/02-0103-lan.md	2026-12-25 08:37:49
+@@ -16,4 +16,4 @@
+ > _lan ʾansā hāḏā l-yawma._
+ > Je n'oublierai pas ce jour.
+ 
+-**3** *لَنْ* est catégorique : « ne… jamais plus, certainement pas ».
++**3** *لَنْ* est la négation ordinaire du futur ; elle est plus nette que *لَا* + inaccompli, qui nie surtout le présent (§20.1). Pour « ne… jamais », on ajoute *أَبَدًا* : *لَنْ أَنْسَاكَ أَبَدًا* (je ne t'oublierai jamais).
+diff -ruN generation/relecture-20261225/avant/cours/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.md resources/cours/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.md
+--- generation/relecture-20261225/avant/cours/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.md	2026-11-10 17:15:49
++++ resources/cours/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.md	2026-12-25 08:37:49
+@@ -19,4 +19,4 @@
+ | *فِي المُسْتَقْبَلِ* | à l'avenir |
+ | *بَعْدَ سَنَةٍ* | dans un an |
+ 
+-**3** Les repères de temps sans préposition sont à l'**accusatif** (§38.4) : *غَدًا*, *الأُسْبُوعَ القَادِمَ*.
++**3** Les repères de temps sans préposition sont à l'**accusatif** (§38.4) : *غَدًا*, *الأُسْبُوعَ القَادِمَ*. Avec *فِي*, ils passent au génitif : *فِي الأُسْبُوعِ القَادِمِ*.
+diff -ruN generation/relecture-20261225/avant/exercises/23-al-mustaqbal/01-0102-sa-sawfa.csv exercises/23-al-mustaqbal/01-0102-sa-sawfa.csv
+--- generation/relecture-20261225/avant/exercises/23-al-mustaqbal/01-0102-sa-sawfa.csv	2026-10-15 14:57:43
++++ exercises/23-al-mustaqbal/01-0102-sa-sawfa.csv	2026-12-25 08:35:55
+@@ -24,8 +24,8 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je t'écrirai une lettre}{type=affix§.}
+-;;answer;;;;{?1§{سأكتب لك رسالة|ساكتب لك رسالة}}{type=affix§.}
++;;answer;;;;{?1§{سأكتب لك رسالة|ساكتب لك رسالة|سوف أكتب لك رسالة|سوف اكتب لك رسالة|أنا سأكتب لك رسالة|انا ساكتب لك رسالة|أنا سوف أكتب لك رسالة|انا سوف اكتب لك رسالة}}{type=affix§.}
+ ;2;question;;;;{?1§Nous voyagerons l'été}{type=affix§.}
+-;;answer;;;;{?1§{سنسافر في الصيف|سوف نسافر في الصيف}}{type=affix§.}
++;;answer;;;;{?1§{سنسافر في الصيف|سوف نسافر في الصيف|نحن سنسافر في الصيف|نحن سوف نسافر في الصيف}}{type=affix§.}
+ ;3;question;;;;{?1§Il ira à l'école demain}{type=affix§.}
+-;;answer;;;;{?1§{سيذهب إلى المدرسة غدا|سيذهب الى المدرسة غدا|سوف يذهب إلى المدرسة غدا|سوف يذهب الى المدرسة غدا}}{type=affix§.}
++;;answer;;;;{?1§{سيذهب إلى المدرسة غدا|سيذهب الى المدرسة غدا|سوف يذهب إلى المدرسة غدا|سوف يذهب الى المدرسة غدا|هو سيذهب إلى المدرسة غدا|هو سيذهب الى المدرسة غدا|هو سوف يذهب إلى المدرسة غدا|هو سوف يذهب الى المدرسة غدا}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.csv exercises/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.csv
+--- generation/relecture-20261225/avant/exercises/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.csv	2026-10-11 20:48:31
++++ exercises/23-al-mustaqbal/03-0104-al-mustaqbal-wal-zaman.csv	2026-12-25 08:35:55
+@@ -7,11 +7,11 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Il fera beau demain}{type=affix§.}
+-;;answer;;;;{?1§سيكون الجو جميلا غدا}{type=affix§.}
++;;answer;;;;{?1§{سيكون الجو جميلا غدا|سيكون الطقس جميلا غدا|سوف يكون الجو جميلا غدا|سوف يكون الطقس جميلا غدا|الجو سيكون جميلا غدا|الطقس سيكون جميلا غدا|الجو سوف يكون جميلا غدا|الطقس سوف يكون جميلا غدا}}{type=affix§.}
+ ;2;question;;;;{?1§Je serai à la maison}{type=affix§.}
+-;;answer;;;;{?1§{سأكون في البيت|ساكون في البيت}}{type=affix§.}
++;;answer;;;;{?1§{سأكون في البيت|ساكون في البيت|سوف أكون في البيت|سوف اكون في البيت|أنا سأكون في البيت|انا ساكون في البيت|أنا سوف أكون في البيت|انا سوف اكون في البيت}}{type=affix§.}
+ ;3;question;;;;{?1§la semaine prochaine}
+-;;answer;;;;{?1§{الأسبوع القادم|الاسبوع القادم}}
++;;answer;;;;{?1§{الأسبوع القادم|الاسبوع القادم|في الأسبوع القادم|في الاسبوع القادم}}
+ ;4;question;;;;{?1§dans un an}
+ ;;answer;;;;{?1§بعد سنة}
+ ;5;question;;;;{?1§après-demain}
+diff -ruN generation/relecture-20261225/avant/cours/24-al-mansub/02-0106-an-al-masdariyya.md resources/cours/24-al-mansub/02-0106-an-al-masdariyya.md
+--- generation/relecture-20261225/avant/cours/24-al-mansub/02-0106-an-al-masdariyya.md	2026-11-10 17:15:49
++++ resources/cours/24-al-mansub/02-0106-an-al-masdariyya.md	2026-12-25 08:37:49
+@@ -24,3 +24,5 @@
+ > Vous devez étudier.
+ 
+ **3** Le sujet peut différer : *أُرِيدُ أَنْ تَذْهَبَ* (je veux que tu partes).
++
++**4** Quand le sujet est le même, le nom verbal peut remplacer *أَنْ* + verbe : *أُحِبُّ السَّفَرَ* (j'aime voyager) (§24.4).
+diff -ruN generation/relecture-20261225/avant/cours/24-al-mansub/03-0107-li-kay-hatta.md resources/cours/24-al-mansub/03-0107-li-kay-hatta.md
+--- generation/relecture-20261225/avant/cours/24-al-mansub/03-0107-li-kay-hatta.md	2026-11-10 17:15:49
++++ resources/cours/24-al-mansub/03-0107-li-kay-hatta.md	2026-12-25 08:37:49
+@@ -3,7 +3,7 @@
+ ---
+ # But et limite : _li-_, _kay_, _ḥattā_
+ 
+-**1** « Pour (que) » : *لِـ*, *كَيْ* ou *لِكَيْ* + subjonctif :
++**1** « Pour (que) » : *لِـ*, *كَيْ* ou *لِكَيْ* + subjonctif, équivalents :
+ 
+ > *جِئْتُ لِأَدْرُسَ العَرَبِيَّةَ.*
+ > _ǧiʾtu li-ʾadrusa l-ʿarabiyyata._
+@@ -17,4 +17,4 @@
+ > _intaẓir ḥattā yaṣila l-qiṭāru._
+ > Attends que le train arrive.
+ 
+-**4** *حَتَّى* + nom = « jusqu'à » : *حَتَّى المَسَاءِ* (jusqu'au soir).
++**4** *حَتَّى* + nom = « jusqu'à » : *حَتَّى المَسَاءِ* (jusqu'au soir), comme *إِلَى المَسَاءِ* (§13.1).
+diff -ruN generation/relecture-20261225/avant/exercises/24-al-mansub/01-0105-sighat-al-mansub.csv exercises/24-al-mansub/01-0105-sighat-al-mansub.csv
+--- generation/relecture-20261225/avant/exercises/24-al-mansub/01-0105-sighat-al-mansub.csv	2026-10-15 14:57:43
++++ exercises/24-al-mansub/01-0105-sighat-al-mansub.csv	2026-12-25 08:35:55
+@@ -7,14 +7,18 @@
+ ;;question;1;;ar-SA;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§يكتب}
+-;;answer;;;;{?1§{أن يكتب|ان يكتب}}
++;;answer;;;;{?1§{أن يكتب|ان يكتب|يكتب}}
+ ;2;question;;;;{?1§يكتبون}
+-;;answer;;;;{?1§{أن يكتبوا|ان يكتبوا}}
++;;answer;;;;{?1§{أن يكتبوا|ان يكتبوا|يكتبوا}}
+ ;3;question;;;;{?1§تكتبين}
+-;;answer;;;;{?1§{أن تكتبي|ان تكتبي}}
++;;answer;;;;{?1§{أن تكتبي|ان تكتبي|تكتبي}}
+ ;4;question;;;;{?1§يكتبان}
+-;;answer;;;;{?1§{أن يكتبا|ان يكتبا}}
++;;answer;;;;{?1§{أن يكتبا|ان يكتبا|يكتبا}}
+ ;5;question;;;;{?1§يكتبن}
+-;;answer;;;;{?1§{أن يكتبن|ان يكتبن}}
++;;answer;;;;{?1§{أن يكتبن|ان يكتبن|يكتبن}}
+ ;6;question;;;;{?1§نذهب}
+-;;answer;;;;{?1§{أن نذهب|ان نذهب}}
++;;answer;;;;{?1§{أن نذهب|ان نذهب|نذهب}}
++;7;question;;;;{?1§تذهبون}
++;;answer;;;;{?1§{أن تذهبوا|ان تذهبوا|تذهبوا}}
++;8;question;;;;{?1§تكتبان}
++;;answer;;;;{?1§{أن تكتبا|ان تكتبا|تكتبا}}
+diff -ruN generation/relecture-20261225/avant/exercises/24-al-mansub/02-0106-an-al-masdariyya.csv exercises/24-al-mansub/02-0106-an-al-masdariyya.csv
+--- generation/relecture-20261225/avant/exercises/24-al-mansub/02-0106-an-al-masdariyya.csv	2026-10-11 20:48:31
++++ exercises/24-al-mansub/02-0106-an-al-masdariyya.csv	2026-12-25 08:35:55
+@@ -7,14 +7,14 @@
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§Je veux partir}{type=affix§.}
+-;;answer;;;;{?1§{أريد أن أذهب|اريد ان اذهب}}{type=affix§.}
++;;answer;;;;{?1§{أريد أن أذهب|اريد ان اذهب|أنا أريد أن أذهب|انا اريد ان اذهب}}{type=affix§.}
+ ;2;question;;;;{?1§Je peux écrire}{type=affix§.}
+-;;answer;;;;{?1§{أستطيع أن أكتب|استطيع ان اكتب}}{type=affix§.}
+-;3;question;;;;{?1§Vous devez étudier}{type=affix§.}
++;;answer;;;;{?1§{أستطيع أن أكتب|استطيع ان اكتب|أنا أستطيع أن أكتب|انا استطيع ان اكتب}}{type=affix§.}
++;3;question;;;;{?1§Vous devez étudier}{type=affix§.}{type=clue§à des hommes}
+ ;;answer;;;;{?1§{يجب أن تدرسوا|يجب ان تدرسوا}}{type=affix§.}
+ ;4;question;;;;{?1§J'aime voyager}{type=affix§.}
+-;;answer;;;;{?1§{أحب أن أسافر|احب ان اسافر}}{type=affix§.}
+-;5;question;;;;{?1§Je veux que tu partes}{type=affix§.}
+-;;answer;;;;{?1§{أريد أن تذهب|اريد ان تذهب}}{type=affix§.}
++;;answer;;;;{?1§{أحب أن أسافر|احب ان اسافر|أحب السفر|احب السفر|أنا أحب أن أسافر|انا احب ان اسافر|أنا أحب السفر|انا احب السفر}}{type=affix§.}
++;5;question;;;;{?1§Je veux que tu partes}{type=affix§.}{type=clue§à un homme}
++;;answer;;;;{?1§{أريد أن تذهب|اريد ان تذهب|أنا أريد أن تذهب|انا اريد ان تذهب}}{type=affix§.}
+ ;6;question;;;;{?1§Elle veut boire du thé}{type=affix§.}
+-;;answer;;;;{?1§{تريد أن تشرب الشاي|تريد ان تشرب الشاي}}{type=affix§.}
++;;answer;;;;{?1§{تريد أن تشرب الشاي|تريد ان تشرب الشاي|هي تريد أن تشرب الشاي|هي تريد ان تشرب الشاي}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/24-al-mansub/03-0107-li-kay-hatta.csv exercises/24-al-mansub/03-0107-li-kay-hatta.csv
+--- generation/relecture-20261225/avant/exercises/24-al-mansub/03-0107-li-kay-hatta.csv	2026-10-11 20:48:31
++++ exercises/24-al-mansub/03-0107-li-kay-hatta.csv	2026-12-25 08:35:55
+@@ -6,11 +6,11 @@
+ ;;categories;;;;niv-b1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§pour étudier l'arabe}
+-;;answer;;;;{?1§{لأدرس العربية|لادرس العربية}}
++;1;question;;;;{?1§pour étudier l'arabe}{type=clue§sujet : je}
++;;answer;;;;{?1§{لأدرس العربية|لادرس العربية|كي أدرس العربية|كي ادرس العربية|لكي أدرس العربية|لكي ادرس العربية|لأدرس اللغة العربية|لادرس اللغة العربية|كي أدرس اللغة العربية|كي ادرس اللغة العربية|لكي أدرس اللغة العربية|لكي ادرس اللغة العربية}}
+ ;2;question;;;;{?1§Je suis venu pour étudier}{type=affix§.}
+-;;answer;;;;{?1§{جئت لأدرس|جئت لادرس|جئت كي أدرس|جئت كي ادرس|جئت لكي أدرس|جئت لكي ادرس}}{type=affix§.}
++;;answer;;;;{?1§{جئت لأدرس|جئت لادرس|جئت كي أدرس|جئت كي ادرس|جئت لكي أدرس|جئت لكي ادرس|أتيت لأدرس|اتيت لادرس|أتيت كي أدرس|اتيت كي ادرس|أتيت لكي أدرس|اتيت لكي ادرس|أنا جئت لأدرس|انا جئت لادرس|أنا جئت كي أدرس|انا جئت كي ادرس|أنا جئت لكي أدرس|انا جئت لكي ادرس|أنا أتيت لأدرس|انا اتيت لادرس|أنا أتيت كي أدرس|انا اتيت كي ادرس|أنا أتيت لكي أدرس|انا اتيت لكي ادرس}}{type=affix§.}
+ ;3;question;;;;{?1§jusqu'au soir}
+-;;answer;;;;{?1§حتى المساء}
+-;4;question;;;;{?1§Attends que le train arrive}{type=affix§.}
++;;answer;;;;{?1§{حتى المساء|إلى المساء|الى المساء}}
++;4;question;;;;{?1§Attends que le train arrive}{type=affix§.}{type=clue§à un homme}
+ ;;answer;;;;{?1§انتظر حتى يصل القطار}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/24-al-mansub/04-0108-an-wal-masdar.csv exercises/24-al-mansub/04-0108-an-wal-masdar.csv
+--- generation/relecture-20261225/avant/exercises/24-al-mansub/04-0108-an-wal-masdar.csv	2026-10-11 20:48:31
++++ exercises/24-al-mansub/04-0108-an-wal-masdar.csv	2026-12-25 08:35:55
+@@ -6,11 +6,11 @@
+ ;;categories;;;;niv-b2
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§avant de sortir (nous)}
+-;;answer;;;;{?1§{قبل أن نخرج|قبل ان نخرج}}
++;1;question;;;;{?1§avant de sortir}{type=clue§nous}
++;;answer;;;;{?1§{قبل أن نخرج|قبل ان نخرج|قبل خروجنا}}
+ ;2;question;;;;{?1§après qu'il est sorti}
+-;;answer;;;;{?1§{بعد أن خرج|بعد ان خرج}}
+-;3;question;;;;{?1§Je veux voyager. (nom verbal)}
+-;;answer;;;;{?1§{أريد السفر|اريد السفر}}{type=affix§.}
++;;answer;;;;{?1§{بعد أن خرج|بعد ان خرج|بعد خروجه}}
++;3;question;;;;{?1§Je veux voyager}{type=affix§.}{type=clue§nom verbal}
++;;answer;;;;{?1§{أريد السفر|اريد السفر|أنا أريد السفر|انا اريد السفر}}{type=affix§.}
+ ;4;question;;;;{?1§avant son départ}
+ ;;answer;;;;{?1§{قبل خروجه|قبل سفره}}
+diff -ruN generation/relecture-20261225/avant/cours/25-al-majzum/01-0109-sighat-al-majzum.md resources/cours/25-al-majzum/01-0109-sighat-al-majzum.md
+--- generation/relecture-20261225/avant/cours/25-al-majzum/01-0109-sighat-al-majzum.md	2026-11-10 17:15:49
++++ resources/cours/25-al-majzum/01-0109-sighat-al-majzum.md	2026-12-25 08:37:49
+@@ -5,11 +5,12 @@
+ 
+ **1** L'apocopé (_al-maǧzūm_) se forme sur l'inaccompli :
+ - la voyelle finale tombe (_sukūn_) : *يَكْتُبُ* → *يَكْتُبْ* ;
+-- les formes à _n_ perdent leur _n_, comme au subjonctif : *يَكْتُبُوا*, *تَكْتُبِي*.
++- les formes à _n_ perdent leur _n_, comme au subjonctif : *يَكْتُبُوا*, *تَكْتُبِي*, *يَكْتُبَا* ;
++- les verbes faibles perdent leur voyelle longue, ce qui se voit à l'écrit : *يَكُونُ* → *يَكُنْ*, *يَخَافُ* → *يَخَفْ* (§30.4), *يَنْسَى* → *يَنْسَ* (§31.2), *يَرَى* → *يَرَ* (§31.5).
+ 
+ **2** Devant un mot à _hamzat al-waṣl_ (l'article), le _sukūn_ devient _i_ de liaison : *لَمْ يَكْتُبِ الدَّرْسَ* _lam yaktubi d-darsa_.
+ 
+-**3** Emplois : après *لَمْ* (§19.2), *لَمَّا*, *لَا* de défense (§25.2), *لِـ* d'injonction (§25.3), et dans la condition (§37.1).
++**3** Emplois : après *لَمْ* (§19.2), *لَمَّا*, *لَا* de défense (§25.2), *لِـ* d'injonction (§25.3), en réponse à un ordre (§25.4) et dans la condition (§37.1).
+ 
+ | indicatif | subjonctif | apocopé |
+ | --- | --- | --- |
+diff -ruN generation/relecture-20261225/avant/cours/25-al-majzum/02-0110-la-an-nahiya.md resources/cours/25-al-majzum/02-0110-la-an-nahiya.md
+--- generation/relecture-20261225/avant/cours/25-al-majzum/02-0110-la-an-nahiya.md	2026-11-10 17:15:49
++++ resources/cours/25-al-majzum/02-0110-la-an-nahiya.md	2026-12-25 08:37:49
+@@ -14,4 +14,6 @@
+ > _lā taḫaf._
+ > N'aie pas peur.
+ 
++Ici *تَخَافُ* perd son _ā_ à l'apocopé : *لَا تَخَفْ* (§25.1).
++
+ **2** Comparez : *لَا تَكْتُبُ* (tu n'écris pas — indicatif) / *لَا تَكْتُبْ* (n'écris pas — apocopé). Sans voyelles, au masculin singulier, rien ne les distingue : le contexte tranche.
+diff -ruN generation/relecture-20261225/avant/cours/25-al-majzum/03-0111-lam-al-amr.md resources/cours/25-al-majzum/03-0111-lam-al-amr.md
+--- generation/relecture-20261225/avant/cours/25-al-majzum/03-0111-lam-al-amr.md	2026-11-10 17:15:49
++++ resources/cours/25-al-majzum/03-0111-lam-al-amr.md	2026-12-25 08:37:49
+@@ -11,7 +11,7 @@
+ 
+ **2** Après *وَ* ou *فَ*, le _i_ s'efface : *فَلْيَذْهَبْ* _fa-l-yaḏhab_ (qu'il parte donc).
+ 
+-**3** À la 1ʳᵉ personne du pluriel, c'est « allons… ! » — tournure soutenue ; l'usage courant préfère *هَيَّا* + nom verbal ou *دَعْنَا* + inaccompli :
++**3** À la 1ʳᵉ personne du pluriel, c'est « allons… ! » — tournure soutenue ; l'usage courant préfère *هَيَّا* (« allez ! ») ou *دَعْنَا* (« laisse-nous ») suivis du verbe : *هَيَّا نَبْدَأْ*, *دَعْنَا نَبْدَأْ*. Avec *لِـ* :
+ 
+ > *لِنَبْدَأْ.*
+ > _li-nabdaʾ._
+diff -ruN generation/relecture-20261225/avant/cours/25-al-majzum/04-0112-jawab-at-talab.md resources/cours/25-al-majzum/04-0112-jawab-at-talab.md
+--- generation/relecture-20261225/avant/cours/25-al-majzum/04-0112-jawab-at-talab.md	2026-11-10 17:15:49
++++ resources/cours/25-al-majzum/04-0112-jawab-at-talab.md	2026-12-25 08:37:49
+@@ -9,6 +9,6 @@
+ > _udrus tanǧaḥ._
+ > Étudie, (et) tu réussiras.
+ 
+-**2** La même construction se trouve après une défense ou une question : *لَا تَتَأَخَّرْ تَنْدَمْ* — rare hors de la langue soutenue.
++**2** La même construction se trouve après une question ou une défense — rare hors de la langue soutenue. Après une défense, la conséquence doit découler du fait de **ne pas** agir : *لَا تَكْسَلْ تَنْجَحْ* (ne sois pas paresseux, tu réussiras). Pour une menace (« sinon… »), on dit *وَإِلَّا* : *لَا تَتَأَخَّرْ وَإِلَّا نَدِمْتَ* (ne sois pas en retard, sinon tu le regretteras).
+ 
+ **3** C'est la même logique que la phrase conditionnelle (§37.1) : *إِنْ تَدْرُسْ تَنْجَحْ* (si tu étudies, tu réussiras).
+diff -ruN generation/relecture-20261225/avant/exercises/25-al-majzum/01-0109-sighat-al-majzum.csv exercises/25-al-majzum/01-0109-sighat-al-majzum.csv
+--- generation/relecture-20261225/avant/exercises/25-al-majzum/01-0109-sighat-al-majzum.csv	2026-10-15 14:57:43
++++ exercises/25-al-majzum/01-0109-sighat-al-majzum.csv	2026-12-25 08:35:55
+@@ -7,12 +7,16 @@
+ ;;question;1;;ar-SA;
+ ;;answer;1;;ar-SA;
+ ;1;question;;;;{?1§يكتب}
+-;;answer;;;;{?1§لم يكتب}
++;;answer;;;;{?1§{لم يكتب|يكتب}}
+ ;2;question;;;;{?1§يكتبون}
+-;;answer;;;;{?1§لم يكتبوا}
++;;answer;;;;{?1§{لم يكتبوا|يكتبوا}}
+ ;3;question;;;;{?1§تكتبين}
+-;;answer;;;;{?1§لم تكتبي}
++;;answer;;;;{?1§{لم تكتبي|تكتبي}}
+ ;4;question;;;;{?1§نشرب}
+-;;answer;;;;{?1§لم نشرب}
++;;answer;;;;{?1§{لم نشرب|نشرب}}
+ ;5;question;;;;{?1§يخرجان}
+-;;answer;;;;{?1§لم يخرجا}
++;;answer;;;;{?1§{لم يخرجا|يخرجا}}
++;6;question;;;;{?1§تدرسون}
++;;answer;;;;{?1§{لم تدرسوا|تدرسوا}}
++;7;question;;;;{?1§يكون}
++;;answer;;;;{?1§{لم يكن|يكن}}
+diff -ruN generation/relecture-20261225/avant/exercises/25-al-majzum/02-0110-la-an-nahiya.csv exercises/25-al-majzum/02-0110-la-an-nahiya.csv
+--- generation/relecture-20261225/avant/exercises/25-al-majzum/02-0110-la-an-nahiya.csv	2026-10-11 20:48:31
++++ exercises/25-al-majzum/02-0110-la-an-nahiya.csv	2026-12-25 08:35:55
+@@ -6,13 +6,13 @@
+ ;;categories;;;;niv-b1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§N'écris pas ! (à un homme)}
++;1;question;;;;{?1§N'écris pas}{type=affix§!}{type=clue§à un homme}
+ ;;answer;;;;{?1§لا تكتب}{type=affix§!}
+-;2;question;;;;{?1§Ne pars pas ! (à une femme)}
++;2;question;;;;{?1§Ne pars pas}{type=affix§!}{type=clue§à une femme}
+ ;;answer;;;;{?1§لا تذهبي}{type=affix§!}
+-;3;question;;;;{?1§Ne sortez pas ! (à des hommes)}
++;3;question;;;;{?1§Ne sortez pas}{type=affix§!}{type=clue§à des hommes}
+ ;;answer;;;;{?1§لا تخرجوا}{type=affix§!}
+-;4;question;;;;{?1§Ne bois pas le café ! (à un homme)}
++;4;question;;;;{?1§Ne bois pas le café}{type=affix§!}{type=clue§à un homme}
+ ;;answer;;;;{?1§لا تشرب القهوة}{type=affix§!}
+-;5;question;;;;{?1§N'oublie pas ! (à une femme)}
++;5;question;;;;{?1§N'oublie pas}{type=affix§!}{type=clue§à une femme}
+ ;;answer;;;;{?1§لا تنسي}{type=affix§!}
+diff -ruN generation/relecture-20261225/avant/exercises/25-al-majzum/03-0111-lam-al-amr.csv exercises/25-al-majzum/03-0111-lam-al-amr.csv
+--- generation/relecture-20261225/avant/exercises/25-al-majzum/03-0111-lam-al-amr.csv	2026-10-11 20:48:31
++++ exercises/25-al-majzum/03-0111-lam-al-amr.csv	2026-12-25 08:35:55
+@@ -11,6 +11,6 @@
+ ;2;question;;;;{?1§Qu'il parte donc}{type=affix§.}
+ ;;answer;;;;{?1§فليذهب}{type=affix§.}
+ ;3;question;;;;{?1§Commençons}{type=affix§.}
+-;;answer;;;;{?1§{لنبدأ|لنبدا}}{type=affix§.}
++;;answer;;;;{?1§{لنبدأ|لنبدا|دعنا نبدأ|دعنا نبدا|هيا نبدأ|هيا نبدا}}{type=affix§.}
+ ;4;question;;;;{?1§Qu'ils écrivent}{type=affix§.}
+ ;;answer;;;;{?1§ليكتبوا}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/exercises/25-al-majzum/04-0112-jawab-at-talab.csv exercises/25-al-majzum/04-0112-jawab-at-talab.csv
+--- generation/relecture-20261225/avant/exercises/25-al-majzum/04-0112-jawab-at-talab.csv	2026-10-11 20:48:31
++++ exercises/25-al-majzum/04-0112-jawab-at-talab.csv	2026-12-25 08:35:55
+@@ -6,9 +6,9 @@
+ ;;categories;;;;niv-b2
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§Étudie, tu réussiras}{type=affix§.}
++;1;question;;;;{?1§Étudie, tu réussiras}{type=affix§.}{type=clue§à un homme}
+ ;;answer;;;;{?1§ادرس تنجح}{type=affix§.}
+-;2;question;;;;{?1§Viens, tu verras}{type=affix§.}
++;2;question;;;;{?1§Viens, tu verras}{type=affix§.}{type=clue§à un homme}
+ ;;answer;;;;{?1§تعال تر}{type=affix§.}
+-;3;question;;;;{?1§Si tu étudies, tu réussiras}{type=affix§.}
++;3;question;;;;{?1§Si tu étudies, tu réussiras}{type=affix§.}{type=clue§à un homme}
+ ;;answer;;;;{?1§{إن تدرس تنجح|ان تدرس تنجح}}{type=affix§.}
+diff -ruN generation/relecture-20261225/avant/cours/26-al-amr/01-0113-sighat-al-amr.md resources/cours/26-al-amr/01-0113-sighat-al-amr.md
+--- generation/relecture-20261225/avant/cours/26-al-amr/01-0113-sighat-al-amr.md	2026-11-10 17:15:49
++++ resources/cours/26-al-amr/01-0113-sighat-al-amr.md	2026-12-25 08:37:49
+@@ -15,4 +15,6 @@
+ > _iftaḥi l-bāba, min faḍlika._
+ > Ouvre la porte, s'il te plaît.
+ 
+-**3** Cet alif ne porte pas de _hamza_ : on tape *اكتب*, *اجلس*. Après un mot, il ne se prononce pas : *وَاكْتُبْ* _wa-ktub_.
++**3** Cet alif ne porte pas de _hamza_ (sauf à la forme IV, §26.3) : on tape *اكتب*, *اجلس*. Après un mot, il ne se prononce pas : *وَاكْتُبْ* _wa-ktub_.
++
++**4** La même règle vaut pour les verbes dérivés dont le radical commence par deux consonnes : *تَسْتَمِعُ* → *اِسْتَمِعْ* (écoute) (§29.4).
+diff -ruN generation/relecture-20261225/avant/exercises/26-al-amr/02-0114-al-amr-lil-ashkhas.csv exercises/26-al-amr/02-0114-al-amr-lil-ashkhas.csv
+--- generation/relecture-20261225/avant/exercises/26-al-amr/02-0114-al-amr-lil-ashkhas.csv	2026-10-11 20:48:31
++++ exercises/26-al-amr/02-0114-al-amr-lil-ashkhas.csv	2026-12-25 08:35:55
+@@ -6,15 +6,15 @@
+ ;;categories;;;;niv-a2
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§Écris ! (à une femme)}
++;1;question;;;;{?1§Écris}{type=affix§!}{type=clue§à une femme}
+ ;;answer;;;;{?1§اكتبي}{type=affix§!}
+-;2;question;;;;{?1§Asseyez-vous ! (à des hommes)}
++;2;question;;;;{?1§Asseyez-vous}{type=affix§!}{type=clue§à des hommes}
+ ;;answer;;;;{?1§اجلسوا}{type=affix§!}
+-;3;question;;;;{?1§Ouvrez les livres ! (à des hommes)}
++;3;question;;;;{?1§Ouvrez les livres}{type=affix§!}{type=clue§à des hommes}
+ ;;answer;;;;{?1§افتحوا الكتب}{type=affix§!}
+-;4;question;;;;{?1§Bois ! (à une femme)}
++;4;question;;;;{?1§Bois}{type=affix§!}{type=clue§à une femme}
+ ;;answer;;;;{?1§اشربي}{type=affix§!}
+-;5;question;;;;{?1§Sortez ! (à des femmes)}
++;5;question;;;;{?1§Sortez}{type=affix§!}{type=clue§à des femmes}
+ ;;answer;;;;{?1§اخرجن}{type=affix§!}
+-;6;question;;;;{?1§Écoutez ! (à deux personnes)}
+-;;answer;;;;{?1§اسمعا}{type=affix§!}
++;6;question;;;;{?1§Écoutez}{type=affix§!}{type=clue§à deux personnes}
++;;answer;;;;{?1§{اسمعا|استمعا}}{type=affix§!}
+diff -ruN generation/relecture-20261225/avant/exercises/26-al-amr/03-0115-amr-shadh.csv exercises/26-al-amr/03-0115-amr-shadh.csv
+--- generation/relecture-20261225/avant/exercises/26-al-amr/03-0115-amr-shadh.csv	2026-10-11 20:48:31
++++ exercises/26-al-amr/03-0115-amr-shadh.csv	2026-12-25 08:35:55
+@@ -1,8 +1,8 @@
+ ﻿topic;item;attribute;section;index;locale;value
+ 0115-1;_;title;;;fr-FR;Impératifs particuliers
+ ;;;;;ar-SA;أمر خاص
+-;;wording;;;fr-FR;Traduisez (à un homme)
+-;;;;;ar-SA;ترجم
++;;wording;;;fr-FR;Traduisez en vous adressant à un homme
++;;;;;ar-SA;ترجم مخاطبًا رجلًا
+ ;;categories;;;;niv-b1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+diff -ruN generation/relecture-20261225/avant/exercises/26-al-amr/04-0116-at-talab-al-muhadhdhab.csv exercises/26-al-amr/04-0116-at-talab-al-muhadhdhab.csv
+--- generation/relecture-20261225/avant/exercises/26-al-amr/04-0116-at-talab-al-muhadhdhab.csv	2026-10-11 20:48:31
++++ exercises/26-al-amr/04-0116-at-talab-al-muhadhdhab.csv	2026-12-25 08:35:55
+@@ -6,11 +6,11 @@
+ ;;categories;;;;niv-b1
+ ;;question;1;;fr-FR;
+ ;;answer;1;;ar-SA;
+-;1;question;;;;{?1§Pourrais-tu ouvrir la fenêtre}{type=affix§?}
+-;;answer;;;;{?1§{هل يمكن أن تفتح النافذة|هل يمكن ان تفتح النافذة}}{type=affix§؟}
+-;2;question;;;;{?1§Attendez un peu, je vous prie}{type=affix§.}
+-;;answer;;;;{?1§{أرجو أن تنتظر قليلا|ارجو ان تنتظر قليلا}}{type=affix§.}
++;1;question;;;;{?1§Pourrais-tu ouvrir la fenêtre}{type=affix§?}{type=clue§à un homme}
++;;answer;;;;{?1§{هل يمكن أن تفتح النافذة|هل يمكن ان تفتح النافذة|هل يمكنك أن تفتح النافذة|هل يمكنك ان تفتح النافذة|هل تستطيع أن تفتح النافذة|هل تستطيع ان تفتح النافذة}}{type=affix§؟}
++;2;question;;;;{?1§Attendez un peu, je vous prie}{type=affix§.}{type=clue§à un homme}
++;;answer;;;;{?1§{أرجو أن تنتظر قليلا|ارجو ان تنتظر قليلا|انتظر قليلا من فضلك|انتظر قليلا، من فضلك|انتظر قليلا لو سمحت|انتظر قليلا، لو سمحت}}{type=affix§.}
+ ;3;question;;;;{?1§Interdit de fumer}{type=affix§.}
+-;;answer;;;;{?1§ممنوع التدخين}{type=affix§.}
+-;4;question;;;;{?1§Ouvre la fenêtre, s'il te plaît}{type=affix§.}
+-;;answer;;;;{?1§{افتح النافذة من فضلك|افتح النافذة، من فضلك}}{type=affix§.}
++;;answer;;;;{?1§{ممنوع التدخين|التدخين ممنوع}}{type=affix§.}
++;4;question;;;;{?1§Ouvre la fenêtre, s'il te plaît}{type=affix§.}{type=clue§à un homme}
++;;answer;;;;{?1§{افتح النافذة من فضلك|افتح النافذة، من فضلك|افتح النافذة لو سمحت|افتح النافذة، لو سمحت|من فضلك افتح النافذة|من فضلك، افتح النافذة}}{type=affix§.}

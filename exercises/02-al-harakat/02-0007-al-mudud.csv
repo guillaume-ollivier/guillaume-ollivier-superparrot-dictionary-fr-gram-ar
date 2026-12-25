@@ -7,17 +7,17 @@
 ;;answer_media;;;;touch
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§kātib (écrivain)}
+;1;question;;;;{?1§kātib}{type=clue§écrivain}
 ;;answer;;;;{?1§كاتب}
-;2;question;;;;{?1§kabīr (grand)}
+;2;question;;;;{?1§kabīr}{type=clue§grand}
 ;;answer;;;;{?1§كبير}
-;3;question;;;;{?1§ṣaġīr (petit)}
+;3;question;;;;{?1§ṣaġīr}{type=clue§petit}
 ;;answer;;;;{?1§صغير}
-;4;question;;;;{?1§sūq (marché)}
+;4;question;;;;{?1§sūq}{type=clue§marché}
 ;;answer;;;;{?1§سوق}
-;5;question;;;;{?1§ǧamīl (beau)}
+;5;question;;;;{?1§ǧamīl}{type=clue§beau}
 ;;answer;;;;{?1§جميل}
-;6;question;;;;{?1§bayt (maison)}
+;6;question;;;;{?1§bayt}{type=clue§maison}
 ;;answer;;;;{?1§بيت}
-;7;question;;;;{?1§nūr (lumière)}
+;7;question;;;;{?1§nūr}{type=clue§lumière}
 ;;answer;;;;{?1§نور}

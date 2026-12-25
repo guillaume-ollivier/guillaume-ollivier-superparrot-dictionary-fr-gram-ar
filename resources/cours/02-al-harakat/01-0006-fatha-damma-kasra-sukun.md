@@ -18,6 +18,6 @@ lang: ar
 > _kataba l-waladu darsan._
 > Le garçon a écrit une leçon.
 
-**3** Dans les journaux et les livres pour adultes, les voyelles brèves **ne sont pas écrites**. On les trouve dans le Coran, les livres d'enfants, les manuels — et dans ce cours.
+**3** Dans les journaux et les livres pour adultes, les voyelles brèves **ne sont pas écrites** (sauf, ponctuellement, pour lever une ambiguïté). On les trouve dans le Coran, les livres d'enfants, les manuels — et dans ce cours.
 
 **4** On tape donc _كتب_ : les exercices n'attendent jamais de voyelles brèves.

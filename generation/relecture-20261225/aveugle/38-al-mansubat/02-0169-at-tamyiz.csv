@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0169-1;_;title;;;fr-FR;Le tamyīz
+;;;;;ar-SA;التمييز
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§un kilo de viande}
+;;answer;;;;???
+;2;question;;;;{?1§Le verre s'est rempli d'eau}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§vingt étudiants}
+;;answer;;;;???
+;4;question;;;;{?1§plus actif}
+;;answer;;;;???

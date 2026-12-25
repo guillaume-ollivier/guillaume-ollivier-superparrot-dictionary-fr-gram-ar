@@ -7,10 +7,10 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Cette route est plus encombrée}{type=affix§.}
-;;answer;;;;{?1§{هذا الطريق أكثر ازدحاما|هذا الطريق اكثر ازدحاما}}{type=affix§.}
+;;answer;;;;{?1§{هذا الطريق أكثر ازدحاما|هذا الطريق اكثر ازدحاما|هذه الطريق أكثر ازدحاما|هذه الطريق اكثر ازدحاما}}{type=affix§.}
 ;2;question;;;;{?1§Elle est plus active que son frère}{type=affix§.}
-;;answer;;;;{?1§{هي أكثر نشاطا من أخيها|هي اكثر نشاطا من اخيها}}{type=affix§.}
+;;answer;;;;{?1§{هي أكثر نشاطا من أخيها|هي اكثر نشاطا من اخيها|هي أنشط من أخيها|هي انشط من اخيها}}{type=affix§.}
 ;3;question;;;;{?1§moins cher}
 ;;answer;;;;{?1§{أقل ثمنا|اقل ثمنا|أرخص|ارخص}}
 ;4;question;;;;{?1§Je l'aime davantage}{type=affix§.}
-;;answer;;;;{?1§{أحبه أكثر|احبه اكثر}}{type=affix§.}
+;;answer;;;;{?1§{أحبه أكثر|احبه اكثر|أحبها أكثر|احبها اكثر|أنا أحبه أكثر|انا احبه اكثر|أنا أحبها أكثر|انا احبها اكثر}}{type=affix§.}

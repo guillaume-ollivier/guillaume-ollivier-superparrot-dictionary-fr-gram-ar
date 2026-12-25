@@ -7,7 +7,7 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Ce sont des étudiants}{type=affix§.}
-;;answer;;;;{?1§هؤلاء طلاب}{type=affix§.}
+;;answer;;;;{?1§{هؤلاء طلاب|هؤلاء طلبة}}{type=affix§.}
 ;2;question;;;;{?1§ces hommes-là}
 ;;answer;;;;{?1§{أولئك الرجال|اولئك الرجال}}
 ;3;question;;;;{?1§ces deux livres}

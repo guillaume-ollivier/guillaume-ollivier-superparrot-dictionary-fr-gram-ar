@@ -9,10 +9,10 @@ lang: ar
 > _limāḏā ʾanta hunā? — li-ʾanna ʿindī darsan._
 > Pourquoi es-tu ici ? — Parce que j'ai un cours.
 
-**2** *أَيّ* _ʾayy_ = quel, quelle : il est suivi d'un nom au génitif, en annexion.
+**2** *أَيّ* _ʾayy_ = quel, quelle : il est suivi d'un nom au génitif, en annexion. *أَيّ* lui-même prend le cas de sa fonction : ici complément d'objet, donc accusatif (_ʾayya_).
 
-> *أَيُّ كِتَابٍ تُرِيدُ؟*
-> _ʾayyu kitābin turīdu?_
+> *أَيَّ كِتَابٍ تُرِيدُ؟*
+> _ʾayya kitābin turīdu?_
 > Quel livre veux-tu ?
 
 **3** *أَيَّة* est la forme féminine, facultative : *أَيُّ سَيَّارَةٍ* ou *أَيَّةُ سَيَّارَةٍ*.

@@ -3,7 +3,7 @@ lang: ar
 ---
 # Le pluriel féminin sain
 
-**1** Le pluriel en *ـَات* _-āt_ sert aux féminins en _ة_ (qui tombe) et à de nombreux noms de choses :
+**1** Le pluriel en *ـَات* _-āt_ sert aux noms de femmes en _ة_ (qui tombe), à beaucoup d'autres féminins en _ة_ et à de nombreux noms de choses, mais pas à tous (*مَدْرَسَةٌ* → *مَدَارِسُ*, pluriel brisé) (§8.3) :
 
 | singulier | pluriel |
 | --- | --- |

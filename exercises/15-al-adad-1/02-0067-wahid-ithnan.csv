@@ -11,8 +11,8 @@
 ;2;question;;;;{?1§une seule voiture}
 ;;answer;;;;{?1§سيارة واحدة}
 ;3;question;;;;{?1§deux livres}
-;;answer;;;;{?1§كتابان}
+;;answer;;;;{?1§{كتابان|كتابان اثنان}}
 ;4;question;;;;{?1§deux voitures}
-;;answer;;;;{?1§سيارتان}
+;;answer;;;;{?1§{سيارتان|سيارتان اثنتان}}
 ;5;question;;;;{?1§deux jours}
-;;answer;;;;{?1§يومان}
+;;answer;;;;{?1§{يومان|يومان اثنان}}

@@ -15,4 +15,4 @@ lang: ar
 
 **2** Avec un pronom : *مَا أَجْمَلَهَا!* (qu'elle est belle !).
 
-**3** Plus familier : *يَا لَـ* + nom : *يَا لَهُ مِنْ يَوْمٍ!* (quelle journée !).
+**3** Autre tournure, très courante : *يَا لَـ* + pronom + *مِنْ* + nom indéfini au génitif : *يَا لَهُ مِنْ يَوْمٍ!* (quelle journée !).

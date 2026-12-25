@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0177-1;_;title;;;fr-FR;Interpeller
+;;;;;ar-SA;النداء
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Ahmed, viens}{type=affix§!}
+;;answer;;;;???
+;2;question;;;;{?1§Monsieur le professeur}{type=affix§!}
+;;answer;;;;???
+;3;question;;;;{?1§Étudiants, écoutez}{type=affix§!}
+;;answer;;;;???
+;4;question;;;;{?1§Mesdames et messieurs}
+;;answer;;;;???

@@ -7,12 +7,12 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Le temps était beau}{type=affix§.}
-;;answer;;;;{?1§كان الجو جميلا}{type=affix§.}
+;;answer;;;;{?1§{كان الجو جميلا|كان الطقس جميلا|الجو كان جميلا|الطقس كان جميلا}}{type=affix§.}
 ;2;question;;;;{?1§Il était médecin}{type=affix§.}
-;;answer;;;;{?1§كان طبيبا}{type=affix§.}
+;;answer;;;;{?1§{كان طبيبا|هو كان طبيبا}}{type=affix§.}
 ;3;question;;;;{?1§La ville était petite}{type=affix§.}
-;;answer;;;;{?1§كانت المدينة صغيرة}{type=affix§.}
+;;answer;;;;{?1§{كانت المدينة صغيرة|المدينة كانت صغيرة}}{type=affix§.}
 ;4;question;;;;{?1§J'avais une voiture}{type=affix§.}
-;;answer;;;;{?1§{كان عندي سيارة|كانت عندي سيارة}}{type=affix§.}
+;;answer;;;;{?1§{كانت عندي سيارة|كان عندي سيارة|كانت لي سيارة|كان لي سيارة|كانت لدي سيارة|كان لدي سيارة}}{type=affix§.}
 ;5;question;;;;{?1§Ils étaient fatigués}{type=affix§.}
-;;answer;;;;{?1§كانوا متعبين}{type=affix§.}
+;;answer;;;;{?1§{كانوا متعبين|هم كانوا متعبين}}{type=affix§.}

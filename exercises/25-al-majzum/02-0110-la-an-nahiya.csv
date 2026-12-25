@@ -6,13 +6,13 @@
 ;;categories;;;;niv-b1
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§N'écris pas ! (à un homme)}
+;1;question;;;;{?1§N'écris pas}{type=affix§!}{type=clue§à un homme}
 ;;answer;;;;{?1§لا تكتب}{type=affix§!}
-;2;question;;;;{?1§Ne pars pas ! (à une femme)}
+;2;question;;;;{?1§Ne pars pas}{type=affix§!}{type=clue§à une femme}
 ;;answer;;;;{?1§لا تذهبي}{type=affix§!}
-;3;question;;;;{?1§Ne sortez pas ! (à des hommes)}
+;3;question;;;;{?1§Ne sortez pas}{type=affix§!}{type=clue§à des hommes}
 ;;answer;;;;{?1§لا تخرجوا}{type=affix§!}
-;4;question;;;;{?1§Ne bois pas le café ! (à un homme)}
+;4;question;;;;{?1§Ne bois pas le café}{type=affix§!}{type=clue§à un homme}
 ;;answer;;;;{?1§لا تشرب القهوة}{type=affix§!}
-;5;question;;;;{?1§N'oublie pas ! (à une femme)}
+;5;question;;;;{?1§N'oublie pas}{type=affix§!}{type=clue§à une femme}
 ;;answer;;;;{?1§لا تنسي}{type=affix§!}

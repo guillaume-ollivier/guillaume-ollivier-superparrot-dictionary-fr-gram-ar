@@ -1,0 +1,24 @@
+topic;item;attribute;section;index;locale;value
+0141-1;_;title;;;fr-FR;Nom verbal des formes dérivées
+;;;;;ar-SA;مصدر المزيد
+;;wording;;;fr-FR;Donnez le nom verbal
+;;;;;ar-SA;اكتب المصدر
+;;categories;;;;niv-b1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§درّس}
+;;answer;;;;???
+;2;question;;;;{?1§ساعد}
+;;answer;;;;???
+;3;question;;;;{?1§أرسل}
+;;answer;;;;???
+;4;question;;;;{?1§تعلّم}
+;;answer;;;;???
+;5;question;;;;{?1§تعاون}
+;;answer;;;;???
+;6;question;;;;{?1§اجتمع}
+;;answer;;;;???
+;7;question;;;;{?1§استعمل}
+;;answer;;;;???
+;8;question;;;;{?1§استقبل}
+;;answer;;;;???

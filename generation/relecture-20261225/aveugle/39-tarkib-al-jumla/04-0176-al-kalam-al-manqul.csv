@@ -1,0 +1,16 @@
+topic;item;attribute;section;index;locale;value
+0176-1;_;title;;;fr-FR;Discours rapporté
+;;;;;ar-SA;الكلام المنقول
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Il a dit qu'il viendrait demain}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Il m'a demandé si j'étais étudiant}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Il m'a demandé de partir}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Le ministère a annoncé que les écoles seraient fermées}{type=affix§.}
+;;answer;;;;???

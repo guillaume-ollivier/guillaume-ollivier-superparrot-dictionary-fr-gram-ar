@@ -14,5 +14,5 @@
 ;;answer;;;;{?1§ين}
 ;4;question;;;;جاء المعلم{?1§}{type=affix§.}{type=clue§lang=fr-FR§les deux instituteurs}
 ;;answer;;;;{?1§ان}
-;5;question;;;;الطالب{?1§} مجتهدون{type=affix§.}{type=clue§lang=fr-FR§les étudiants (pluriel sain)}
+;5;question;;;;المعلم{?1§} في المدرسة{type=affix§.}{type=clue§lang=fr-FR§les instituteurs}
 ;;answer;;;;{?1§ون}

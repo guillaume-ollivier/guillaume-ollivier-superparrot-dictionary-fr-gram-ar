@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0044-1;_;title;;;fr-FR;Démonstratifs pluriels et duels
+;;;;;ar-SA;أسماء الإشارة
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Ce sont des étudiants}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§ces hommes-là}
+;;answer;;;;???
+;3;question;;;;{?1§ces deux livres}
+;;answer;;;;???
+;4;question;;;;{?1§ces deux filles}
+;;answer;;;;???
+;5;question;;;;{?1§ces voitures}
+;;answer;;;;???

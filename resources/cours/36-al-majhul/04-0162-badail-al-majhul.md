@@ -3,7 +3,7 @@ lang: ar
 ---
 # Les alternatives au passif
 
-**1** La forme VII (§29.3) exprime souvent le passif d'un verbe de forme I : *اِنْكَسَرَ الكَأْسُ* (le verre s'est cassé).
+**1** La forme VII (§29.3) exprime souvent le passif d'un verbe de forme I : *اِنْكَسَرَتِ الكَأْسُ* (le verre s'est cassé ; *كَأْس* est féminin).
 
 **2** La presse emploie *تَمَّ* (il a été achevé) + **nom verbal**, ce qui évite le passif à voyelles invisibles :
 

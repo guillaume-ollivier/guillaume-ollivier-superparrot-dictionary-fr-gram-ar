@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0057-1;_;title;;;fr-FR;Bi-, li-, maʿa, ʿan
+;;;;;ar-SA;حروف الجر
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§en voiture}
+;;answer;;;;???
+;2;question;;;;{?1§pour l'étudiant}
+;;answer;;;;???
+;3;question;;;;{?1§avec mon ami}
+;;answer;;;;???
+;4;question;;;;{?1§au sujet de la leçon}
+;;answer;;;;???
+;5;question;;;;{?1§Ce cadeau est pour l'institutrice}{type=affix§.}
+;;answer;;;;???
+;6;question;;;;{?1§pour mon frère}
+;;answer;;;;???

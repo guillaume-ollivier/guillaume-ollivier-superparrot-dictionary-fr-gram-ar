@@ -6,15 +6,15 @@
 ;;categories;;;;niv-a1
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§aš-šams (le soleil)}
+;1;question;;;;{?1§aš-šams}{type=clue§le soleil}
 ;;answer;;;;{?1§الشمس}
-;2;question;;;;{?1§ar-raǧul (l'homme)}
+;2;question;;;;{?1§ar-raǧul}{type=clue§l'homme}
 ;;answer;;;;{?1§الرجل}
-;3;question;;;;{?1§an-nūr (la lumière)}
+;3;question;;;;{?1§an-nūr}{type=clue§la lumière}
 ;;answer;;;;{?1§النور}
-;4;question;;;;{?1§as-sayyāra (la voiture)}
+;4;question;;;;{?1§as-sayyāra}{type=clue§la voiture}
 ;;answer;;;;{?1§السيارة}
-;5;question;;;;{?1§aṭ-ṭabīb (le médecin)}
+;5;question;;;;{?1§aṭ-ṭabīb}{type=clue§le médecin}
 ;;answer;;;;{?1§الطبيب}
-;6;question;;;;{?1§ad-dars (la leçon)}
+;6;question;;;;{?1§ad-dars}{type=clue§la leçon}
 ;;answer;;;;{?1§الدرس}

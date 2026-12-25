@@ -3,11 +3,13 @@ lang: ar
 ---
 # But et limite : _li-_, _kay_, _ḥattā_
 
-**1** « Pour (que) » : *لِـ*, *كَيْ* ou *لِكَيْ* + subjonctif :
+**1** « Pour (que) » : *لِـ*, *كَيْ* ou *لِكَيْ* + subjonctif, équivalents :
 
 > *جِئْتُ لِأَدْرُسَ العَرَبِيَّةَ.*
 > _ǧiʾtu li-ʾadrusa l-ʿarabiyyata._
 > Je suis venu pour étudier l'arabe.
+
+« Venir » se dit *جَاءَ* ou, plus soutenu, *أَتَى* : *أَتَيْتُ لِأَدْرُسَ* (§31.5).
 
 **2** « Pour ne pas » : *لِئَلَّا* ou *لِكَيْ لَا* : *أَسْرَعْتُ لِكَيْ لَا أَتَأَخَّرَ* (je me suis dépêché pour ne pas être en retard).
 
@@ -17,4 +19,4 @@ lang: ar
 > _intaẓir ḥattā yaṣila l-qiṭāru._
 > Attends que le train arrive.
 
-**4** *حَتَّى* + nom = « jusqu'à » : *حَتَّى المَسَاءِ* (jusqu'au soir).
+**4** *حَتَّى* + nom = « jusqu'à » : *حَتَّى المَسَاءِ* (jusqu'au soir), comme *إِلَى المَسَاءِ* (§13.1).

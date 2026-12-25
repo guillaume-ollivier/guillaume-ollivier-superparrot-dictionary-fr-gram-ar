@@ -1,0 +1,24 @@
+topic;item;attribute;section;index;locale;value
+0036-1;_;title;;;fr-FR;Pluriels de personnes et en ma-
+;;;;;ar-SA;أوزان الجمع
+;;wording;;;fr-FR;Donnez le pluriel
+;;;;;ar-SA;اكتب الجمع
+;;categories;;;;niv-b1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§وزير}
+;;answer;;;;???
+;2;question;;;;{?1§صديق}
+;;answer;;;;???
+;3;question;;;;{?1§طبيب}
+;;answer;;;;???
+;4;question;;;;{?1§طالب}
+;;answer;;;;???
+;5;question;;;;{?1§مدرسة}
+;;answer;;;;???
+;6;question;;;;{?1§مكتب}
+;;answer;;;;???
+;7;question;;;;{?1§شارع}
+;;answer;;;;???
+;8;question;;;;{?1§مفتاح}
+;;answer;;;;???

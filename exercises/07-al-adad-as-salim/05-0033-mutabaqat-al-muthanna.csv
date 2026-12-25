@@ -13,4 +13,4 @@
 ;3;question;;;;{?1§Les deux voitures sont vieilles}{type=affix§.}
 ;;answer;;;;{?1§السيارتان قديمتان}{type=affix§.}
 ;4;question;;;;{?1§Les deux maisons sont petites}{type=affix§.}
-;;answer;;;;{?1§البيتان صغيران}{type=affix§.}
+;;answer;;;;{?1§{البيتان صغيران|المنزلان صغيران}}{type=affix§.}

@@ -28,7 +28,7 @@
 ;1;question;;;;{?1§le livre}
 ;;answer;;;;{?1§الكتاب}
 ;2;question;;;;{?1§une maison}
-;;answer;;;;{?1§بيت}
+;;answer;;;;{?1§{بيت|منزل}}
 ;3;question;;;;{?1§l'école}
 ;;answer;;;;{?1§المدرسة}
 ;4;question;;;;{?1§un stylo}

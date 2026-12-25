@@ -21,13 +21,13 @@
 0142-2;_;title;;;fr-FR;Participe en phrase
 ;;;;;ar-SA;اسم الفاعل في جملة
 ;;wording;;;fr-FR;Traduisez avec un participe
-;;;;;ar-SA;ترجم
+;;;;;ar-SA;ترجم باستعمال اسم الفاعل
 ;;categories;;;;niv-b1
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§Je vais au marché. (homme)}
+;1;question;;;;{?1§Je vais au marché}{type=affix§.}{type=clue§un homme parle}
 ;;answer;;;;{?1§{أنا ذاهب إلى السوق|انا ذاهب الى السوق}}{type=affix§.}
-;2;question;;;;{?1§Je vais au marché. (femme)}
+;2;question;;;;{?1§Je vais au marché}{type=affix§.}{type=clue§une femme parle}
 ;;answer;;;;{?1§{أنا ذاهبة إلى السوق|انا ذاهبة الى السوق}}{type=affix§.}
-;3;question;;;;{?1§Tu as compris ? (à un homme)}
-;;answer;;;;{?1§{هل أنت فاهم|هل انت فاهم|أنت فاهم|انت فاهم}}{type=affix§؟}
+;3;question;;;;{?1§Tu as compris}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§{هل أنت فاهم|هل انت فاهم|أنت فاهم|انت فاهم|أأنت فاهم|اانت فاهم}}{type=affix§؟}

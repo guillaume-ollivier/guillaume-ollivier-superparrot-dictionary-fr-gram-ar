@@ -17,4 +17,4 @@ lang: ar
 
 **3** Pluriel de **choses** : verbe au féminin singulier, quel que soit l'ordre : *وَصَلَتِ الطَّائِرَاتُ*, *الطَّائِرَاتُ وَصَلَتْ*.
 
-**4** Le féminin est facultatif quand un mot sépare le verbe d'un sujet féminin : *حَضَرَ الاِجْتِمَاعَ امْرَأَةٌ* est admis, mais *حَضَرَتْ* est plus courant.
+**4** Le féminin est facultatif quand un mot sépare le verbe d'un sujet féminin : *حَضَرَ الِاجْتِمَاعَ امْرَأَةٌ* est admis, mais *حَضَرَتْ* est plus courant.

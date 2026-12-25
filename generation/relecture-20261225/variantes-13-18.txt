@@ -1,0 +1,58 @@
+## §13.3  exercises/13-huruf-al-jarr/03-0058-zuruf-al-makan.csv
+  0058-1/3  derrière la maison | خلف البيت ⇒ وراء البيت   وراء (nulle part)
+
+## §13.4  exercises/13-huruf-al-jarr/04-0059-hunaka.csv
+  0059-1/5  Dans la ville, il y a un grand marché | في المدينة سوق كبيرة ⇒ في المدينة سوق كبير   كبير (nulle part)
+  0059-1/5  Dans la ville, il y a un grand marché | في المدينة سوق كبيرة ⇒ هناك سوق كبير في المدينة   كبير (nulle part)
+
+## §13.5  exercises/13-huruf-al-jarr/05-0060-al-milkiyya.csv
+  0060-1/3  J'ai un frère | لي أخ ⇒ عندي أخ   عندي (nulle part)
+  0060-1/6  Elle a deux sœurs | عندها أختان ⇒ لها أختان   لها (nulle part)
+
+## §14.1  exercises/14-al-istifham/01-0061-hal.csv
+  0061-1/1  Es-tu étudiant | هل أنت طالب ⇒ أأنت طالب   أأنت (nulle part)
+  0061-1/3  As-tu une voiture | هل عندك سيارة ⇒ أعندك سيارة   أعندك (nulle part)
+  0061-1/4  Y a-t-il un restaurant ici | هل هناك مطعم هنا ⇒ أهناك مطعم هنا   أهناك (nulle part)
+  0061-1/5  Est-elle égyptienne | هل هي مصرية ⇒ أهي مصرية   أهي (nulle part)
+
+## §14.3  exercises/14-al-istifham/03-0063-ayna-mata-kayfa.csv
+  0063-1/5  Où vas-tu | إلى أين تذهب ⇒ اين تذهب   اين (nulle part)
+
+## §14.4  exercises/14-al-istifham/04-0064-kam.csv
+  0064-1/2  Combien de frères as-tu | كم أخا لك ⇒ كم أخا عندك   عندك (nulle part)
+
+## §14.5  exercises/14-al-istifham/05-0065-limadha-ayy.csv
+  0065-1/3  Quelle voiture | أي سيارة ⇒ أية سيارة   أية (nulle part)
+  0065-1/4  Dans quelle ville | في أي مدينة ⇒ في أية مدينة   أية (nulle part)
+
+## §16.3  exercises/16-al-adad-2/03-0072-mia-alf.csv
+  0072-1/1  cent dollars | مائة دولار ⇒ مئة دولار   مئة (nulle part)
+  0072-1/4  deux cents | مائتان ⇒ مئتان   مئتان (nulle part)
+
+## §16.4  exercises/16-al-adad-2/04-0073-at-tartib-wal-ayyam.csv
+  0073-1/4  la première fois | المرة الأولى ⇒ أول مرة   أول (nulle part), مرة (nulle part)
+  0073-2/1  dimanche | الأحد ⇒ يوم الاحد   الاحد (nulle part)
+  0073-2/4  mercredi | الأربعاء ⇒ يوم الاربعاء   الاربعاء (nulle part)
+
+## §17.2  exercises/17-al-madi/02-0076-al-madi-al-mufrad.csv
+  0076-2/4  Tu es allé au marché | هل ذهبت إلى السوق ⇒ ذهبت الى السوق   الى (nulle part)
+  0076-2/4  Tu es allé au marché | هل ذهبت إلى السوق ⇒ أذهبت إلى السوق   أذهبت (nulle part)
+
+## §17.6  exercises/17-al-madi/06-0080-qad.csv
+  0080-1/1  Le train est déjà arrivé | قد وصل القطار ⇒ لقد وصل القطار   لقد (nulle part)
+  0080-1/2  Il est déjà sorti | قد خرج ⇒ لقد خرج   لقد (nulle part)
+  0080-1/3  Nous sommes déjà allés au marché | قد ذهبنا إلى السوق ⇒ لقد ذهبنا إلى السوق   لقد (nulle part)
+  0080-1/4  J'ai déjà bu le café | قد شربت القهوة ⇒ لقد شربت القهوة   لقد (nulle part)
+
+## §18.2  exercises/18-al-mudari/02-0082-al-mudari-al-mufrad.csv
+  0082-2/1  J'écris une lettre | أكتب رسالة ⇒ انا اكتب رسالة   اكتب (plus loin §26.1)
+  0082-2/2  Bois-tu du café | هل تشربين القهوة ⇒ أتشربين القهوة   أتشربين (nulle part)
+  0082-2/3  Elle va à l'école | تذهب إلى المدرسة ⇒ هي تذهب الى المدرسة   الى (nulle part)
+
+## §18.3  exercises/18-al-mudari/03-0083-al-mudari-al-jam.csv
+  0083-2/3  Vous sortez | هل تخرجون ⇒ أتخرجون   أتخرجون (nulle part)
+
+## §18.6  exercises/18-al-mudari/06-0086-maani-al-mudari.csv
+  0086-1/1  Je bois du café tous les matins | أشرب القهوة كل صباح ⇒ انا اشرب القهوة كل صباح   اشرب (nulle part)
+  0086-1/2  Il va à l'école tous les jours | يذهب إلى المدرسة كل يوم ⇒ هو يذهب الى المدرسة كل يوم   الى (nulle part)
+  0086-1/3  Il est entré en riant | دخل يضحك ⇒ دخل ضاحكا   ضاحكا (nulle part)

@@ -7,8 +7,8 @@ lang: ar
 
 | salutation | réponse |
 | --- | --- |
-| *صَبَاحُ الخَيْرِ* _ṣabāḥu l-ḫayr_ (bonjour, litt. « matin du bien ») | *صَبَاحُ النُّورِ* _ṣabāḥu n-nūr_ (« matin de la lumière ») |
-| *مَسَاءُ الخَيْرِ* _masāʾu l-ḫayr_ (bonsoir) | *مَسَاءُ النُّورِ* _masāʾu n-nūr_ |
+| *صَبَاحُ الخَيْرِ* _ṣabāḥu l-ḫayri_ (bonjour, litt. « matin du bien ») | *صَبَاحُ النُّورِ* _ṣabāḥu n-nūri_ (« matin de la lumière ») |
+| *مَسَاءُ الخَيْرِ* _masāʾu l-ḫayri_ (bonsoir) | *مَسَاءُ النُّورِ* _masāʾu n-nūri_ |
 
 **2** Pour la nuit :
 

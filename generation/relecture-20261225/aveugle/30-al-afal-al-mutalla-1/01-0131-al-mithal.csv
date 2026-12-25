@@ -1,0 +1,31 @@
+topic;item;attribute;section;index;locale;value
+0131-1;_;title;;;fr-FR;Verbes assimilés
+;;;;;ar-SA;المثال
+;;wording;;;fr-FR;Conjuguez à l'inaccompli ({lang=ar-SA§هو})
+;;;;;ar-SA;صرّف في المضارع
+;;categories;;;;niv-b1
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§وصل}
+;;answer;;;;???
+;2;question;;;;{?1§وجد}
+;;answer;;;;???
+;3;question;;;;{?1§وقف}
+;;answer;;;;???
+;4;question;;;;{?1§وضع}
+;;answer;;;;???
+;5;question;;;;{?1§ولد}
+;;answer;;;;???
+0131-2;_;title;;;fr-FR;Phrases
+;;;;;ar-SA;جمل
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Quand le train arrive-t-il}{type=affix§?}
+;;answer;;;;???
+;2;question;;;;{?1§Pose le livre sur la table}{type=affix§!}
+;;answer;;;;???
+;3;question;;;;{?1§Je ne trouve pas la clé}{type=affix§.}
+;;answer;;;;???

@@ -5,8 +5,8 @@ lang: ar
 
 **1** Le nom : *اِسْمِي* _ismī_ (mon nom [est]) — pas de verbe « être » au présent (§5.4).
 
-> *اِسْمِي سَارَة.*
-> _ismī sāra._
+> *اِسْمِي سَارَةُ.*
+> _ismī sāratu._
 > Je m'appelle Sarah.
 
 **2** La question distingue l'interlocuteur et l'interlocutrice :

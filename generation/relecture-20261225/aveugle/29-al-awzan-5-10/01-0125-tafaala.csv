@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0125-1;_;title;;;fr-FR;Forme V
+;;;;;ar-SA;الوزن تفعّل
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-b1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§J'apprends l'arabe}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Parles-tu français ? (à une femme)}
+;;answer;;;;???
+;3;question;;;;{?1§Le train est en retard}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Il a appris à nager}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Nous parlons arabe}{type=affix§.}
+;;answer;;;;???

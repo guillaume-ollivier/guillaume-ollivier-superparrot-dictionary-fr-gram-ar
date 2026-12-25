@@ -13,7 +13,7 @@ lang: ar
 | *هُوَ* | _huwa_ | il, lui |
 | *هِيَ* | _hiya_ | elle |
 
-**2** Il n'existe pas de « vous » de politesse en arabe standard : on tutoie tout le monde, y compris un inconnu ou un ministre ; la politesse passe par des formules (*حَضْرَتُكَ* _ḥaḍratuka_ « Votre Excellence », à l'oral).
+**2** L'arabe standard n'a pas de « vous » de politesse comme le français : on tutoie en règle générale tout le monde, y compris un inconnu ou un ministre ; la politesse passe par des formules. Le pluriel (*أَنْتُمْ*) adressé par respect à une seule personne reste réservé aux contextes très officiels ; à l'oral, surtout en Égypte, on dit *حَضْرَتُكَ* _ḥaḍratuka_ (litt. « votre présence »).
 
 **3** *أَنْتَ* et *أَنْتِ* s'écrivent pareil sans voyelles : *أنت*.
 

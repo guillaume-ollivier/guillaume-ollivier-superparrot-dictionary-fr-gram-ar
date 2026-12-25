@@ -6,13 +6,13 @@
 ;;categories;;;;niv-b2
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§عايز (مصر)}
+;1;question;;;;{?1§عايز}{type=clue§مصر}
 ;;answer;;;;{?1§{أريد|اريد}}
-;2;question;;;;{?1§بدي (الشام)}
+;2;question;;;;{?1§بدي}{type=clue§الشام}
 ;;answer;;;;{?1§{أريد|اريد}}
-;3;question;;;;{?1§دابا (المغرب)}
+;3;question;;;;{?1§دابا}{type=clue§المغرب}
 ;;answer;;;;{?1§{الآن|الان}}
-;4;question;;;;{?1§دلوقتي (مصر)}
+;4;question;;;;{?1§دلوقتي}{type=clue§مصر}
 ;;answer;;;;{?1§{الآن|الان}}
-;5;question;;;;{?1§هلق (الشام)}
+;5;question;;;;{?1§هلق}{type=clue§الشام}
 ;;answer;;;;{?1§{الآن|الان}}

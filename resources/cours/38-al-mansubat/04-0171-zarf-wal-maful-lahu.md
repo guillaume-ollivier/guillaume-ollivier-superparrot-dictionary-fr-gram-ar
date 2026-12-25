@@ -13,7 +13,7 @@ lang: ar
 | *يَوْمَ الجُمُعَةِ* | vendredi |
 | *أَمَامَ البَيْتِ* | devant la maison |
 
-**2** Le complément de **cause** (_mafʿūl li-ʾaǧlihi_) : nom verbal indéfini à l'accusatif = « par, pour » :
+**2** Le complément de **cause** (_mafʿūl li-ʾaǧlihi_) : nom verbal à l'accusatif, le plus souvent indéfini = « par, pour » :
 
 > *وَقَفَ الطُّلَّابُ احْتِرَامًا لِلْمُعَلِّمِ.*
 > _waqafa ṭ-ṭullābu ḥtirāman lil-muʿallimi._

@@ -1,0 +1,23 @@
+topic;item;attribute;section;index;locale;value
+0119-1;_;title;;;fr-FR;Trouver la racine
+;;;;;ar-SA;استخراج الجذر
+;;wording;;;fr-FR;Donnez la racine (trois lettres collées)
+;;;;;ar-SA;اكتب الجذر
+;;categories;;;;niv-b1
+;;answer_media;;;;touch
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§استقبال}
+;;answer;;;;???
+;2;question;;;;{?1§ملعب}
+;;answer;;;;???
+;3;question;;;;{?1§مسجد}
+;;answer;;;;???
+;4;question;;;;{?1§معلومات}
+;;answer;;;;???
+;5;question;;;;{?1§استعمال}
+;;answer;;;;???
+;6;question;;;;{?1§تجارة}
+;;answer;;;;???
+;7;question;;;;{?1§مفتاح}
+;;answer;;;;???

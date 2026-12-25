@@ -1,0 +1,20 @@
+topic;item;attribute;section;index;locale;value
+0021-1;_;title;;;fr-FR;Pronoms pluriels
+;;;;;ar-SA;الضمائر الجمع
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§nous}
+;;answer;;;;???
+;2;question;;;;{?1§vous (des hommes)}
+;;answer;;;;???
+;3;question;;;;{?1§vous (des femmes)}
+;;answer;;;;???
+;4;question;;;;{?1§ils}
+;;answer;;;;???
+;5;question;;;;{?1§elles}
+;;answer;;;;???
+;6;question;;;;{?1§Nous sommes d'Égypte}{type=affix§.}
+;;answer;;;;???

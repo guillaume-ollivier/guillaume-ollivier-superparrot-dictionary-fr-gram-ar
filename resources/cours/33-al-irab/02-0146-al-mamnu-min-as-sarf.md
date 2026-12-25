@@ -13,7 +13,7 @@ lang: ar
 - les pluriels *مَفَاعِل*, *مَفَاعِيل*, *فُعَلَاء*, *أَفْعِلَاء* (§8.3) ;
 - les adjectifs *أَفْعَل* (couleurs, comparatifs) : *أَحْمَرُ* ;
 - les noms en *ـَاء* féminin : *صَحْرَاءُ* ;
-- la plupart des noms propres étrangers ou féminins : *أَحْمَدُ*, *فَاطِمَةُ*, *مِصْرُ*, *بَارِيسُ*.
+- la plupart des noms propres féminins (*فَاطِمَةُ*, *مِصْرُ*) ou étrangers (*بَارِيسُ*), et ceux qui ont la forme d'un verbe (*أَحْمَدُ*, schème *أَفْعَل*).
 
 > *سَافَرْتُ إِلَى مِصْرَ.*
 > _sāfartu ʾilā miṣra._

@@ -14,7 +14,9 @@ lang: ar
 | tournure | nuance | exemple |
 | --- | --- | --- |
 | *عِنْدَ* + suffixe | possession courante | *عِنْدَهُ بَيْتٌ* (il a une maison) |
-| *لِـ* + suffixe | lien durable, parenté | *لِي أَخٌ* (j'ai un frère) |
+| *لِـ* + suffixe | lien durable, parenté, propriété | *لِي أَخٌ* (j'ai un frère) |
 | *مَعَ* + suffixe | sur soi, en ce moment | *مَعِي قَلَمٌ* (j'ai un stylo sur moi) |
 
-**3** Avec un nom possesseur : *عِنْدَ أَحْمَدَ سَيَّارَةٌ* (Ahmed a une voiture). Au passé : *كَانَ عِنْدِي* (§21.1). Négation : *لَيْسَ عِنْدِي* (je n'ai pas) (§20.2).
+*عِنْدَ* est le plus général : il sert aussi pour la parenté (*عِنْدِي أَخٌ*, j'ai un frère). *لَدَى* _ladā_, plus soutenu et très courant à l'écrit, s'emploie comme *عِنْدَ* : *لَدَيَّ سَيَّارَةٌ* _ladayya sayyāratun_ (j'ai une voiture), *لَدَيْهِ* (il a), *لَدَيْنَا* (nous avons).
+
+**3** Avec un nom possesseur : *عِنْدَ أَحْمَدَ سَيَّارَةٌ* (Ahmed a une voiture). Au passé : *كَانَ عِنْدِي* (§21.2). Négation : *لَيْسَ عِنْدِي* (je n'ai pas) (§20.3).

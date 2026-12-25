@@ -15,4 +15,4 @@ lang: ar
 > _aṭ-ṭullābu llaḏīna naǧaḥū suʿadāʾu._
 > Les étudiants qui ont réussi sont heureux.
 
-**2** Dans la langue courante, *الَّذِينَ* remplace souvent *اللَّوَاتِي* ; l'arabe écrit les distingue.
+**2** *الَّذِينَ* vaut aussi pour un groupe mixte (le masculin l'emporte) ; pour des femmes seules, on emploie *اللَّوَاتِي* ou *اللَّاتِي*, équivalents. Un pluriel de choses prend *الَّتِي* (§34.1).

@@ -3,7 +3,7 @@ lang: ar
 ---
 # Le principe du pluriel brisé
 
-**1** La majorité des noms arabes forment leur pluriel en **modifiant l'intérieur du mot** : les consonnes de la racine restent, les voyelles changent. C'est le **pluriel brisé** (_ǧamʿ at-taksīr_).
+**1** Beaucoup de noms arabes (environ quatre sur dix parmi les plus fréquents) forment leur pluriel en **modifiant l'intérieur du mot** : les consonnes de la racine restent, les voyelles changent, et une lettre s'ajoute souvent (le _أ_ de *أَوْلَادٌ*, le _و_ de *بُيُوتٌ*). C'est le **pluriel brisé** (_ǧamʿ at-taksīr_).
 
 | singulier | pluriel |
 | --- | --- |
@@ -18,4 +18,4 @@ lang: ar
 > _fī l-maktabati kutubun kaṯīratun._
 > Dans la bibliothèque, il y a beaucoup de livres.
 
-**3** Le pluriel brisé n'est pas prévisible à 100 % : il s'apprend avec chaque mot. Dans ce cours, le vocabulaire le donne après _ج_ (pour *جَمْع* « pluriel »).
+**3** Le pluriel brisé n'est pas prévisible à 100 % : il s'apprend avec chaque mot. Dans ce cours, le vocabulaire donne chaque pluriel comme un mot à part, relié à son singulier ; les dictionnaires arabes le notent après _ج_ (pour *جَمْع* « pluriel »).

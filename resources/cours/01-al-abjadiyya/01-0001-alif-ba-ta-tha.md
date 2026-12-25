@@ -15,7 +15,7 @@ lang: ar
 | *[ar] ت /taːʔ/* | _tāʾ_ | t | ت | تـ | ـتـ | ـت |
 | *[ar] ث /θaːʔ/* | _ṯāʾ_ | th anglais de *[en] think /θɪŋk/* | ث | ثـ | ـثـ | ـث |
 
-**4** L'**alif** _ا_ (_ʾalif_) est un trait vertical. Au milieu d'un mot, il note le **a long** (_ā_) : *[ar] بَاب /baːb/* _bāb_ (porte).
+**4** L'**alif** *[ar] ا /ʔalif/* (_ʾalif_) est un trait vertical. Après une consonne, au milieu ou en fin de mot, il note le **a long** (_ā_) : *[ar] بَاب /baːb/* _bāb_ (porte). En tête de mot, il sert de support à la _hamza_ (§2.4).
 
 > *بَابٌ*
 > _bābun_

@@ -6,17 +6,17 @@
 ;;categories;;;;niv-a1
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§أنا (يكتب)}
+;1;question;;;;أنا {?1§يكتب}
 ;;answer;;;;{?1§{أكتب|اكتب}}
-;2;question;;;;{?1§أنت، مذكر (يكتب)}
+;2;question;;;;أنت {?1§يكتب}{type=clue§lang=fr-FR§à un homme}
 ;;answer;;;;{?1§تكتب}
-;3;question;;;;{?1§أنت، مؤنث (يكتب)}
+;3;question;;;;أنت {?1§يكتب}{type=clue§lang=fr-FR§à une femme}
 ;;answer;;;;{?1§تكتبين}
-;4;question;;;;{?1§هي (يشرب)}
+;4;question;;;;هي {?1§يشرب}
 ;;answer;;;;{?1§تشرب}
-;5;question;;;;{?1§أنت، مؤنث (يشرب)}
+;5;question;;;;أنت {?1§يشرب}{type=clue§lang=fr-FR§à une femme}
 ;;answer;;;;{?1§تشربين}
-;6;question;;;;{?1§أنا (يذهب)}
+;6;question;;;;أنا {?1§يذهب}
 ;;answer;;;;{?1§{أذهب|اذهب}}
 0082-2;_;title;;;fr-FR;Phrases au présent
 ;;;;;ar-SA;جمل في المضارع
@@ -26,10 +26,10 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§J'écris une lettre}{type=affix§.}
-;;answer;;;;{?1§{أكتب رسالة|اكتب رسالة}}{type=affix§.}
-;2;question;;;;{?1§Bois-tu du café ? (à une femme)}
-;;answer;;;;{?1§هل تشربين القهوة}{type=affix§؟}
+;;answer;;;;{?1§{أكتب رسالة|اكتب رسالة|أنا أكتب رسالة|انا اكتب رسالة}}{type=affix§.}
+;2;question;;;;{?1§Bois-tu du café}{type=affix§?}{type=clue§à une femme}
+;;answer;;;;{?1§{هل تشربين القهوة|أتشربين القهوة|اتشربين القهوة|هل تشربين قهوة|أتشربين قهوة|اتشربين قهوة}}{type=affix§؟}
 ;3;question;;;;{?1§Elle va à l'école}{type=affix§.}
-;;answer;;;;{?1§{تذهب إلى المدرسة|تذهب الى المدرسة}}{type=affix§.}
+;;answer;;;;{?1§{تذهب إلى المدرسة|تذهب الى المدرسة|هي تذهب إلى المدرسة|هي تذهب الى المدرسة}}{type=affix§.}
 ;4;question;;;;{?1§Il sort}{type=affix§.}
-;;answer;;;;{?1§يخرج}{type=affix§.}
+;;answer;;;;{?1§{يخرج|هو يخرج}}{type=affix§.}

@@ -7,11 +7,11 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§la grande maison}
-;;answer;;;;{?1§البيت الكبير}
+;;answer;;;;{?1§{البيت الكبير|المنزل الكبير}}
 ;2;question;;;;{?1§La maison est grande}{type=affix§.}
-;;answer;;;;{?1§البيت كبير}{type=affix§.}
+;;answer;;;;{?1§{البيت كبير|المنزل كبير}}{type=affix§.}
 ;3;question;;;;{?1§La maison neuve est grande}{type=affix§.}
-;;answer;;;;{?1§البيت الجديد كبير}{type=affix§.}
+;;answer;;;;{?1§{البيت الجديد كبير|المنزل الجديد كبير}}{type=affix§.}
 ;4;question;;;;{?1§La petite chambre est belle}{type=affix§.}
 ;;answer;;;;{?1§الغرفة الصغيرة جميلة}{type=affix§.}
 ;5;question;;;;{?1§La vieille voiture est petite}{type=affix§.}

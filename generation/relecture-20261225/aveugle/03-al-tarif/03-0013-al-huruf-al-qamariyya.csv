@@ -1,0 +1,25 @@
+topic;item;attribute;section;index;locale;value
+0013-1;_;title;;;fr-FR;Solaire ou lunaire
+;;;;;ar-SA;شمسية أو قمرية
+;;wording;;;fr-FR;Le l de l'article se prononce-t-il ? Écrivez {lang=ar-SA§« نعم »} ou {lang=ar-SA§« لا »}
+;;;;;ar-SA;هل تُنطق اللام؟
+;;categories;;;;niv-a1
+;;question_media;;;;visual
+;;question;1;;ar-SA;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§القمر}
+;;answer;;;;???
+;2;question;;;;{?1§الشمس}
+;;answer;;;;???
+;3;question;;;;{?1§الكتاب}
+;;answer;;;;???
+;4;question;;;;{?1§الرجل}
+;;answer;;;;???
+;5;question;;;;{?1§البيت}
+;;answer;;;;???
+;6;question;;;;{?1§السوق}
+;;answer;;;;???
+;7;question;;;;{?1§الأم}
+;;answer;;;;???
+;8;question;;;;{?1§النور}
+;;answer;;;;???

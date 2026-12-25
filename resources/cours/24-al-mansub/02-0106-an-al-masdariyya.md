@@ -23,4 +23,8 @@ lang: ar
 > _yaǧibu ʾan tadrusū._
 > Vous devez étudier.
 
+On peut préciser qui doit agir avec *عَلَى* + suffixe : *يَجِبُ عَلَيْكُمْ أَنْ تَدْرُسُوا*, même sens.
+
 **3** Le sujet peut différer : *أُرِيدُ أَنْ تَذْهَبَ* (je veux que tu partes).
+
+**4** Quand le sujet est le même, le nom verbal peut remplacer *أَنْ* + verbe : *أُحِبُّ السَّفَرَ* (j'aime voyager) (§24.4).

@@ -7,15 +7,15 @@
 ;;answer_media;;;;touch
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§šukran (merci)}
+;1;question;;;;{?1§šukran}{type=clue§merci}
 ;;answer;;;;{?1§شكرا}
-;2;question;;;;{?1§ǧiddan (très)}
+;2;question;;;;{?1§ǧiddan}{type=clue§très}
 ;;answer;;;;{?1§جدا}
-;3;question;;;;{?1§ahlan (bienvenue)}
-;;answer;;;;{?1§{اهلا|أهلا}}
-;4;question;;;;{?1§darrasa (il a enseigné)}
+;3;question;;;;{?1§ahlan}{type=clue§bienvenue}
+;;answer;;;;{?1§{أهلا|اهلا}}
+;4;question;;;;{?1§darrasa}{type=clue§il a enseigné}
 ;;answer;;;;{?1§درس}
-;5;question;;;;{?1§kitābun (un livre)}
+;5;question;;;;{?1§kitābun}{type=clue§un livre}
 ;;answer;;;;{?1§كتاب}
-;6;question;;;;{?1§ʿafwan (de rien)}
+;6;question;;;;{?1§ʿafwan}{type=clue§de rien}
 ;;answer;;;;{?1§عفوا}

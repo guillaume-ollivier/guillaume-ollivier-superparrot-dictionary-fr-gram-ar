@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0024-1;_;title;;;fr-FR;Masculin et féminin
+;;;;;ar-SA;المذكر والمؤنث
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Je suis fatigué}{type=affix§.}
+;;answer;;;;???
+;2;question;;;;{?1§Je suis fatiguée}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Tu es étudiante}{type=affix§?}
+;;answer;;;;???
+;4;question;;;;{?1§Oui, je suis étudiante}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Elle est ingénieure}{type=affix§.}
+;;answer;;;;???

@@ -19,4 +19,4 @@ lang: ar
 | *فِي المُسْتَقْبَلِ* | à l'avenir |
 | *بَعْدَ سَنَةٍ* | dans un an |
 
-**3** Les repères de temps sans préposition sont à l'**accusatif** (§38.4) : *غَدًا*, *الأُسْبُوعَ القَادِمَ*.
+**3** Les repères de temps sans préposition sont à l'**accusatif** (§38.4) : *غَدًا*, *الأُسْبُوعَ القَادِمَ*. Avec *فِي*, ils passent au génitif : *فِي الأُسْبُوعِ القَادِمِ*. Leur place est libre (§18.6) : *سَيَأْتِي غَدًا* ou *غَدًا سَيَأْتِي* (il viendra demain).

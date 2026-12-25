@@ -3,7 +3,7 @@ lang: ar
 ---
 # Le premier terme : ni article ni _tanwīn_
 
-**1** Le premier terme (_muḍāf_) ne prend **jamais** l'article ni le _tanwīn_ : il est défini par son complément.
+**1** Le premier terme (_muḍāf_) ne prend **jamais** l'article ni le _tanwīn_ : il est défini si son complément l'est, indéfini sinon.
 
 | juste | faux |
 | --- | --- |
@@ -16,7 +16,7 @@ lang: ar
 | *كِتَابُ الطَّالِبِ* (le livre de l'étudiant) | *كِتَابُ طَالِبٍ* (un livre d'étudiant) |
 | *بَيْتُ الطَّبِيبِ* (la maison du médecin) | *بَيْتُ طَبِيبٍ* (une maison de médecin) |
 
-**3** Un nom propre est défini par lui-même :
+**3** Un nom propre est défini par lui-même, qu'il ait l'article (*القَاهِرَة*) ou non (*بَيْرُوت*) (§11.3) :
 
 > *جَامِعَةُ القَاهِرَةِ كَبِيرَةٌ.*
 > _ǧāmiʿatu l-qāhirati kabīratun._

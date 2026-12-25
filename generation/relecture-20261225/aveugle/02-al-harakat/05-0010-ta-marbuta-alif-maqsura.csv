@@ -1,0 +1,21 @@
+topic;item;attribute;section;index;locale;value
+0010-1;_;title;;;fr-FR;Tāʾ marbūṭa et alif maqṣūra
+;;;;;ar-SA;التاء المربوطة والألف المقصورة
+;;wording;;;fr-FR;Écrivez en arabe
+;;;;;ar-SA;اكتب بالعربية
+;;categories;;;;niv-a1
+;;answer_media;;;;touch
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§madrasa (école)}
+;;answer;;;;???
+;2;question;;;;{?1§sayyāra (voiture)}
+;;answer;;;;???
+;3;question;;;;{?1§ʿalā (sur)}
+;;answer;;;;???
+;4;question;;;;{?1§mustašfā (hôpital)}
+;;answer;;;;???
+;5;question;;;;{?1§ṭāwila (table)}
+;;answer;;;;???
+;6;question;;;;{?1§maʿnā (sens)}
+;;answer;;;;???

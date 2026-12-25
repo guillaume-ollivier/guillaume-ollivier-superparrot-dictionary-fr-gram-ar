@@ -26,8 +26,8 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§J'étais à la maison}{type=affix§.}
-;;answer;;;;{?1§كنت في البيت}{type=affix§.}
+;;answer;;;;{?1§{كنت في البيت|أنا كنت في البيت|انا كنت في البيت|كنت في المنزل|أنا كنت في المنزل|انا كنت في المنزل}}{type=affix§.}
 ;2;question;;;;{?1§Nous étions au marché}{type=affix§.}
-;;answer;;;;{?1§كنا في السوق}{type=affix§.}
+;;answer;;;;{?1§{كنا في السوق|نحن كنا في السوق}}{type=affix§.}
 ;3;question;;;;{?1§Où étais-tu}{type=affix§?}
 ;;answer;;;;{?1§{أين كنت|اين كنت}}{type=affix§؟}

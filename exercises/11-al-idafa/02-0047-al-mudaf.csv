@@ -1,15 +1,15 @@
 ﻿topic;item;attribute;section;index;locale;value
 0047-1;_;title;;;fr-FR;Défini ou indéfini
 ;;;;;ar-SA;معرفة أو نكرة
-;;wording;;;fr-FR;Traduisez
-;;;;;ar-SA;ترجم
+;;wording;;;fr-FR;Traduisez avec une annexion
+;;;;;ar-SA;ترجم مستعملًا الإضافة
 ;;categories;;;;niv-a2
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§la maison du médecin}
-;;answer;;;;{?1§بيت الطبيب}
+;;answer;;;;{?1§{بيت الطبيب|منزل الطبيب}}
 ;2;question;;;;{?1§une maison de médecin}
-;;answer;;;;{?1§بيت طبيب}
+;;answer;;;;{?1§{بيت طبيب|منزل طبيب}}
 ;3;question;;;;{?1§un livre d'étudiant}
 ;;answer;;;;{?1§كتاب طالب}
 ;4;question;;;;{?1§l'université du Caire}

@@ -15,7 +15,7 @@ lang: ar
 | *مَبْرُوك* | béni | « félicitations » ; réponse *اللّٰهُ يُبَارِكُ فِيكَ* |
 
 > *أَرَاكَ غَدًا، إِنْ شَاءَ اللّٰهُ.*
-> _ʾarāka ġadan, ʾin šāʾa llāh._
+> _ʾarāka ġadan, ʾin šāʾa llāhu._
 > À demain, j'espère. (litt. je te verrai demain, si Dieu le veut)
 
 **2** Pour souhaiter bon appétit : *بِالهَنَاءِ وَالشِّفَاءِ* ; bon rétablissement : *سَلَامَتُكَ*.

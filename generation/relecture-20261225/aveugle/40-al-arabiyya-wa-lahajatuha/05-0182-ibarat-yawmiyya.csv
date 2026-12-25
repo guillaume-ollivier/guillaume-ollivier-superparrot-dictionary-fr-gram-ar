@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0182-1;_;title;;;fr-FR;Formules courantes
+;;;;;ar-SA;العبارات اليومية
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§si Dieu le veut}
+;;answer;;;;???
+;2;question;;;;{?1§Félicitations}{type=affix§!}
+;;answer;;;;???
+;3;question;;;;{?1§au nom de Dieu}
+;;answer;;;;???
+;4;question;;;;{?1§Dieu merci}
+;;answer;;;;???
+;5;question;;;;{?1§À demain, j'espère}{type=affix§.}
+;;answer;;;;???

@@ -9,6 +9,6 @@
 ;1;question;;;;{?1§L'exposition a été inaugurée}{type=affix§.}
 ;;answer;;;;{?1§تم افتتاح المعرض}{type=affix§.}
 ;2;question;;;;{?1§Un nouveau pont sera construit}{type=affix§.}
-;;answer;;;;{?1§سيتم بناء جسر جديد}{type=affix§.}
+;;answer;;;;{?1§{سيتم بناء جسر جديد|سوف يتم بناء جسر جديد}}{type=affix§.}
 ;3;question;;;;{?1§Il a été reçu par le président}{type=affix§.}
 ;;answer;;;;{?1§تم استقباله من قبل الرئيس}{type=affix§.}

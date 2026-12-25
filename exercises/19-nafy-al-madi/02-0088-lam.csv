@@ -6,17 +6,17 @@
 ;;categories;;;;niv-a2
 ;;question;1;;ar-SA;
 ;;answer;1;;ar-SA;
-;1;question;;;;{?1§ما ذهبت (أنا)}
+;1;question;;;;{?1§ما ذهبت}{type=clue§أنا}
 ;;answer;;;;{?1§{لم أذهب|لم اذهب}}
-;2;question;;;;{?1§ما كتب (هو)}
+;2;question;;;;{?1§ما كتب}{type=clue§هو}
 ;;answer;;;;{?1§لم يكتب}
-;3;question;;;;{?1§ما فهمنا (نحن)}
+;3;question;;;;{?1§ما فهمنا}{type=clue§نحن}
 ;;answer;;;;{?1§لم نفهم}
-;4;question;;;;{?1§ما خرجوا (هم)}
+;4;question;;;;{?1§ما خرجوا}{type=clue§هم}
 ;;answer;;;;{?1§لم يخرجوا}
-;5;question;;;;{?1§ما شربت (أنتِ)}
+;5;question;;;;{?1§ما شربت}{type=clue§أنتِ}
 ;;answer;;;;{?1§لم تشربي}
-;6;question;;;;{?1§ما درستم (أنتم)}
+;6;question;;;;{?1§ما درستم}{type=clue§أنتم}
 ;;answer;;;;{?1§لم تدرسوا}
 0088-2;_;title;;;fr-FR;Nier le passé
 ;;;;;ar-SA;نفي الماضي
@@ -26,8 +26,8 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Je n'ai pas compris}{type=affix§.}
-;;answer;;;;{?1§{لم أفهم|لم افهم}}{type=affix§.}
+;;answer;;;;{?1§{لم أفهم|لم افهم|أنا لم أفهم|انا لم افهم}}{type=affix§.}
 ;2;question;;;;{?1§Il n'est pas sorti}{type=affix§.}
-;;answer;;;;{?1§لم يخرج}{type=affix§.}
+;;answer;;;;{?1§{لم يخرج|هو لم يخرج}}{type=affix§.}
 ;3;question;;;;{?1§Ils ne sont pas allés au marché}{type=affix§.}
-;;answer;;;;{?1§{لم يذهبوا إلى السوق|لم يذهبوا الى السوق}}{type=affix§.}
+;;answer;;;;{?1§{لم يذهبوا إلى السوق|لم يذهبوا الى السوق|هم لم يذهبوا إلى السوق|هم لم يذهبوا الى السوق}}{type=affix§.}

@@ -7,9 +7,9 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§mon frère aîné}
-;;answer;;;;{?1§{أخي الأكبر|اخي الاكبر}}
+;;answer;;;;{?1§{أخي الأكبر|اخي الاكبر|أخي الكبير|اخي الكبير}}
 ;2;question;;;;{?1§ma petite sœur}
-;;answer;;;;{?1§{أختي الصغرى|اختي الصغرى}}
+;;answer;;;;{?1§{أختي الصغرى|اختي الصغرى|أختي الصغيرة|اختي الصغيرة}}
 ;3;question;;;;{?1§la Première Guerre mondiale}
 ;;answer;;;;{?1§{الحرب العالمية الأولى|الحرب العالمية الاولى}}
 ;4;question;;;;{?1§le Moyen-Orient}

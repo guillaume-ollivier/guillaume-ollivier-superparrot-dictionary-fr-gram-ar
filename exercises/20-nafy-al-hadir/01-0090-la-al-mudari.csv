@@ -7,12 +7,12 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§Je ne sais pas}{type=affix§.}
-;;answer;;;;{?1§{لا أعرف|لا اعرف}}{type=affix§.}
+;;answer;;;;{?1§{لا أعرف|لا اعرف|أنا لا أعرف|انا لا اعرف}}{type=affix§.}
 ;2;question;;;;{?1§Il ne boit pas de café}{type=affix§.}
-;;answer;;;;{?1§لا يشرب القهوة}{type=affix§.}
+;;answer;;;;{?1§{لا يشرب القهوة|هو لا يشرب القهوة|لا يشرب قهوة|هو لا يشرب قهوة}}{type=affix§.}
 ;3;question;;;;{?1§Nous ne comprenons pas}{type=affix§.}
-;;answer;;;;{?1§لا نفهم}{type=affix§.}
+;;answer;;;;{?1§{لا نفهم|نحن لا نفهم}}{type=affix§.}
 ;4;question;;;;{?1§Elles ne sortent pas}{type=affix§.}
-;;answer;;;;{?1§لا يخرجن}{type=affix§.}
-;5;question;;;;{?1§Tu ne joues pas}{type=affix§?}
-;;answer;;;;{?1§{ألا تلعب|الا تلعب|لا تلعب}}{type=affix§؟}
+;;answer;;;;{?1§{لا يخرجن|هن لا يخرجن}}{type=affix§.}
+;5;question;;;;{?1§Tu ne joues pas}{type=affix§?}{type=clue§à un homme}
+;;answer;;;;{?1§{ألا تلعب|الا تلعب|لا تلعب|أنت لا تلعب|انت لا تلعب}}{type=affix§؟}

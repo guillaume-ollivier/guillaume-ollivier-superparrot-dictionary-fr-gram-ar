@@ -11,6 +11,6 @@
 ;2;question;;;;{?1§Qu'il parte donc}{type=affix§.}
 ;;answer;;;;{?1§فليذهب}{type=affix§.}
 ;3;question;;;;{?1§Commençons}{type=affix§.}
-;;answer;;;;{?1§{لنبدأ|لنبدا}}{type=affix§.}
+;;answer;;;;{?1§{لنبدأ|لنبدا|دعنا نبدأ|دعنا نبدا|هيا نبدأ|هيا نبدا}}{type=affix§.}
 ;4;question;;;;{?1§Qu'ils écrivent}{type=affix§.}
 ;;answer;;;;{?1§ليكتبوا}{type=affix§.}

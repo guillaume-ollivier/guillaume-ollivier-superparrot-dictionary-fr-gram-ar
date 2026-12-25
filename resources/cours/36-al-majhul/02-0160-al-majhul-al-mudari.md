@@ -19,4 +19,4 @@ lang: ar
 > _yuftaḥu l-matḥafu fī t-tāsiʿati._
 > Le musée ouvre (est ouvert) à neuf heures.
 
-**2** *يُقَالُ*, *يُمْكِنُ* (il est possible), *يُوجَدُ* (il se trouve, il y a) sont très fréquents.
+**2** *يُقَالُ* et *يُوجَدُ* (il se trouve, il y a) sont très fréquents : *تُوجَدُ مُشْكِلَةٌ* (il y a un problème) équivaut à *هُنَاكَ مُشْكِلَةٌ* (§13.4). À ne pas confondre : *يُمْكِنُ* (il est possible) n'est pas un passif, mais l'actif de la forme IV *أَمْكَنَ* (§28.3).

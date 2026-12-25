@@ -15,4 +15,4 @@
 ;4;question;;;;{?1§les deux livres de l'étudiant}
 ;;answer;;;;{?1§كتابا الطالب}
 ;5;question;;;;{?1§la grande maison du médecin}
-;;answer;;;;{?1§بيت الطبيب الكبير}
+;;answer;;;;{?1§{بيت الطبيب الكبير|منزل الطبيب الكبير}}

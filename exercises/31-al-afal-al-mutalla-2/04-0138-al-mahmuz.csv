@@ -7,14 +7,14 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§J'ai lu le livre}{type=affix§.}
-;;answer;;;;{?1§{قرأت الكتاب|قرات الكتاب}}{type=affix§.}
+;;answer;;;;{?1§{قرأت الكتاب|قرات الكتاب|أنا قرأت الكتاب|انا قرات الكتاب}}{type=affix§.}
 ;2;question;;;;{?1§Il lit le journal}{type=affix§.}
-;;answer;;;;{?1§{يقرأ الجريدة|يقرا الجريدة}}{type=affix§.}
+;;answer;;;;{?1§{يقرأ الجريدة|يقرا الجريدة|هو يقرأ الجريدة|هو يقرا الجريدة}}{type=affix§.}
 ;3;question;;;;{?1§Je mange}{type=affix§.}
-;;answer;;;;{?1§{آكل|اكل}}{type=affix§.}
-;4;question;;;;{?1§Lis ! (à un homme)}
+;;answer;;;;{?1§{آكل|اكل|أنا آكل|انا اكل}}{type=affix§.}
+;4;question;;;;{?1§Lis}{type=affix§!}{type=clue§à un homme}
 ;;answer;;;;{?1§{اقرأ|اقرا}}{type=affix§!}
 ;5;question;;;;{?1§Elle a posé une question}{type=affix§.}
-;;answer;;;;{?1§{سألت سؤالا|سالت سؤالا}}{type=affix§.}
+;;answer;;;;{?1§{سألت سؤالا|سالت سؤالا|هي سألت سؤالا|هي سالت سؤالا}}{type=affix§.}
 ;6;question;;;;{?1§Ils lisent}{type=affix§.}
-;;answer;;;;{?1§{يقرؤون|يقرأون|يقراون}}{type=affix§.}
+;;answer;;;;{?1§{يقرؤون|يقرأون|يقراون|هم يقرؤون|هم يقرأون|هم يقراون}}{type=affix§.}

@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0019-1;_;title;;;fr-FR;Comment ça va ?
+;;;;;ar-SA;كيف الحال؟
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a1
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§Comment vas-tu}{type=affix§?}
+;;answer;;;;???
+;2;question;;;;{?1§Comment allez-vous ? (à plusieurs)}
+;;answer;;;;???
+;3;question;;;;{?1§Bien, Dieu merci}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Je vais bien}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§Et toi}{type=affix§?}
+;;answer;;;;???

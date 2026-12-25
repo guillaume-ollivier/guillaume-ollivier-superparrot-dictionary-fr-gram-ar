@@ -1,0 +1,18 @@
+topic;item;attribute;section;index;locale;value
+0045-1;_;title;;;fr-FR;Groupe ou phrase
+;;;;;ar-SA;المركب أم الجملة
+;;wording;;;fr-FR;Traduisez
+;;;;;ar-SA;ترجم
+;;categories;;;;niv-a2
+;;question;1;;fr-FR;
+;;answer;1;;ar-SA;
+;1;question;;;;{?1§ce livre}
+;;answer;;;;???
+;2;question;;;;{?1§C'est un livre}{type=affix§.}
+;;answer;;;;???
+;3;question;;;;{?1§Ce livre est neuf}{type=affix§.}
+;;answer;;;;???
+;4;question;;;;{?1§Cette école est grande}{type=affix§.}
+;;answer;;;;???
+;5;question;;;;{?1§C'est une grande école}{type=affix§.}
+;;answer;;;;???

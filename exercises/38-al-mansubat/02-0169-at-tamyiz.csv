@@ -7,10 +7,10 @@
 ;;question;1;;fr-FR;
 ;;answer;1;;ar-SA;
 ;1;question;;;;{?1§un kilo de viande}
-;;answer;;;;{?1§{كيلوغرام لحما|كيلو لحما|كيلو لحم}}
+;;answer;;;;{?1§{كيلوغرام لحما|كيلو لحما|كيلو لحم|كيلوغرام لحم|كيلو من اللحم|كيلوغرام من اللحم}}
 ;2;question;;;;{?1§Le verre s'est rempli d'eau}{type=affix§.}
-;;answer;;;;{?1§{امتلأ الكأس ماء|امتلا الكاس ماء}}{type=affix§.}
+;;answer;;;;{?1§{امتلأت الكأس ماء|امتلات الكاس ماء}}{type=affix§.}
 ;3;question;;;;{?1§vingt étudiants}
 ;;answer;;;;{?1§عشرون طالبا}
 ;4;question;;;;{?1§plus actif}
-;;answer;;;;{?1§{أكثر نشاطا|اكثر نشاطا}}
+;;answer;;;;{?1§{أكثر نشاطا|اكثر نشاطا|أنشط|انشط}}

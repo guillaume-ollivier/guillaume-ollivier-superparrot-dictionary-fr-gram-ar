@@ -9,7 +9,7 @@ lang: ar
 
 **2** Grandes familles de dialectes : maghrébins (Maroc, Algérie, Tunisie, Libye), égyptien et soudanais, levantins (Syrie, Liban, Palestine, Jordanie), mésopotamien (Irak), du Golfe et de la péninsule.
 
-**3** Différences typiques des dialectes : pas de déclinaison ni de duel verbal, négation en *مَا … ش* (Égypte, Maghreb), futur en *رَاح* / *حَـ* / *بَاشْ*, vocabulaire propre.
+**3** Différences typiques des dialectes : pas de déclinaison ni de duel verbal, négation en _مَا… ـش_ autour du verbe (Égypte, Maghreb notamment), futur marqué par une particule qui varie selon la région — *رَحْ* (Levant), *حَـ* (Égypte, aussi au Levant), *غَادِي* (Maroc), *بَاشْ* (Tunisie) —, vocabulaire propre.
 
 > *أُرِيدُ أَنْ أَشْرَبَ قَهْوَةً.*
 > _ʾurīdu ʾan ʾašraba qahwatan._

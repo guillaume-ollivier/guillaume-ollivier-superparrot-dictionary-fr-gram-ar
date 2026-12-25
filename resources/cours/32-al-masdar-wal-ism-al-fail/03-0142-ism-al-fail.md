@@ -5,7 +5,7 @@ lang: ar
 
 **1** Le participe actif (_ism al-fāʿil_) désigne **celui qui fait** l'action ; il sert de nom et d'adjectif.
 - Forme I : schème *فَاعِل* : *كَاتِب* (écrivant, écrivain), *سَاكِن* (habitant).
-- Formes dérivées : préfixe *مُـ* + radical de l'inaccompli en _i_ : *مُدَرِّس* (II, professeur), *مُسَاعِد* (III, assistant), *مُسْتَعْمِل* (X, utilisateur).
+- Formes dérivées : préfixe *مُـ* + radical de l'inaccompli, avec _i_ devant la dernière consonne (même aux formes V et VI : *مُتَعَلِّم*, *مُتَأَخِّر* en retard ; mais _a_ à la forme IX : *مُحْمَرّ* rouge) : *مُدَرِّس* (II, professeur), *مُسَاعِد* (III, assistant), *مُسْتَعْمِل* (X, utilisateur).
 
 **2** Il exprime souvent un **état présent** ou un futur proche, là où le français met un verbe :
 
