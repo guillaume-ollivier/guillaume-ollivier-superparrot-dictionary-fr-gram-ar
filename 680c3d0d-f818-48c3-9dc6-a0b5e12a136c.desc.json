@@ -9,20 +9,37 @@
   "languages": ["ar", "ar-SA", "fr-FR"],
   "audience": "fr",
   "version": "1",
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "counts": {"meanings": 657, "words": {"ar": 1360, "fr-FR": 782}, "exercises": 2015, "chapters": 40, "lessons": 182},
   "package": {
     "uris": ["fr_gram_ar.parrot"],
     "file_name": "fr_gram_ar.parrot",
     "format": "parrot",
-    "size": 451483,
-    "sha256": "eedaef9658cc4c999120bebc51cdb14463b8e2020b4b484e7478fbaf39f74703"
+    "size": 447688,
+    "sha256": "6cff6fca8f641e488608404a61ad376a8ab969d433a3cc93d61aa85be5dba757"
   },
   "tags": [
     {
       "label": {"fr": "action", "en": "action", "pt": "ação"},
       "selectable": true,
-      "counts": {"own": {"meanings": 9, "words": {"ar": 22, "fr-FR": 13}}, "total": {"meanings": 9, "words": {"ar": 22, "fr-FR": 13}}}
+      "counts": {"own": {"meanings": 9, "words": {"ar": 22, "fr-FR": 13}}, "total": {"meanings": 38, "words": {"ar": 84, "fr-FR": 48}}},
+      "children": [
+        {
+          "label": {"fr": "déplacement", "en": "getting around", "pt": "deslocação"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 15, "words": {"ar": 34, "fr-FR": 18}}, "total": {"meanings": 15, "words": {"ar": 34, "fr-FR": 18}}}
+        },
+        {
+          "label": {"fr": "échange", "en": "exchange", "pt": "troca"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 7, "words": {"ar": 14, "fr-FR": 8}}, "total": {"meanings": 7, "words": {"ar": 14, "fr-FR": 8}}}
+        },
+        {
+          "label": {"fr": "geste", "en": "gesture", "pt": "gesto"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 7, "words": {"ar": 14, "fr-FR": 9}}, "total": {"meanings": 7, "words": {"ar": 14, "fr-FR": 9}}}
+        }
+      ]
     },
     {
       "label": {"fr": "alimentation", "en": "food", "pt": "alimentação"},
@@ -47,15 +64,42 @@
       ]
     },
     {
-      "label": {"fr": "argent", "en": "money", "pt": "dinheiro"},
+      "label": {"fr": "caractéristique", "en": "characteristic", "pt": "característica"},
       "selectable": true,
-      "counts": {"own": {"meanings": 9, "words": {"ar": 20, "fr-FR": 10}}, "total": {"meanings": 9, "words": {"ar": 20, "fr-FR": 10}}}
+      "counts": {"total": {"meanings": 46, "words": {"ar": 94, "fr-FR": 58}}},
+      "children": [
+        {
+          "label": {"fr": "couleur", "en": "colour", "pt": "cor"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 7, "words": {"ar": 14, "fr-FR": 7}}, "total": {"meanings": 7, "words": {"ar": 14, "fr-FR": 7}}}
+        },
+        {
+          "label": {"fr": "dimension", "en": "size", "pt": "dimensão"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 4, "words": {"ar": 8, "fr-FR": 6}}, "total": {"meanings": 4, "words": {"ar": 8, "fr-FR": 6}}}
+        },
+        {
+          "label": {"fr": "état", "en": "condition", "pt": "estado"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 18, "words": {"ar": 38, "fr-FR": 20}}, "total": {"meanings": 18, "words": {"ar": 38, "fr-FR": 20}}}
+        },
+        {
+          "label": {"fr": "qualité", "en": "quality", "pt": "qualidade"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 17, "words": {"ar": 34, "fr-FR": 25}}, "total": {"meanings": 17, "words": {"ar": 34, "fr-FR": 25}}}
+        }
+      ]
     },
     {
       "label": {"fr": "communication", "en": "communication", "pt": "comunicação"},
       "selectable": true,
-      "counts": {"own": {"meanings": 15, "words": {"ar": 30, "fr-FR": 21}}, "total": {"meanings": 53, "words": {"ar": 112, "fr-FR": 65}}},
+      "counts": {"own": {"meanings": 15, "words": {"ar": 30, "fr-FR": 21}}, "total": {"meanings": 79, "words": {"ar": 166, "fr-FR": 95}}},
       "children": [
+        {
+          "label": {"fr": "politesse", "en": "politeness", "pt": "cortesia"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 26, "words": {"ar": 54, "fr-FR": 30}}, "total": {"meanings": 26, "words": {"ar": 54, "fr-FR": 30}}}
+        },
         {
           "label": {"fr": "langue", "en": "language", "pt": "língua"},
           "selectable": true,
@@ -72,56 +116,6 @@
           "counts": {"own": {"meanings": 8, "words": {"ar": 18, "fr-FR": 8}}, "total": {"meanings": 8, "words": {"ar": 18, "fr-FR": 8}}}
         }
       ]
-    },
-    {
-      "label": {"fr": "politesse", "en": "politeness", "pt": "cortesia"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 26, "words": {"ar": 54, "fr-FR": 30}}, "total": {"meanings": 26, "words": {"ar": 54, "fr-FR": 30}}}
-    },
-    {
-      "label": {"fr": "couleur", "en": "colour", "pt": "cor"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 7, "words": {"ar": 14, "fr-FR": 7}}, "total": {"meanings": 7, "words": {"ar": 14, "fr-FR": 7}}}
-    },
-    {
-      "label": {"fr": "déplacement", "en": "getting around", "pt": "deslocação"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 15, "words": {"ar": 34, "fr-FR": 18}}, "total": {"meanings": 15, "words": {"ar": 34, "fr-FR": 18}}}
-    },
-    {
-      "label": {"fr": "dimension", "en": "size", "pt": "dimensão"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 4, "words": {"ar": 8, "fr-FR": 6}}, "total": {"meanings": 4, "words": {"ar": 8, "fr-FR": 6}}}
-    },
-    {
-      "label": {"fr": "droit", "en": "law", "pt": "direito"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 5, "words": {"ar": 10, "fr-FR": 5}}, "total": {"meanings": 5, "words": {"ar": 10, "fr-FR": 5}}}
-    },
-    {
-      "label": {"fr": "échange", "en": "exchange", "pt": "troca"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 7, "words": {"ar": 14, "fr-FR": 8}}, "total": {"meanings": 7, "words": {"ar": 14, "fr-FR": 8}}}
-    },
-    {
-      "label": {"fr": "enseignement", "en": "education", "pt": "ensino"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 30, "words": {"ar": 60, "fr-FR": 38}}, "total": {"meanings": 30, "words": {"ar": 60, "fr-FR": 38}}}
-    },
-    {
-      "label": {"fr": "état", "en": "condition", "pt": "estado"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 18, "words": {"ar": 38, "fr-FR": 20}}, "total": {"meanings": 18, "words": {"ar": 38, "fr-FR": 20}}}
-    },
-    {
-      "label": {"fr": "fête", "en": "celebration", "pt": "festa"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 4, "words": {"ar": 10, "fr-FR": 4}}, "total": {"meanings": 4, "words": {"ar": 10, "fr-FR": 4}}}
-    },
-    {
-      "label": {"fr": "geste", "en": "gesture", "pt": "gesto"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 7, "words": {"ar": 14, "fr-FR": 9}}, "total": {"meanings": 7, "words": {"ar": 14, "fr-FR": 9}}}
     },
     {
       "label": {"fr": "habitation", "en": "housing", "pt": "habitação"},
@@ -142,18 +136,6 @@
           "label": {"fr": "pièce du logement", "en": "room of a home", "pt": "divisão da casa"},
           "selectable": true,
           "counts": {"own": {"meanings": 4, "words": {"ar": 8, "fr-FR": 6}}, "total": {"meanings": 4, "words": {"ar": 8, "fr-FR": 6}}}
-        }
-      ]
-    },
-    {
-      "label": {"fr": "institution", "en": "institution", "pt": "instituição"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 12, "words": {"ar": 24, "fr-FR": 14}}, "total": {"meanings": 17, "words": {"ar": 34, "fr-FR": 19}}},
-      "children": [
-        {
-          "label": {"fr": "nationalité", "en": "nationality", "pt": "nacionalidade"},
-          "selectable": true,
-          "counts": {"own": {"meanings": 5, "words": {"ar": 10, "fr-FR": 5}}, "total": {"meanings": 5, "words": {"ar": 10, "fr-FR": 5}}}
         }
       ]
     },
@@ -187,7 +169,7 @@
     {
       "label": {"fr": "loisir", "en": "leisure", "pt": "lazer"},
       "selectable": true,
-      "counts": {"own": {"meanings": 3, "words": {"ar": 6, "fr-FR": 3}}, "total": {"meanings": 17, "words": {"ar": 36, "fr-FR": 21}}},
+      "counts": {"own": {"meanings": 3, "words": {"ar": 6, "fr-FR": 3}}, "total": {"meanings": 35, "words": {"ar": 74, "fr-FR": 40}}},
       "children": [
         {
           "label": {"fr": "art", "en": "art", "pt": "arte"},
@@ -195,16 +177,21 @@
           "counts": {"own": {"meanings": 7, "words": {"ar": 16, "fr-FR": 9}}, "total": {"meanings": 7, "words": {"ar": 16, "fr-FR": 9}}}
         },
         {
+          "label": {"fr": "fête", "en": "celebration", "pt": "festa"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 4, "words": {"ar": 10, "fr-FR": 4}}, "total": {"meanings": 4, "words": {"ar": 10, "fr-FR": 4}}}
+        },
+        {
           "label": {"fr": "sport", "en": "sport", "pt": "desporto"},
           "selectable": true,
           "counts": {"own": {"meanings": 7, "words": {"ar": 14, "fr-FR": 9}}, "total": {"meanings": 7, "words": {"ar": 14, "fr-FR": 9}}}
+        },
+        {
+          "label": {"fr": "voyage", "en": "travel", "pt": "viagem"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 14, "words": {"ar": 28, "fr-FR": 15}}, "total": {"meanings": 14, "words": {"ar": 28, "fr-FR": 15}}}
         }
       ]
-    },
-    {
-      "label": {"fr": "métier", "en": "occupation", "pt": "profissão"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 24, "words": {"ar": 48, "fr-FR": 28}}, "total": {"meanings": 24, "words": {"ar": 48, "fr-FR": 28}}}
     },
     {
       "label": {"fr": "nature", "en": "nature", "pt": "natureza"},
@@ -239,29 +226,21 @@
       ]
     },
     {
-      "label": {"fr": "nombre", "en": "number", "pt": "número"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 21, "words": {"ar": 44, "fr-FR": 24}}, "total": {"meanings": 21, "words": {"ar": 44, "fr-FR": 24}}}
-    },
-    {
       "label": {"fr": "objet", "en": "object", "pt": "objeto"},
       "selectable": true,
-      "counts": {"own": {"meanings": 21, "words": {"ar": 48, "fr-FR": 23}}, "total": {"meanings": 21, "words": {"ar": 48, "fr-FR": 23}}}
-    },
-    {
-      "label": {"fr": "pensée", "en": "thought", "pt": "pensamento"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 15, "words": {"ar": 30, "fr-FR": 19}}, "total": {"meanings": 15, "words": {"ar": 30, "fr-FR": 19}}}
-    },
-    {
-      "label": {"fr": "perception", "en": "perception", "pt": "perceção"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 4, "words": {"ar": 8, "fr-FR": 4}}, "total": {"meanings": 4, "words": {"ar": 8, "fr-FR": 4}}}
+      "counts": {"own": {"meanings": 21, "words": {"ar": 48, "fr-FR": 23}}, "total": {"meanings": 23, "words": {"ar": 52, "fr-FR": 25}}},
+      "children": [
+        {
+          "label": {"fr": "vêtement", "en": "clothing", "pt": "vestuário"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 2, "words": {"ar": 4, "fr-FR": 2}}, "total": {"meanings": 2, "words": {"ar": 4, "fr-FR": 2}}}
+        }
+      ]
     },
     {
       "label": {"fr": "personne", "en": "person", "pt": "pessoa"},
       "selectable": true,
-      "counts": {"own": {"meanings": 28, "words": {"ar": 56, "fr-FR": 40}}, "total": {"meanings": 98, "words": {"ar": 206, "fr-FR": 113}}},
+      "counts": {"own": {"meanings": 28, "words": {"ar": 56, "fr-FR": 40}}, "total": {"meanings": 126, "words": {"ar": 262, "fr-FR": 147}}},
       "children": [
         {
           "label": {"fr": "âge", "en": "age", "pt": "idade"},
@@ -289,6 +268,16 @@
           "counts": {"own": {"meanings": 14, "words": {"ar": 34, "fr-FR": 14}}, "total": {"meanings": 14, "words": {"ar": 34, "fr-FR": 14}}}
         },
         {
+          "label": {"fr": "pensée", "en": "thought", "pt": "pensamento"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 15, "words": {"ar": 30, "fr-FR": 19}}, "total": {"meanings": 15, "words": {"ar": 30, "fr-FR": 19}}}
+        },
+        {
+          "label": {"fr": "perception", "en": "perception", "pt": "perceção"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 4, "words": {"ar": 8, "fr-FR": 4}}, "total": {"meanings": 4, "words": {"ar": 8, "fr-FR": 4}}}
+        },
+        {
           "label": {"fr": "relation sociale", "en": "social relation", "pt": "relação social"},
           "selectable": true,
           "counts": {"own": {"meanings": 16, "words": {"ar": 34, "fr-FR": 17}}, "total": {"meanings": 16, "words": {"ar": 34, "fr-FR": 17}}}
@@ -307,23 +296,74 @@
           "label": {"fr": "vie", "en": "life", "pt": "vida"},
           "selectable": true,
           "counts": {"own": {"meanings": 1, "words": {"ar": 2, "fr-FR": 1}}, "total": {"meanings": 1, "words": {"ar": 2, "fr-FR": 1}}}
+        },
+        {
+          "label": {"fr": "volonté", "en": "will", "pt": "vontade"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 9, "words": {"ar": 18, "fr-FR": 11}}, "total": {"meanings": 9, "words": {"ar": 18, "fr-FR": 11}}}
         }
       ]
     },
     {
-      "label": {"fr": "qualité", "en": "quality", "pt": "qualidade"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 17, "words": {"ar": 34, "fr-FR": 25}}, "total": {"meanings": 17, "words": {"ar": 34, "fr-FR": 25}}}
-    },
-    {
       "label": {"fr": "quantité", "en": "quantity", "pt": "quantidade"},
       "selectable": true,
-      "counts": {"own": {"meanings": 10, "words": {"ar": 20, "fr-FR": 13}}, "total": {"meanings": 10, "words": {"ar": 20, "fr-FR": 13}}}
+      "counts": {"own": {"meanings": 10, "words": {"ar": 20, "fr-FR": 13}}, "total": {"meanings": 31, "words": {"ar": 64, "fr-FR": 37}}},
+      "children": [
+        {
+          "label": {"fr": "nombre", "en": "number", "pt": "número"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 21, "words": {"ar": 44, "fr-FR": 24}}, "total": {"meanings": 21, "words": {"ar": 44, "fr-FR": 24}}}
+        }
+      ]
     },
     {
-      "label": {"fr": "religion", "en": "religion", "pt": "religião"},
+      "label": {"fr": "société", "en": "society", "pt": "sociedade"},
       "selectable": true,
-      "counts": {"own": {"meanings": 8, "words": {"ar": 16, "fr-FR": 8}}, "total": {"meanings": 8, "words": {"ar": 16, "fr-FR": 8}}}
+      "counts": {"total": {"meanings": 94, "words": {"ar": 190, "fr-FR": 109}}},
+      "children": [
+        {
+          "label": {"fr": "argent", "en": "money", "pt": "dinheiro"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 9, "words": {"ar": 20, "fr-FR": 10}}, "total": {"meanings": 9, "words": {"ar": 20, "fr-FR": 10}}}
+        },
+        {
+          "label": {"fr": "droit", "en": "law", "pt": "direito"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 5, "words": {"ar": 10, "fr-FR": 5}}, "total": {"meanings": 5, "words": {"ar": 10, "fr-FR": 5}}}
+        },
+        {
+          "label": {"fr": "enseignement", "en": "education", "pt": "ensino"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 30, "words": {"ar": 60, "fr-FR": 38}}, "total": {"meanings": 30, "words": {"ar": 60, "fr-FR": 38}}}
+        },
+        {
+          "label": {"fr": "institution", "en": "institution", "pt": "instituição"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 12, "words": {"ar": 24, "fr-FR": 14}}, "total": {"meanings": 17, "words": {"ar": 34, "fr-FR": 19}}},
+          "children": [
+            {
+              "label": {"fr": "nationalité", "en": "nationality", "pt": "nacionalidade"},
+              "selectable": true,
+              "counts": {"own": {"meanings": 5, "words": {"ar": 10, "fr-FR": 5}}, "total": {"meanings": 5, "words": {"ar": 10, "fr-FR": 5}}}
+            }
+          ]
+        },
+        {
+          "label": {"fr": "métier", "en": "occupation", "pt": "profissão"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 24, "words": {"ar": 48, "fr-FR": 28}}, "total": {"meanings": 24, "words": {"ar": 48, "fr-FR": 28}}}
+        },
+        {
+          "label": {"fr": "religion", "en": "religion", "pt": "religião"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 8, "words": {"ar": 16, "fr-FR": 8}}, "total": {"meanings": 8, "words": {"ar": 16, "fr-FR": 8}}}
+        },
+        {
+          "label": {"fr": "monde du travail", "en": "world of work", "pt": "mundo do trabalho"},
+          "selectable": true,
+          "counts": {"own": {"meanings": 17, "words": {"ar": 34, "fr-FR": 21}}, "total": {"meanings": 17, "words": {"ar": 34, "fr-FR": 21}}}
+        }
+      ]
     },
     {
       "label": {"fr": "repérage dans le temps", "en": "telling time", "pt": "localização no tempo"},
@@ -356,26 +396,6 @@
           "counts": {"own": {"meanings": 1, "words": {"ar": 2, "fr-FR": 1}}, "total": {"meanings": 1, "words": {"ar": 2, "fr-FR": 1}}}
         }
       ]
-    },
-    {
-      "label": {"fr": "monde du travail", "en": "world of work", "pt": "mundo do trabalho"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 17, "words": {"ar": 34, "fr-FR": 21}}, "total": {"meanings": 17, "words": {"ar": 34, "fr-FR": 21}}}
-    },
-    {
-      "label": {"fr": "vêtement", "en": "clothing", "pt": "vestuário"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 2, "words": {"ar": 4, "fr-FR": 2}}, "total": {"meanings": 2, "words": {"ar": 4, "fr-FR": 2}}}
-    },
-    {
-      "label": {"fr": "volonté", "en": "will", "pt": "vontade"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 9, "words": {"ar": 18, "fr-FR": 11}}, "total": {"meanings": 9, "words": {"ar": 18, "fr-FR": 11}}}
-    },
-    {
-      "label": {"fr": "voyage", "en": "travel", "pt": "viagem"},
-      "selectable": true,
-      "counts": {"own": {"meanings": 14, "words": {"ar": 28, "fr-FR": 15}}, "total": {"meanings": 14, "words": {"ar": 28, "fr-FR": 15}}}
     }
   ],
   "categories": [

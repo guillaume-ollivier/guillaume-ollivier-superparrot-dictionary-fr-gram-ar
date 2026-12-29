@@ -3306,6 +3306,7 @@ tag          | batiment                     | tag@9D581143-A0A5-5F5F-8DCB-EDA27A
 tag          | boisson                      | tag@48E0643B-6F1F-5AFC-8D41-AD53B54B7CAF
 tag          | calendrier                   | tag@7F23F797-58AB-5425-9477-67F980E1B454
 tag          | caractere                    | tag@FF6527F5-7D94-5D69-94A2-F3DAD6CBE408
+tag          | caracteristique              | tag@75F370D1-5221-5E98-A3F9-10D8A5A48802
 tag          | commerce                     | tag@A56AC59A-9D9A-5828-83CA-542D25CF5D71
 tag          | communication                | tag@65E50068-C54B-56D3-BCC8-D9F7F81F80B3
 tag          | communication-orale          | tag@B456042B-A3F8-531A-89BE-E00CE76AD50D
@@ -3352,6 +3353,7 @@ tag          | religion                     | tag@11A27D35-DEEB-5C67-8A52-FB7727
 tag          | repas                        | tag@88FBBCAB-61EC-5B1B-9BE6-517B1EBABAD7
 tag          | saison                       | tag@E67608E8-E60B-56BD-AF24-B6ED37E5061C
 tag          | sante                        | tag@B30DECCE-8271-5267-BDAA-74478836166F
+tag          | societe                      | tag@3B65214E-CA67-53C8-BD85-84E56F72D1EE
 tag          | sommeil                      | tag@FADE7453-C601-5D90-89A6-C009F1D680C6
 tag          | sport                        | tag@99101CC2-6BC7-5B82-843F-26C019E9EF75
 tag          | temps                        | tag@AB09A8D9-61B9-567C-84C5-3FB1D4A79B88

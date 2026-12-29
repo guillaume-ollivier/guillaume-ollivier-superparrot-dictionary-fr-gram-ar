@@ -927,16 +927,32 @@
                 "selectable": true,
                 "creation_date": "2026-09-02T00:00:00.000",
                 "reference": "sommeil"
+              },
+              {
+                "tag_id": "tag@7B65D1DA-8A19-58AC-8383-2D7461B25730",
+                "text": "{lang=fr§pensée}{lang=en§thought}{lang=pt§pensamento}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "pensee"
+              },
+              {
+                "tag_id": "tag@10A53A36-9F0E-5D8B-AD8E-4627683AE3EA",
+                "text": "{lang=fr§volonté}{lang=en§will}{lang=pt§vontade}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "volonte"
+              },
+              {
+                "tag_id": "tag@034D5D31-A01D-53C3-A9BC-156E2F4048DC",
+                "text": "{lang=fr§perception}{lang=en§perception}{lang=pt§perceção}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "perception"
               }
             ]
-          },
-          {
-            "tag_id": "tag@1CA26067-5374-5FBF-8B7F-2E6CA269CC2C",
-            "text": "{lang=fr§métier}{lang=en§occupation}{lang=pt§profissão}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "metier"
           },
           {
             "tag_id": "tag@ACDF4108-AA24-5886-8507-BBAC4FE3787A",
@@ -973,12 +989,22 @@
             ]
           },
           {
-            "tag_id": "tag@0A9BA451-F962-5B5C-B0E4-87D7E330CAA6",
-            "text": "{lang=fr§vêtement}{lang=en§clothing}{lang=pt§vestuário}",
+            "tag_id": "tag@E9558077-4F14-5BA2-B3E1-FAA0DEBAC233",
+            "text": "{lang=fr§objet}{lang=en§object}{lang=pt§objeto}",
             "optional": true,
             "selectable": true,
             "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "vetement"
+            "reference": "objet",
+            "tags": [
+              {
+                "tag_id": "tag@0A9BA451-F962-5B5C-B0E4-87D7E330CAA6",
+                "text": "{lang=fr§vêtement}{lang=en§clothing}{lang=pt§vestuário}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "vetement"
+              }
+            ]
           },
           {
             "tag_id": "tag@7424CEA4-C9DA-53FD-9DEC-7DB095297C74",
@@ -1157,22 +1183,6 @@
             ]
           },
           {
-            "tag_id": "tag@7EE728E0-246E-5563-B808-6D24E18B1C40",
-            "text": "{lang=fr§couleur}{lang=en§colour}{lang=pt§cor}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "couleur"
-          },
-          {
-            "tag_id": "tag@C81E0774-3663-5E00-AD88-B54CFB99C91A",
-            "text": "{lang=fr§nombre}{lang=en§number}{lang=pt§número}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "nombre"
-          },
-          {
             "tag_id": "tag@65E50068-C54B-56D3-BCC8-D9F7F81F80B3",
             "text": "{lang=fr§communication}{lang=en§communication}{lang=pt§comunicação}",
             "optional": true,
@@ -1203,48 +1213,90 @@
                 "selectable": true,
                 "creation_date": "2026-09-02T00:00:00.000",
                 "reference": "parole"
+              },
+              {
+                "tag_id": "tag@B456042B-A3F8-531A-89BE-E00CE76AD50D",
+                "text": "{lang=fr§politesse}{lang=en§politeness}{lang=pt§cortesia}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "communication-orale"
               }
             ]
           },
           {
-            "tag_id": "tag@E523C12C-386C-53A6-B640-E01A301779D1",
-            "text": "{lang=fr§enseignement}{lang=en§education}{lang=pt§ensino}",
+            "tag_id": "tag@3B65214E-CA67-53C8-BD85-84E56F72D1EE",
+            "text": "{lang=fr§société}{lang=en§society}{lang=pt§sociedade}",
             "optional": true,
             "selectable": true,
             "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "ecole"
-          },
-          {
-            "tag_id": "tag@3BFC6A69-86EB-538D-B06B-CED2F26DD986",
-            "text": "{lang=fr§argent}{lang=en§money}{lang=pt§dinheiro}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "argent"
-          },
-          {
-            "tag_id": "tag@728C61C2-F5FF-53A0-A2C8-4F6A34CCF591",
-            "text": "{lang=fr§monde du travail}{lang=en§world of work}{lang=pt§mundo do trabalho}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "travail"
-          },
-          {
-            "tag_id": "tag@ACB989DE-5154-5252-8C07-AD6F0CDA7642",
-            "text": "{lang=fr§institution}{lang=en§institution}{lang=pt§instituição}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "institution",
+            "reference": "societe",
             "tags": [
               {
-                "tag_id": "tag@FE3D0DEB-643F-5F42-B752-C49C9076BEC7",
-                "text": "{lang=fr§nationalité}{lang=en§nationality}{lang=pt§nacionalidade}",
+                "tag_id": "tag@1CA26067-5374-5FBF-8B7F-2E6CA269CC2C",
+                "text": "{lang=fr§métier}{lang=en§occupation}{lang=pt§profissão}",
                 "optional": true,
                 "selectable": true,
                 "creation_date": "2026-09-02T00:00:00.000",
-                "reference": "nationalite"
+                "reference": "metier"
+              },
+              {
+                "tag_id": "tag@E523C12C-386C-53A6-B640-E01A301779D1",
+                "text": "{lang=fr§enseignement}{lang=en§education}{lang=pt§ensino}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "ecole"
+              },
+              {
+                "tag_id": "tag@3BFC6A69-86EB-538D-B06B-CED2F26DD986",
+                "text": "{lang=fr§argent}{lang=en§money}{lang=pt§dinheiro}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "argent"
+              },
+              {
+                "tag_id": "tag@728C61C2-F5FF-53A0-A2C8-4F6A34CCF591",
+                "text": "{lang=fr§monde du travail}{lang=en§world of work}{lang=pt§mundo do trabalho}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "travail"
+              },
+              {
+                "tag_id": "tag@ACB989DE-5154-5252-8C07-AD6F0CDA7642",
+                "text": "{lang=fr§institution}{lang=en§institution}{lang=pt§instituição}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "institution",
+                "tags": [
+                  {
+                    "tag_id": "tag@FE3D0DEB-643F-5F42-B752-C49C9076BEC7",
+                    "text": "{lang=fr§nationalité}{lang=en§nationality}{lang=pt§nacionalidade}",
+                    "optional": true,
+                    "selectable": true,
+                    "creation_date": "2026-09-02T00:00:00.000",
+                    "reference": "nationalite"
+                  }
+                ]
+              },
+              {
+                "tag_id": "tag@463F9DF0-43F3-5831-9C53-681D2C75F799",
+                "text": "{lang=fr§droit}{lang=en§law}{lang=pt§direito}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "droit"
+              },
+              {
+                "tag_id": "tag@11A27D35-DEEB-5C67-8A52-FB7727F6D161",
+                "text": "{lang=fr§religion}{lang=en§religion}{lang=pt§religião}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "religion"
               }
             ]
           },
@@ -1271,56 +1323,24 @@
                 "selectable": true,
                 "creation_date": "2026-09-02T00:00:00.000",
                 "reference": "art"
+              },
+              {
+                "tag_id": "tag@8E91C0E2-0AF9-57C6-876F-71E20D7F3C98",
+                "text": "{lang=fr§voyage}{lang=en§travel}{lang=pt§viagem}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "voyage"
+              },
+              {
+                "tag_id": "tag@09E8E7D2-9F2F-5109-B094-433E99779EAB",
+                "text": "{lang=fr§fête}{lang=en§celebration}{lang=pt§festa}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "fete"
               }
             ]
-          },
-          {
-            "tag_id": "tag@B456042B-A3F8-531A-89BE-E00CE76AD50D",
-            "text": "{lang=fr§politesse}{lang=en§politeness}{lang=pt§cortesia}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "communication-orale"
-          },
-          {
-            "tag_id": "tag@DF15E677-7EC3-5D98-B2A3-892CBF5F7A33",
-            "text": "{lang=fr§quantité}{lang=en§quantity}{lang=pt§quantidade}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "quantite"
-          },
-          {
-            "tag_id": "tag@463F9DF0-43F3-5831-9C53-681D2C75F799",
-            "text": "{lang=fr§droit}{lang=en§law}{lang=pt§direito}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "droit"
-          },
-          {
-            "tag_id": "tag@11A27D35-DEEB-5C67-8A52-FB7727F6D161",
-            "text": "{lang=fr§religion}{lang=en§religion}{lang=pt§religião}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "religion"
-          },
-          {
-            "tag_id": "tag@7B65D1DA-8A19-58AC-8383-2D7461B25730",
-            "text": "{lang=fr§pensée}{lang=en§thought}{lang=pt§pensamento}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "pensee"
-          },
-          {
-            "tag_id": "tag@10A53A36-9F0E-5D8B-AD8E-4627683AE3EA",
-            "text": "{lang=fr§volonté}{lang=en§will}{lang=pt§vontade}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "volonte"
           },
           {
             "tag_id": "tag@FCD49DE5-2122-5310-94B7-582079038E29",
@@ -1328,87 +1348,93 @@
             "optional": true,
             "selectable": true,
             "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "action"
+            "reference": "action",
+            "tags": [
+              {
+                "tag_id": "tag@04048254-0AFB-56D5-98B7-8E062EA6F5E9",
+                "text": "{lang=fr§déplacement}{lang=en§getting around}{lang=pt§deslocação}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "deplacement"
+              },
+              {
+                "tag_id": "tag@8A6C44EB-73E1-57C7-9E95-593B0A308186",
+                "text": "{lang=fr§geste}{lang=en§gesture}{lang=pt§gesto}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "geste"
+              },
+              {
+                "tag_id": "tag@561CE87F-76E2-5A19-9241-A3BFA4378155",
+                "text": "{lang=fr§échange}{lang=en§exchange}{lang=pt§troca}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "echange"
+              }
+            ]
           },
           {
-            "tag_id": "tag@034D5D31-A01D-53C3-A9BC-156E2F4048DC",
-            "text": "{lang=fr§perception}{lang=en§perception}{lang=pt§perceção}",
+            "tag_id": "tag@75F370D1-5221-5E98-A3F9-10D8A5A48802",
+            "text": "{lang=fr§caractéristique}{lang=en§characteristic}{lang=pt§característica}",
             "optional": true,
             "selectable": true,
             "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "perception"
+            "reference": "caracteristique",
+            "tags": [
+              {
+                "tag_id": "tag@7EE728E0-246E-5563-B808-6D24E18B1C40",
+                "text": "{lang=fr§couleur}{lang=en§colour}{lang=pt§cor}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "couleur"
+              },
+              {
+                "tag_id": "tag@69E15B41-C097-5263-A6A2-097AF945D828",
+                "text": "{lang=fr§qualité}{lang=en§quality}{lang=pt§qualidade}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "qualite"
+              },
+              {
+                "tag_id": "tag@673900D1-5575-5A1A-B14B-DAE66E8B1F5E",
+                "text": "{lang=fr§dimension}{lang=en§size}{lang=pt§dimensão}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "dimension"
+              },
+              {
+                "tag_id": "tag@C7E314BC-BAB4-5706-8EE3-DB855ADF89BD",
+                "text": "{lang=fr§état}{lang=en§condition}{lang=pt§estado}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "etat"
+              }
+            ]
           },
           {
-            "tag_id": "tag@04048254-0AFB-56D5-98B7-8E062EA6F5E9",
-            "text": "{lang=fr§déplacement}{lang=en§getting around}{lang=pt§deslocação}",
+            "tag_id": "tag@DF15E677-7EC3-5D98-B2A3-892CBF5F7A33",
+            "text": "{lang=fr§quantité}{lang=en§quantity}{lang=pt§quantidade}",
             "optional": true,
             "selectable": true,
             "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "deplacement"
-          },
-          {
-            "tag_id": "tag@8A6C44EB-73E1-57C7-9E95-593B0A308186",
-            "text": "{lang=fr§geste}{lang=en§gesture}{lang=pt§gesto}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "geste"
-          },
-          {
-            "tag_id": "tag@561CE87F-76E2-5A19-9241-A3BFA4378155",
-            "text": "{lang=fr§échange}{lang=en§exchange}{lang=pt§troca}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "echange"
-          },
-          {
-            "tag_id": "tag@E9558077-4F14-5BA2-B3E1-FAA0DEBAC233",
-            "text": "{lang=fr§objet}{lang=en§object}{lang=pt§objeto}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "objet"
-          },
-          {
-            "tag_id": "tag@69E15B41-C097-5263-A6A2-097AF945D828",
-            "text": "{lang=fr§qualité}{lang=en§quality}{lang=pt§qualidade}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "qualite"
-          },
-          {
-            "tag_id": "tag@673900D1-5575-5A1A-B14B-DAE66E8B1F5E",
-            "text": "{lang=fr§dimension}{lang=en§size}{lang=pt§dimensão}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "dimension"
-          },
-          {
-            "tag_id": "tag@C7E314BC-BAB4-5706-8EE3-DB855ADF89BD",
-            "text": "{lang=fr§état}{lang=en§condition}{lang=pt§estado}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "etat"
-          },
-          {
-            "tag_id": "tag@8E91C0E2-0AF9-57C6-876F-71E20D7F3C98",
-            "text": "{lang=fr§voyage}{lang=en§travel}{lang=pt§viagem}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "voyage"
-          },
-          {
-            "tag_id": "tag@09E8E7D2-9F2F-5109-B094-433E99779EAB",
-            "text": "{lang=fr§fête}{lang=en§celebration}{lang=pt§festa}",
-            "optional": true,
-            "selectable": true,
-            "creation_date": "2026-09-02T00:00:00.000",
-            "reference": "fete"
+            "reference": "quantite",
+            "tags": [
+              {
+                "tag_id": "tag@C81E0774-3663-5E00-AD88-B54CFB99C91A",
+                "text": "{lang=fr§nombre}{lang=en§number}{lang=pt§número}",
+                "optional": true,
+                "selectable": true,
+                "creation_date": "2026-09-02T00:00:00.000",
+                "reference": "nombre"
+              }
+            ]
           }
         ]
       },
